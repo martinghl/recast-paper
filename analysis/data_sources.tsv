@@ -1,0 +1,34 @@
+Dataset	Biological material analysed	Processed input cells	Principal analyses	Source	CELLxGENE identifier
+AIDA	Peripheral blood mononuclear cells of healthy adults	1146032	Fine-subtype evaluation; program enrichment; program scoring; transfer	CELLxGENE Discover	Dataset ID c838aec3-03ef-4398-b882-0e3912abfff0; version f89a12c2-7a3b-415b-ab87-bbc550fe17f4
+HIHA	Peripheral blood mononuclear cells of healthy children and adults seronegative for cytomegalovirus	1053412	Fine-subtype evaluation; program enrichment; program scoring; transfer	CELLxGENE Discover	Dataset ID e522d2cd-7927-4e59-a4ed-064009569279; version c1ce03ce-4b71-4b8d-b695-c3cec99cdfc2
+Wells	Immune cells from the blood of organ donors	1034750	Fine-subtype evaluation; program enrichment; program scoring; transfer	CELLxGENE Discover	Dataset ID 1b350d0a-4535-4879-beb6-1142f3f94947; version 589324ee-ce60-4295-843f-29a52894a522
+Ren	Healthy-donor blood	164945	Fine-subtype evaluation; program enrichment; program scoring; transfer; other sets of subtypes; broad cell-type evaluation	CellTypist Blood; GSE158055	
+Zhao	Immune cells from blood, liver and spleen	57614	Fine-subtype evaluation; reference analyses; program enrichment; transfer; other sets of subtypes; cell-cycle comparison	GSE125188	
+Human Lung Cell Atlas	Healthy respiratory epithelium, including nasal tissue	523027	Fine-subtype evaluation; program enrichment; program scoring; transfer; other sets of subtypes	CELLxGENE Census 2025-11-08	Dataset ID 9f222629-9e39-47d0-b83f-e08d610c7479
+Madissoon	Epithelium of the trachea, bronchi and lung parenchyma of organ donors (cells and nuclei)	118889	Fine-subtype evaluation; program enrichment; program scoring; transfer	CELLxGENE Discover	Dataset ID 093d3bfe-6f0f-4ac0-a7a1-829f94d0a49f; version dea9f35e-1be6-4240-919d-7eb2f471cbe9
+CellRef	Epithelium of normal lung parenchyma and bronchial submucosal glands	111654	Fine-subtype evaluation; program enrichment; program scoring; transfer	LungMAP LMEX0000004396; CELLxGENE Discover	Dataset ID eb499fd8-7000-419f-8854-926b9b61b11f; version d6184057-2178-4946-b9b1-dc56543a77aa
+Rustam	Normal airway and alveolar epithelium	96325	Fine-subtype evaluation; program enrichment; program scoring; transfer; other sets of subtypes	CELLxGENE Census 2025-11-08	Dataset ID b61a921b-7fa3-4b42-b455-aaaf32447920
+Natri	Normal peripheral-lung epithelium	56232	Fine-subtype evaluation; program enrichment; program scoring; transfer; other sets of subtypes	CELLxGENE Census 2025-11-08	Dataset ID f14bc322-1322-4184-8d16-409557525ea5
+Kong	Normal terminal-ileum epithelium	32912	Fine-subtype evaluation; program enrichment; program scoring; transfer; other sets of subtypes	CELLxGENE Census 2025-11-08	Dataset ID fe4b89d5-461e-440c-a5a8-621b37b122c0
+Burclaff	Normal colonic epithelium from organ donors	11450	Fine-subtype evaluation; program enrichment; transfer; other sets of subtypes	CELLxGENE Census 2025-11-08	Dataset ID 019c7af2-c827-4454-9970-44d5e39ce068
+Hickey	Normal colonic epithelium (nuclei)	72269	Fine-subtype evaluation; program enrichment; program scoring; transfer; other sets of subtypes	Zenodo 7675308	
+HTAN	Normal colonic epithelium	7649	Fine-subtype evaluation; program enrichment; program scoring; transfer	CELLxGENE Discover	Dataset IDs e40c6272-af77-4a10-9385-62a398884f27 (version 9da034b0-de48-47ab-97f6-21b5f2dbd1a4) and d6dfdef1-406d-4efb-808c-3c5eddbfe0cb (version 6f8f0b95-3779-4c0e-824d-4810c39f008c)
+IBDverse	Terminal-ileum epithelium of donors without inflammatory bowel disease	71008	Fine-subtype evaluation; program enrichment; program scoring; transfer	CELLxGENE Discover	Dataset ID 5e9d9956-b1f8-4b59-9c67-91d13b47c8bd; version 8cb948cc-d38f-4f62-940b-4a3d2c1e96c6
+Tabula Sapiens	Small-intestinal epithelium of organ donors	25447	Fine-subtype evaluation; program enrichment; transfer	CELLxGENE Discover	Dataset ID a357414d-2042-4eb5-95f0-c58604a18bdd; version 6db4dfe6-d421-4287-a9dc-22eaa59be966
+Rexach	Motor, insular and visual cortex of control donors (nuclei)	98790	Fine-subtype evaluation; program scoring; transfer; other sets of subtypes	CELLxGENE Census 2025-11-08	Dataset ID ac0c6561-7a48-4185-af6f-af799f699172
+Gittings	Frontal cortex of control donors (nuclei)	73463	Fine-subtype evaluation; program scoring; transfer; other sets of subtypes	CELLxGENE Census 2025-11-08	Dataset IDs 3b8b5de4-3aa1-4ac6-8890-8d03c8219981 and 98f5d518-1e60-4307-b732-ab045cd3cbc2
+Maitra	Dorsolateral prefrontal cortex of control donors (nuclei)	65900	Fine-subtype evaluation; program scoring; transfer; other sets of subtypes	GSE213982	
+SEA-AD	Middle temporal gyrus of donors without Alzheimer’s disease neuropathology (nuclei)	152254	Fine-subtype evaluation; program scoring; transfer	SEA-AD, AWS Open Data; release of 22 June 2026	
+PsychAD	Dorsolateral prefrontal cortex of control donors (nuclei)	860781	Fine-subtype evaluation; program scoring; transfer	CELLxGENE Discover	Dataset ID 4442d412-91cb-4261-acca-8adf5fa04c11; version 8f8072c6-8ec1-41fa-bd05-827e84b57b63
+PD atlas	Motor, prefrontal and visual cortex of control donors (nuclei)	247360	Fine-subtype evaluation; program scoring; transfer	CELLxGENE Discover	Dataset ID d3cb449b-c2b1-4b50-a7f1-21203535fe61; version 0270e5e5-ce1d-4165-828e-699210189a92
+Domínguez Conde	Healthy-donor blood	26989	Transfer; other sets of subtypes; broad cell-type evaluation	CellTypist Blood; E-MTAB-11536	
+Stephenson	Healthy-donor blood	97008	Transfer; other sets of subtypes; broad cell-type evaluation	CellTypist Blood; E-MTAB-10026	
+Yoshida	Healthy-donor blood	46808	Other sets of subtypes; broad cell-type evaluation	CellTypist Blood; GSE168215	
+Hao	Peripheral blood mononuclear cells (natural killer cells analysed)	53144	Other sets of subtypes	GSE164378	
+Smillie	Normal colonic epithelium	32149	Other sets of subtypes	CELLxGENE Discover	Asset/version ID 774d77e7-210d-4237-8ca8-8d2bb841a2e4
+pbmc3k	Peripheral blood mononuclear cells	2638	Broad cell-type evaluation	10x Genomics; TENxPBMCData	
+Smart-seq3 PBMC	Peripheral blood mononuclear cells	2843	Broad cell-type evaluation	E-MTAB-8735	
+CITE-seq CBMC	Cord-blood mononuclear cells	7634	Broad cell-type evaluation	GSE100866	
+Lawlor	Pancreatic islets	368	Broad cell-type evaluation	GSE86469	
+Baron	Pancreatic islets	8569	Strong-marker control	GSE84133	
+Zeng	Bone-marrow haematopoietic cells	263159	Cell-cycle comparison	CELLxGENE Discover	Asset ID 4d7b34ed-d725-43eb-865f-87be6a467323

@@ -1,0 +1,1864 @@
+program,lineage,state,comp,cls,k_recast,k_limma,hit_recast,hit_limma
+FOXP3,e_cd4_aida,Tcm/Naive helper T cells,CD4 T,U,0,0,False,False
+FOXP3,tf_cd4_ren,Tcm/Naive helper T cells,CD4 T,U,1,1,False,False
+FOXP3,e_cd4_aida,Tem/Effector helper T cells,CD4 T,U,0,0,False,False
+FOXP3,tf_cd4_ren,Tem/Effector helper T cells,CD4 T,U,0,0,False,False
+FOXP3,e_cd4_aida,Tem/Temra helper T cells,CD4 T,U,0,0,False,False
+FOXP3,tf_cd4_ren,Tem/Temra helper T cells,CD4 T,U,0,0,False,False
+FOXP3,e_cd4_aida,Regulatory T cells,CD4 T,E,4,3,True,True
+FOXP3,tf_cd4_ren,Regulatory T cells,CD4 T,E,3,3,True,True
+FOXP3,e_cd8_hiha,Tcm/Naive cytotoxic T cells,CD8 T,U,0,0,False,False
+FOXP3,tf_cd8_ren,Tcm/Naive cytotoxic T cells,CD8 T,U,0,0,False,False
+FOXP3,e_cd8_hiha,Tem/Temra cytotoxic T cells,CD8 T,U,0,0,False,False
+FOXP3,tf_cd8_ren,Tem/Temra cytotoxic T cells,CD8 T,U,1,0,False,False
+FOXP3,tf_cd8_ren,Tem/Trm cytotoxic T cells,CD8 T,U,0,0,False,False
+FOXP3,e_cd8_hiha,MAIT cells,CD8 T,U,0,0,False,False
+FOXP3,tf_cd8_ren,MAIT cells,CD8 T,U,0,0,False,False
+FOXP3,e_cd8_hiha,gdT,CD8 T,U,0,0,False,False
+FOXP3,tf_cd8_ren,gdT,CD8 T,U,0,0,False,False
+FOXP3,e_nk_hiha,NK_CD56bright,NK,U,0,0,False,False
+FOXP3,fs_nk_zhao,CX3CR1+ NK,NK,U,1,0,False,False
+FOXP3,e_nk_hiha,NK,NK,U,1,1,False,False
+FOXP3,e_b_hiha,Naive B cells,B / ASC,U,0,0,False,False
+FOXP3,tf_b_ren,Naive B cells,B / ASC,U,0,0,False,False
+FOXP3,e_b_hiha,Memory B cells,B / ASC,U,0,0,False,False
+FOXP3,e_asc_wells,cycling ASC,B / ASC,U,0,0,False,False
+FOXP3,fs_asc_zhao,cycling ASC,B / ASC,U,0,0,False,False
+FOXP3,e_asc_wells,noncycling ASC,B / ASC,U,0,0,False,False
+FOXP3,fs_asc_zhao,noncycling ASC,B / ASC,U,0,0,False,False
+FOXP3,e_mono_aida,Classical monocytes,Mono,U,0,0,False,False
+FOXP3,tf_mono_ren,Classical monocytes,Mono,U,0,0,False,False
+FOXP3,e_mono_aida,Non-classical monocytes,Mono,U,1,1,False,False
+FOXP3,tf_mono_ren,Non-classical monocytes,Mono,U,1,1,False,False
+FOXP3,e_lung_cellref,AT1,Lung,U,0,0,False,False
+FOXP3,e_lung_hlca,AT1,Lung,U,0,0,False,False
+FOXP3,e_lung_madissoon,AT1,Lung,U,0,0,False,False
+FOXP3,e_lung_natri,AT1,Lung,U,0,0,False,False
+FOXP3,fs37_lung_rustam,AT1,Lung,U,0,0,False,False
+FOXP3,e_lung_cellref,AT2,Lung,U,0,0,False,False
+FOXP3,e_lung_hlca,AT2,Lung,U,0,0,False,False
+FOXP3,e_lung_madissoon,AT2,Lung,U,0,0,False,False
+FOXP3,e_lung_natri,AT2,Lung,U,0,0,False,False
+FOXP3,fs37_lung_rustam,AT2,Lung,U,0,0,False,False
+FOXP3,e_lung_cellref,basal,Lung,U,0,0,False,False
+FOXP3,e_lung_hlca,basal,Lung,U,0,0,False,False
+FOXP3,e_lung_madissoon,basal,Lung,U,0,0,False,False
+FOXP3,e_lung_natri,basal,Lung,U,0,0,False,False
+FOXP3,fs37_lung_rustam,basal,Lung,U,0,0,False,False
+FOXP3,e_lung_cellref,club,Lung,U,0,0,False,False
+FOXP3,e_lung_hlca,club,Lung,U,0,0,False,False
+FOXP3,e_lung_madissoon,club,Lung,U,0,0,False,False
+FOXP3,fs37_lung_rustam,club,Lung,U,0,0,False,False
+FOXP3,e_lung_cellref,ciliated,Lung,U,0,0,False,False
+FOXP3,e_lung_hlca,ciliated,Lung,U,0,0,False,False
+FOXP3,e_lung_madissoon,ciliated,Lung,U,0,0,False,False
+FOXP3,e_lung_natri,ciliated,Lung,U,0,0,False,False
+FOXP3,fs37_lung_rustam,ciliated,Lung,U,0,0,False,False
+FOXP3,e_lung_hlca,ionocyte,Lung,U,0,0,False,False
+FOXP3,fs37_lung_rustam,ionocyte,Lung,U,0,0,False,False
+FOXP3,e_gut_htan,enterocyte,Intestine,U,0,0,False,False
+FOXP3,e_gut_ibdverse,enterocyte,Intestine,U,0,0,False,False
+FOXP3,e_gut_tabula,enterocyte,Intestine,U,0,0,False,False
+FOXP3,fs37_gut_burclaff,enterocyte,Intestine,U,0,0,False,False
+FOXP3,fs37_gut_hickey,enterocyte,Intestine,U,0,0,False,False
+FOXP3,fs37_gut_kong,enterocyte,Intestine,U,0,0,False,False
+FOXP3,e_gut_htan,goblet,Intestine,U,0,0,False,False
+FOXP3,e_gut_ibdverse,goblet,Intestine,U,0,0,False,False
+FOXP3,e_gut_tabula,goblet,Intestine,U,0,0,False,False
+FOXP3,fs37_gut_burclaff,goblet,Intestine,U,0,0,False,False
+FOXP3,fs37_gut_hickey,goblet,Intestine,U,0,0,False,False
+FOXP3,fs37_gut_kong,goblet,Intestine,U,0,0,False,False
+FOXP3,e_gut_htan,tuft,Intestine,U,0,0,False,False
+FOXP3,e_gut_ibdverse,tuft,Intestine,U,0,0,False,False
+FOXP3,e_gut_tabula,tuft,Intestine,U,0,0,False,False
+FOXP3,fs37_gut_burclaff,tuft,Intestine,U,0,0,False,False
+FOXP3,fs37_gut_hickey,tuft,Intestine,U,0,0,False,False
+FOXP3,fs37_gut_kong,tuft,Intestine,U,0,0,False,False
+FOXP3,e_gut_htan,enteroendocrine,Intestine,U,0,0,False,False
+FOXP3,e_gut_ibdverse,enteroendocrine,Intestine,U,0,0,False,False
+FOXP3,e_gut_tabula,enteroendocrine,Intestine,U,0,0,False,False
+FOXP3,fs37_gut_burclaff,enteroendocrine,Intestine,U,0,0,False,False
+FOXP3,fs37_gut_hickey,enteroendocrine,Intestine,U,0,0,False,False
+FOXP3,fs37_gut_kong,enteroendocrine,Intestine,U,0,0,False,False
+TCF/LEF–β-catenin targets,e_cd4_aida,Tcm/Naive helper T cells,CD4 T,E,2,1,True,False
+TCF/LEF–β-catenin targets,tf_cd4_ren,Tcm/Naive helper T cells,CD4 T,E,1,1,False,False
+TCF/LEF–β-catenin targets,e_cd4_aida,Tem/Effector helper T cells,CD4 T,U,0,0,False,False
+TCF/LEF–β-catenin targets,tf_cd4_ren,Tem/Effector helper T cells,CD4 T,U,0,0,False,False
+TCF/LEF–β-catenin targets,e_cd4_aida,Tem/Temra helper T cells,CD4 T,U,0,0,False,False
+TCF/LEF–β-catenin targets,tf_cd4_ren,Tem/Temra helper T cells,CD4 T,U,0,0,False,False
+TCF/LEF–β-catenin targets,e_cd4_aida,Regulatory T cells,CD4 T,U,0,0,False,False
+TCF/LEF–β-catenin targets,tf_cd4_ren,Regulatory T cells,CD4 T,U,0,0,False,False
+TCF/LEF–β-catenin targets,e_cd8_hiha,Tcm/Naive cytotoxic T cells,CD8 T,E,1,1,False,False
+TCF/LEF–β-catenin targets,tf_cd8_ren,Tcm/Naive cytotoxic T cells,CD8 T,E,2,1,True,False
+TCF/LEF–β-catenin targets,e_cd8_hiha,Tem/Temra cytotoxic T cells,CD8 T,U,0,0,False,False
+TCF/LEF–β-catenin targets,tf_cd8_ren,Tem/Temra cytotoxic T cells,CD8 T,U,0,0,False,False
+TCF/LEF–β-catenin targets,tf_cd8_ren,Tem/Trm cytotoxic T cells,CD8 T,U,0,0,False,False
+TCF/LEF–β-catenin targets,e_cd8_hiha,MAIT cells,CD8 T,U,0,0,False,False
+TCF/LEF–β-catenin targets,tf_cd8_ren,MAIT cells,CD8 T,U,0,0,False,False
+TCF/LEF–β-catenin targets,e_cd8_hiha,gdT,CD8 T,U,0,0,False,False
+TCF/LEF–β-catenin targets,tf_cd8_ren,gdT,CD8 T,U,0,0,False,False
+TCF/LEF–β-catenin targets,e_nk_hiha,NK_CD56bright,NK,U,0,0,False,False
+TCF/LEF–β-catenin targets,fs_nk_zhao,CX3CR1+ NK,NK,U,0,0,False,False
+TCF/LEF–β-catenin targets,e_nk_hiha,NK,NK,U,0,0,False,False
+TCF/LEF–β-catenin targets,e_b_hiha,Naive B cells,B / ASC,U,0,0,False,False
+TCF/LEF–β-catenin targets,tf_b_ren,Naive B cells,B / ASC,U,0,0,False,False
+TCF/LEF–β-catenin targets,e_b_hiha,Memory B cells,B / ASC,U,0,0,False,False
+TCF/LEF–β-catenin targets,e_asc_wells,cycling ASC,B / ASC,U,0,0,False,False
+TCF/LEF–β-catenin targets,fs_asc_zhao,cycling ASC,B / ASC,U,0,0,False,False
+TCF/LEF–β-catenin targets,e_asc_wells,noncycling ASC,B / ASC,U,0,0,False,False
+TCF/LEF–β-catenin targets,fs_asc_zhao,noncycling ASC,B / ASC,U,0,0,False,False
+TCF/LEF–β-catenin targets,e_mono_aida,Classical monocytes,Mono,U,0,0,False,False
+TCF/LEF–β-catenin targets,tf_mono_ren,Classical monocytes,Mono,U,0,0,False,False
+TCF/LEF–β-catenin targets,e_mono_aida,Non-classical monocytes,Mono,U,1,1,False,False
+TCF/LEF–β-catenin targets,tf_mono_ren,Non-classical monocytes,Mono,U,1,1,False,False
+TCF/LEF–β-catenin targets,e_lung_cellref,AT1,Lung,U,0,0,False,False
+TCF/LEF–β-catenin targets,e_lung_hlca,AT1,Lung,U,0,0,False,False
+TCF/LEF–β-catenin targets,e_lung_madissoon,AT1,Lung,U,0,0,False,False
+TCF/LEF–β-catenin targets,e_lung_natri,AT1,Lung,U,0,0,False,False
+TCF/LEF–β-catenin targets,fs37_lung_rustam,AT1,Lung,U,0,0,False,False
+TCF/LEF–β-catenin targets,e_lung_cellref,AT2,Lung,U,0,0,False,False
+TCF/LEF–β-catenin targets,e_lung_hlca,AT2,Lung,U,0,0,False,False
+TCF/LEF–β-catenin targets,e_lung_madissoon,AT2,Lung,U,0,0,False,False
+TCF/LEF–β-catenin targets,e_lung_natri,AT2,Lung,U,0,0,False,False
+TCF/LEF–β-catenin targets,fs37_lung_rustam,AT2,Lung,U,0,0,False,False
+TCF/LEF–β-catenin targets,e_lung_cellref,basal,Lung,U,0,0,False,False
+TCF/LEF–β-catenin targets,e_lung_hlca,basal,Lung,U,0,0,False,False
+TCF/LEF–β-catenin targets,e_lung_madissoon,basal,Lung,U,0,0,False,False
+TCF/LEF–β-catenin targets,e_lung_natri,basal,Lung,U,0,0,False,False
+TCF/LEF–β-catenin targets,fs37_lung_rustam,basal,Lung,U,1,0,False,False
+TCF/LEF–β-catenin targets,e_lung_cellref,club,Lung,U,0,0,False,False
+TCF/LEF–β-catenin targets,e_lung_hlca,club,Lung,U,0,0,False,False
+TCF/LEF–β-catenin targets,e_lung_madissoon,club,Lung,U,0,0,False,False
+TCF/LEF–β-catenin targets,fs37_lung_rustam,club,Lung,U,0,0,False,False
+TCF/LEF–β-catenin targets,e_lung_cellref,ciliated,Lung,U,0,0,False,False
+TCF/LEF–β-catenin targets,e_lung_hlca,ciliated,Lung,U,0,0,False,False
+TCF/LEF–β-catenin targets,e_lung_madissoon,ciliated,Lung,U,0,0,False,False
+TCF/LEF–β-catenin targets,e_lung_natri,ciliated,Lung,U,0,0,False,False
+TCF/LEF–β-catenin targets,fs37_lung_rustam,ciliated,Lung,U,0,0,False,False
+TCF/LEF–β-catenin targets,e_lung_hlca,ionocyte,Lung,U,0,0,False,False
+TCF/LEF–β-catenin targets,fs37_lung_rustam,ionocyte,Lung,U,0,0,False,False
+TCF/LEF–β-catenin targets,e_gut_htan,enterocyte,Intestine,U,0,0,False,False
+TCF/LEF–β-catenin targets,e_gut_ibdverse,enterocyte,Intestine,U,0,0,False,False
+TCF/LEF–β-catenin targets,e_gut_tabula,enterocyte,Intestine,U,0,0,False,False
+TCF/LEF–β-catenin targets,fs37_gut_burclaff,enterocyte,Intestine,U,0,0,False,False
+TCF/LEF–β-catenin targets,fs37_gut_hickey,enterocyte,Intestine,U,1,0,False,False
+TCF/LEF–β-catenin targets,fs37_gut_kong,enterocyte,Intestine,U,0,0,False,False
+TCF/LEF–β-catenin targets,e_gut_htan,goblet,Intestine,U,0,0,False,False
+TCF/LEF–β-catenin targets,e_gut_ibdverse,goblet,Intestine,U,0,0,False,False
+TCF/LEF–β-catenin targets,e_gut_tabula,goblet,Intestine,U,0,0,False,False
+TCF/LEF–β-catenin targets,fs37_gut_burclaff,goblet,Intestine,U,0,0,False,False
+TCF/LEF–β-catenin targets,fs37_gut_hickey,goblet,Intestine,U,0,0,False,False
+TCF/LEF–β-catenin targets,fs37_gut_kong,goblet,Intestine,U,0,0,False,False
+TCF/LEF–β-catenin targets,e_gut_htan,tuft,Intestine,U,0,0,False,False
+TCF/LEF–β-catenin targets,e_gut_ibdverse,tuft,Intestine,U,0,0,False,False
+TCF/LEF–β-catenin targets,e_gut_tabula,tuft,Intestine,U,0,0,False,False
+TCF/LEF–β-catenin targets,fs37_gut_burclaff,tuft,Intestine,U,0,0,False,False
+TCF/LEF–β-catenin targets,fs37_gut_hickey,tuft,Intestine,U,0,0,False,False
+TCF/LEF–β-catenin targets,fs37_gut_kong,tuft,Intestine,U,0,0,False,False
+TCF/LEF–β-catenin targets,e_gut_htan,enteroendocrine,Intestine,U,0,0,False,False
+TCF/LEF–β-catenin targets,e_gut_ibdverse,enteroendocrine,Intestine,U,0,0,False,False
+TCF/LEF–β-catenin targets,e_gut_tabula,enteroendocrine,Intestine,U,0,0,False,False
+TCF/LEF–β-catenin targets,fs37_gut_burclaff,enteroendocrine,Intestine,U,0,0,False,False
+TCF/LEF–β-catenin targets,fs37_gut_hickey,enteroendocrine,Intestine,U,0,0,False,False
+TCF/LEF–β-catenin targets,fs37_gut_kong,enteroendocrine,Intestine,U,0,0,False,False
+TBX21,e_cd4_aida,Tcm/Naive helper T cells,CD4 T,U,0,0,False,False
+TBX21,tf_cd4_ren,Tcm/Naive helper T cells,CD4 T,U,0,0,False,False
+TBX21,e_cd4_aida,Tem/Effector helper T cells,CD4 T,U,1,0,False,False
+TBX21,tf_cd4_ren,Tem/Effector helper T cells,CD4 T,U,0,0,False,False
+TBX21,e_cd4_aida,Tem/Temra helper T cells,CD4 T,E,2,0,True,False
+TBX21,tf_cd4_ren,Tem/Temra helper T cells,CD4 T,E,1,0,False,False
+TBX21,e_cd4_aida,Regulatory T cells,CD4 T,U,1,0,False,False
+TBX21,tf_cd4_ren,Regulatory T cells,CD4 T,U,0,0,False,False
+TBX21,e_cd8_hiha,Tcm/Naive cytotoxic T cells,CD8 T,U,1,0,False,False
+TBX21,tf_cd8_ren,Tcm/Naive cytotoxic T cells,CD8 T,U,0,0,False,False
+TBX21,e_cd8_hiha,Tem/Temra cytotoxic T cells,CD8 T,E,2,1,True,False
+TBX21,tf_cd8_ren,Tem/Temra cytotoxic T cells,CD8 T,E,2,0,False,False
+TBX21,tf_cd8_ren,Tem/Trm cytotoxic T cells,CD8 T,U,0,2,False,False
+TBX21,e_cd8_hiha,MAIT cells,CD8 T,E,0,0,False,False
+TBX21,tf_cd8_ren,MAIT cells,CD8 T,E,0,0,False,False
+TBX21,e_cd8_hiha,gdT,CD8 T,E,0,0,False,False
+TBX21,tf_cd8_ren,gdT,CD8 T,E,1,0,False,False
+TBX21,e_nk_hiha,NK_CD56bright,NK,U,0,0,False,False
+TBX21,fs_nk_zhao,CX3CR1+ NK,NK,E,0,0,False,False
+TBX21,e_nk_hiha,NK,NK,E,1,1,False,False
+TBX21,e_b_hiha,Naive B cells,B / ASC,U,0,0,False,False
+TBX21,tf_b_ren,Naive B cells,B / ASC,U,0,0,False,False
+TBX21,e_b_hiha,Memory B cells,B / ASC,U,0,0,False,False
+TBX21,e_asc_wells,cycling ASC,B / ASC,U,0,0,False,False
+TBX21,fs_asc_zhao,cycling ASC,B / ASC,U,0,0,False,False
+TBX21,e_asc_wells,noncycling ASC,B / ASC,U,0,0,False,False
+TBX21,fs_asc_zhao,noncycling ASC,B / ASC,U,0,0,False,False
+TBX21,e_mono_aida,Classical monocytes,Mono,U,0,0,False,False
+TBX21,tf_mono_ren,Classical monocytes,Mono,U,0,0,False,False
+TBX21,e_mono_aida,Non-classical monocytes,Mono,U,0,0,False,False
+TBX21,tf_mono_ren,Non-classical monocytes,Mono,U,0,0,False,False
+TBX21,e_lung_cellref,AT1,Lung,U,0,0,False,False
+TBX21,e_lung_hlca,AT1,Lung,U,0,0,False,False
+TBX21,e_lung_madissoon,AT1,Lung,U,0,0,False,False
+TBX21,e_lung_natri,AT1,Lung,U,0,0,False,False
+TBX21,fs37_lung_rustam,AT1,Lung,U,0,0,False,False
+TBX21,e_lung_cellref,AT2,Lung,U,0,0,False,False
+TBX21,e_lung_hlca,AT2,Lung,U,0,0,False,False
+TBX21,e_lung_madissoon,AT2,Lung,U,0,0,False,False
+TBX21,e_lung_natri,AT2,Lung,U,0,0,False,False
+TBX21,fs37_lung_rustam,AT2,Lung,U,0,0,False,False
+TBX21,e_lung_cellref,basal,Lung,U,0,0,False,False
+TBX21,e_lung_hlca,basal,Lung,U,0,0,False,False
+TBX21,e_lung_madissoon,basal,Lung,U,0,0,False,False
+TBX21,e_lung_natri,basal,Lung,U,0,0,False,False
+TBX21,fs37_lung_rustam,basal,Lung,U,0,0,False,False
+TBX21,e_lung_cellref,club,Lung,U,0,0,False,False
+TBX21,e_lung_hlca,club,Lung,U,0,0,False,False
+TBX21,e_lung_madissoon,club,Lung,U,0,0,False,False
+TBX21,fs37_lung_rustam,club,Lung,U,0,0,False,False
+TBX21,e_lung_cellref,ciliated,Lung,U,0,0,False,False
+TBX21,e_lung_hlca,ciliated,Lung,U,0,0,False,False
+TBX21,e_lung_madissoon,ciliated,Lung,U,0,0,False,False
+TBX21,e_lung_natri,ciliated,Lung,U,0,0,False,False
+TBX21,fs37_lung_rustam,ciliated,Lung,U,0,0,False,False
+TBX21,e_lung_hlca,ionocyte,Lung,U,0,0,False,False
+TBX21,fs37_lung_rustam,ionocyte,Lung,U,0,0,False,False
+TBX21,e_gut_htan,enterocyte,Intestine,U,0,0,False,False
+TBX21,e_gut_ibdverse,enterocyte,Intestine,U,0,0,False,False
+TBX21,e_gut_tabula,enterocyte,Intestine,U,0,0,False,False
+TBX21,fs37_gut_burclaff,enterocyte,Intestine,U,0,0,False,False
+TBX21,fs37_gut_hickey,enterocyte,Intestine,U,0,0,False,False
+TBX21,fs37_gut_kong,enterocyte,Intestine,U,0,0,False,False
+TBX21,e_gut_htan,goblet,Intestine,U,0,0,False,False
+TBX21,e_gut_ibdverse,goblet,Intestine,U,0,0,False,False
+TBX21,e_gut_tabula,goblet,Intestine,U,0,0,False,False
+TBX21,fs37_gut_burclaff,goblet,Intestine,U,0,0,False,False
+TBX21,fs37_gut_hickey,goblet,Intestine,U,0,0,False,False
+TBX21,fs37_gut_kong,goblet,Intestine,U,0,0,False,False
+TBX21,e_gut_htan,tuft,Intestine,U,0,0,False,False
+TBX21,e_gut_ibdverse,tuft,Intestine,U,0,0,False,False
+TBX21,e_gut_tabula,tuft,Intestine,U,0,0,False,False
+TBX21,fs37_gut_burclaff,tuft,Intestine,U,0,0,False,False
+TBX21,fs37_gut_hickey,tuft,Intestine,U,0,0,False,False
+TBX21,fs37_gut_kong,tuft,Intestine,U,0,0,False,False
+TBX21,e_gut_htan,enteroendocrine,Intestine,U,0,0,False,False
+TBX21,e_gut_ibdverse,enteroendocrine,Intestine,U,0,0,False,False
+TBX21,e_gut_tabula,enteroendocrine,Intestine,U,0,0,False,False
+TBX21,fs37_gut_burclaff,enteroendocrine,Intestine,U,0,0,False,False
+TBX21,fs37_gut_hickey,enteroendocrine,Intestine,U,0,0,False,False
+TBX21,fs37_gut_kong,enteroendocrine,Intestine,U,0,0,False,False
+leukocyte cytotoxicity,e_cd4_aida,Tcm/Naive helper T cells,CD4 T,U,0,0,False,False
+leukocyte cytotoxicity,tf_cd4_ren,Tcm/Naive helper T cells,CD4 T,U,0,0,False,False
+leukocyte cytotoxicity,e_cd4_aida,Tem/Effector helper T cells,CD4 T,U,2,1,False,False
+leukocyte cytotoxicity,tf_cd4_ren,Tem/Effector helper T cells,CD4 T,U,0,1,False,False
+leukocyte cytotoxicity,e_cd4_aida,Tem/Temra helper T cells,CD4 T,E,2,2,False,False
+leukocyte cytotoxicity,tf_cd4_ren,Tem/Temra helper T cells,CD4 T,E,3,3,True,True
+leukocyte cytotoxicity,e_cd4_aida,Regulatory T cells,CD4 T,U,1,1,False,False
+leukocyte cytotoxicity,tf_cd4_ren,Regulatory T cells,CD4 T,U,1,1,False,False
+leukocyte cytotoxicity,e_cd8_hiha,Tcm/Naive cytotoxic T cells,CD8 T,U,0,0,False,False
+leukocyte cytotoxicity,tf_cd8_ren,Tcm/Naive cytotoxic T cells,CD8 T,U,0,0,False,False
+leukocyte cytotoxicity,e_cd8_hiha,Tem/Temra cytotoxic T cells,CD8 T,E,2,2,False,False
+leukocyte cytotoxicity,tf_cd8_ren,Tem/Temra cytotoxic T cells,CD8 T,E,4,3,True,True
+leukocyte cytotoxicity,tf_cd8_ren,Tem/Trm cytotoxic T cells,CD8 T,E,1,0,False,False
+leukocyte cytotoxicity,e_cd8_hiha,MAIT cells,CD8 T,E,3,3,True,True
+leukocyte cytotoxicity,tf_cd8_ren,MAIT cells,CD8 T,E,3,2,True,False
+leukocyte cytotoxicity,e_cd8_hiha,gdT,CD8 T,E,6,3,True,True
+leukocyte cytotoxicity,tf_cd8_ren,gdT,CD8 T,E,5,3,True,True
+leukocyte cytotoxicity,e_nk_hiha,NK_CD56bright,NK,U,3,3,True,False
+leukocyte cytotoxicity,fs_nk_zhao,CX3CR1+ NK,NK,E,3,2,True,False
+leukocyte cytotoxicity,e_nk_hiha,NK,NK,E,3,4,True,True
+leukocyte cytotoxicity,e_b_hiha,Naive B cells,B / ASC,U,0,0,False,False
+leukocyte cytotoxicity,tf_b_ren,Naive B cells,B / ASC,U,0,1,False,False
+leukocyte cytotoxicity,e_b_hiha,Memory B cells,B / ASC,U,0,4,False,True
+leukocyte cytotoxicity,e_asc_wells,cycling ASC,B / ASC,U,1,0,False,False
+leukocyte cytotoxicity,fs_asc_zhao,cycling ASC,B / ASC,U,0,0,False,False
+leukocyte cytotoxicity,e_asc_wells,noncycling ASC,B / ASC,U,0,0,False,False
+leukocyte cytotoxicity,fs_asc_zhao,noncycling ASC,B / ASC,U,1,0,False,False
+leukocyte cytotoxicity,e_mono_aida,Classical monocytes,Mono,U,1,1,False,False
+leukocyte cytotoxicity,tf_mono_ren,Classical monocytes,Mono,U,0,0,False,False
+leukocyte cytotoxicity,e_mono_aida,Non-classical monocytes,Mono,U,2,1,False,False
+leukocyte cytotoxicity,tf_mono_ren,Non-classical monocytes,Mono,U,1,1,False,False
+leukocyte cytotoxicity,e_lung_cellref,AT1,Lung,U,2,2,False,False
+leukocyte cytotoxicity,e_lung_hlca,AT1,Lung,U,1,2,False,False
+leukocyte cytotoxicity,e_lung_madissoon,AT1,Lung,U,0,1,False,False
+leukocyte cytotoxicity,e_lung_natri,AT1,Lung,U,2,2,False,False
+leukocyte cytotoxicity,fs37_lung_rustam,AT1,Lung,U,2,3,False,True
+leukocyte cytotoxicity,e_lung_cellref,AT2,Lung,U,0,1,False,False
+leukocyte cytotoxicity,e_lung_hlca,AT2,Lung,U,0,1,False,False
+leukocyte cytotoxicity,e_lung_madissoon,AT2,Lung,U,0,0,False,False
+leukocyte cytotoxicity,e_lung_natri,AT2,Lung,U,0,1,False,False
+leukocyte cytotoxicity,fs37_lung_rustam,AT2,Lung,U,0,1,False,False
+leukocyte cytotoxicity,e_lung_cellref,basal,Lung,U,0,0,False,False
+leukocyte cytotoxicity,e_lung_hlca,basal,Lung,U,0,0,False,False
+leukocyte cytotoxicity,e_lung_madissoon,basal,Lung,U,1,0,False,False
+leukocyte cytotoxicity,e_lung_natri,basal,Lung,U,0,0,False,False
+leukocyte cytotoxicity,fs37_lung_rustam,basal,Lung,U,0,0,False,False
+leukocyte cytotoxicity,e_lung_cellref,club,Lung,U,0,0,False,False
+leukocyte cytotoxicity,e_lung_hlca,club,Lung,U,0,0,False,False
+leukocyte cytotoxicity,e_lung_madissoon,club,Lung,U,0,0,False,False
+leukocyte cytotoxicity,fs37_lung_rustam,club,Lung,U,0,0,False,False
+leukocyte cytotoxicity,e_lung_cellref,ciliated,Lung,U,0,0,False,False
+leukocyte cytotoxicity,e_lung_hlca,ciliated,Lung,U,0,0,False,False
+leukocyte cytotoxicity,e_lung_madissoon,ciliated,Lung,U,0,0,False,False
+leukocyte cytotoxicity,e_lung_natri,ciliated,Lung,U,0,0,False,False
+leukocyte cytotoxicity,fs37_lung_rustam,ciliated,Lung,U,0,0,False,False
+leukocyte cytotoxicity,e_lung_hlca,ionocyte,Lung,U,1,1,False,False
+leukocyte cytotoxicity,fs37_lung_rustam,ionocyte,Lung,U,1,1,False,False
+leukocyte cytotoxicity,e_gut_htan,enterocyte,Intestine,U,0,0,False,False
+leukocyte cytotoxicity,e_gut_ibdverse,enterocyte,Intestine,U,0,0,False,False
+leukocyte cytotoxicity,e_gut_tabula,enterocyte,Intestine,U,0,0,False,False
+leukocyte cytotoxicity,fs37_gut_burclaff,enterocyte,Intestine,U,0,0,False,False
+leukocyte cytotoxicity,fs37_gut_hickey,enterocyte,Intestine,U,0,1,False,False
+leukocyte cytotoxicity,fs37_gut_kong,enterocyte,Intestine,U,1,0,False,False
+leukocyte cytotoxicity,e_gut_htan,goblet,Intestine,U,0,0,False,False
+leukocyte cytotoxicity,e_gut_ibdverse,goblet,Intestine,U,0,0,False,False
+leukocyte cytotoxicity,e_gut_tabula,goblet,Intestine,U,0,0,False,False
+leukocyte cytotoxicity,fs37_gut_burclaff,goblet,Intestine,U,0,0,False,False
+leukocyte cytotoxicity,fs37_gut_hickey,goblet,Intestine,U,0,0,False,False
+leukocyte cytotoxicity,fs37_gut_kong,goblet,Intestine,U,0,0,False,False
+leukocyte cytotoxicity,e_gut_htan,tuft,Intestine,U,0,0,False,False
+leukocyte cytotoxicity,e_gut_ibdverse,tuft,Intestine,U,0,0,False,False
+leukocyte cytotoxicity,e_gut_tabula,tuft,Intestine,U,0,0,False,False
+leukocyte cytotoxicity,fs37_gut_burclaff,tuft,Intestine,U,0,1,False,False
+leukocyte cytotoxicity,fs37_gut_hickey,tuft,Intestine,U,0,0,False,False
+leukocyte cytotoxicity,fs37_gut_kong,tuft,Intestine,U,0,0,False,False
+leukocyte cytotoxicity,e_gut_htan,enteroendocrine,Intestine,U,0,0,False,False
+leukocyte cytotoxicity,e_gut_ibdverse,enteroendocrine,Intestine,U,0,0,False,False
+leukocyte cytotoxicity,e_gut_tabula,enteroendocrine,Intestine,U,0,0,False,False
+leukocyte cytotoxicity,fs37_gut_burclaff,enteroendocrine,Intestine,U,0,0,False,False
+leukocyte cytotoxicity,fs37_gut_hickey,enteroendocrine,Intestine,U,0,0,False,False
+leukocyte cytotoxicity,fs37_gut_kong,enteroendocrine,Intestine,U,0,0,False,False
+RORC,e_cd4_aida,Tcm/Naive helper T cells,CD4 T,U,0,0,False,False
+RORC,tf_cd4_ren,Tcm/Naive helper T cells,CD4 T,U,0,0,False,False
+RORC,e_cd4_aida,Tem/Effector helper T cells,CD4 T,U,1,0,False,False
+RORC,tf_cd4_ren,Tem/Effector helper T cells,CD4 T,U,0,0,False,False
+RORC,e_cd4_aida,Tem/Temra helper T cells,CD4 T,U,0,0,False,False
+RORC,tf_cd4_ren,Tem/Temra helper T cells,CD4 T,U,0,0,False,False
+RORC,e_cd4_aida,Regulatory T cells,CD4 T,U,1,1,False,False
+RORC,tf_cd4_ren,Regulatory T cells,CD4 T,U,1,1,False,False
+RORC,e_cd8_hiha,Tcm/Naive cytotoxic T cells,CD8 T,U,0,0,False,False
+RORC,tf_cd8_ren,Tcm/Naive cytotoxic T cells,CD8 T,U,0,0,False,False
+RORC,e_cd8_hiha,Tem/Temra cytotoxic T cells,CD8 T,U,0,0,False,False
+RORC,tf_cd8_ren,Tem/Temra cytotoxic T cells,CD8 T,U,0,0,False,False
+RORC,tf_cd8_ren,Tem/Trm cytotoxic T cells,CD8 T,U,0,0,False,False
+RORC,e_cd8_hiha,MAIT cells,CD8 T,E,1,1,False,False
+RORC,tf_cd8_ren,MAIT cells,CD8 T,E,2,2,True,True
+RORC,e_cd8_hiha,gdT,CD8 T,U,1,0,False,False
+RORC,tf_cd8_ren,gdT,CD8 T,U,1,0,False,False
+RORC,e_nk_hiha,NK_CD56bright,NK,U,0,0,False,False
+RORC,fs_nk_zhao,CX3CR1+ NK,NK,U,0,0,False,False
+RORC,e_nk_hiha,NK,NK,U,0,0,False,False
+RORC,e_b_hiha,Naive B cells,B / ASC,U,0,0,False,False
+RORC,tf_b_ren,Naive B cells,B / ASC,U,0,0,False,False
+RORC,e_b_hiha,Memory B cells,B / ASC,U,0,0,False,False
+RORC,e_asc_wells,cycling ASC,B / ASC,U,0,0,False,False
+RORC,fs_asc_zhao,cycling ASC,B / ASC,U,0,0,False,False
+RORC,e_asc_wells,noncycling ASC,B / ASC,U,0,0,False,False
+RORC,fs_asc_zhao,noncycling ASC,B / ASC,U,0,0,False,False
+RORC,e_mono_aida,Classical monocytes,Mono,U,0,0,False,False
+RORC,tf_mono_ren,Classical monocytes,Mono,U,0,0,False,False
+RORC,e_mono_aida,Non-classical monocytes,Mono,U,0,0,False,False
+RORC,tf_mono_ren,Non-classical monocytes,Mono,U,0,0,False,False
+RORC,e_lung_cellref,AT1,Lung,U,0,0,False,False
+RORC,e_lung_hlca,AT1,Lung,U,0,0,False,False
+RORC,e_lung_madissoon,AT1,Lung,U,0,0,False,False
+RORC,e_lung_natri,AT1,Lung,U,0,0,False,False
+RORC,fs37_lung_rustam,AT1,Lung,U,0,0,False,False
+RORC,e_lung_cellref,AT2,Lung,U,0,0,False,False
+RORC,e_lung_hlca,AT2,Lung,U,0,0,False,False
+RORC,e_lung_madissoon,AT2,Lung,U,0,0,False,False
+RORC,e_lung_natri,AT2,Lung,U,0,0,False,False
+RORC,fs37_lung_rustam,AT2,Lung,U,0,0,False,False
+RORC,e_lung_cellref,basal,Lung,U,0,0,False,False
+RORC,e_lung_hlca,basal,Lung,U,0,0,False,False
+RORC,e_lung_madissoon,basal,Lung,U,0,0,False,False
+RORC,e_lung_natri,basal,Lung,U,0,0,False,False
+RORC,fs37_lung_rustam,basal,Lung,U,0,0,False,False
+RORC,e_lung_cellref,club,Lung,U,0,0,False,False
+RORC,e_lung_hlca,club,Lung,U,0,0,False,False
+RORC,e_lung_madissoon,club,Lung,U,0,0,False,False
+RORC,fs37_lung_rustam,club,Lung,U,0,0,False,False
+RORC,e_lung_cellref,ciliated,Lung,U,0,0,False,False
+RORC,e_lung_hlca,ciliated,Lung,U,0,0,False,False
+RORC,e_lung_madissoon,ciliated,Lung,U,0,0,False,False
+RORC,e_lung_natri,ciliated,Lung,U,0,0,False,False
+RORC,fs37_lung_rustam,ciliated,Lung,U,0,0,False,False
+RORC,e_lung_hlca,ionocyte,Lung,U,0,0,False,False
+RORC,fs37_lung_rustam,ionocyte,Lung,U,0,0,False,False
+RORC,e_gut_htan,enterocyte,Intestine,U,0,0,False,False
+RORC,e_gut_ibdverse,enterocyte,Intestine,U,0,0,False,False
+RORC,e_gut_tabula,enterocyte,Intestine,U,0,0,False,False
+RORC,fs37_gut_burclaff,enterocyte,Intestine,U,0,0,False,False
+RORC,fs37_gut_hickey,enterocyte,Intestine,U,0,0,False,False
+RORC,fs37_gut_kong,enterocyte,Intestine,U,0,0,False,False
+RORC,e_gut_htan,goblet,Intestine,U,0,0,False,False
+RORC,e_gut_ibdverse,goblet,Intestine,U,0,0,False,False
+RORC,e_gut_tabula,goblet,Intestine,U,0,0,False,False
+RORC,fs37_gut_burclaff,goblet,Intestine,U,0,0,False,False
+RORC,fs37_gut_hickey,goblet,Intestine,U,0,0,False,False
+RORC,fs37_gut_kong,goblet,Intestine,U,0,0,False,False
+RORC,e_gut_htan,tuft,Intestine,U,0,0,False,False
+RORC,e_gut_ibdverse,tuft,Intestine,U,0,0,False,False
+RORC,e_gut_tabula,tuft,Intestine,U,0,0,False,False
+RORC,fs37_gut_burclaff,tuft,Intestine,U,0,0,False,False
+RORC,fs37_gut_hickey,tuft,Intestine,U,0,0,False,False
+RORC,fs37_gut_kong,tuft,Intestine,U,0,0,False,False
+RORC,e_gut_htan,enteroendocrine,Intestine,U,0,0,False,False
+RORC,e_gut_ibdverse,enteroendocrine,Intestine,U,0,0,False,False
+RORC,e_gut_tabula,enteroendocrine,Intestine,U,0,0,False,False
+RORC,fs37_gut_burclaff,enteroendocrine,Intestine,U,0,0,False,False
+RORC,fs37_gut_hickey,enteroendocrine,Intestine,U,0,0,False,False
+RORC,fs37_gut_kong,enteroendocrine,Intestine,U,0,0,False,False
+chemokine receptor binding,e_cd4_aida,Tcm/Naive helper T cells,CD4 T,U,1,1,False,False
+chemokine receptor binding,tf_cd4_ren,Tcm/Naive helper T cells,CD4 T,U,1,1,False,False
+chemokine receptor binding,e_cd4_aida,Tem/Effector helper T cells,CD4 T,U,1,1,False,False
+chemokine receptor binding,tf_cd4_ren,Tem/Effector helper T cells,CD4 T,U,0,0,False,False
+chemokine receptor binding,e_cd4_aida,Tem/Temra helper T cells,CD4 T,U,2,1,False,False
+chemokine receptor binding,tf_cd4_ren,Tem/Temra helper T cells,CD4 T,U,2,1,False,False
+chemokine receptor binding,e_cd4_aida,Regulatory T cells,CD4 T,U,1,0,False,False
+chemokine receptor binding,tf_cd4_ren,Regulatory T cells,CD4 T,U,0,0,False,False
+chemokine receptor binding,e_cd8_hiha,Tcm/Naive cytotoxic T cells,CD8 T,U,1,1,False,False
+chemokine receptor binding,tf_cd8_ren,Tcm/Naive cytotoxic T cells,CD8 T,U,1,1,False,False
+chemokine receptor binding,e_cd8_hiha,Tem/Temra cytotoxic T cells,CD8 T,U,1,1,False,False
+chemokine receptor binding,tf_cd8_ren,Tem/Temra cytotoxic T cells,CD8 T,U,1,1,False,False
+chemokine receptor binding,tf_cd8_ren,Tem/Trm cytotoxic T cells,CD8 T,E,0,1,False,False
+chemokine receptor binding,e_cd8_hiha,MAIT cells,CD8 T,U,0,0,False,False
+chemokine receptor binding,tf_cd8_ren,MAIT cells,CD8 T,U,1,2,False,False
+chemokine receptor binding,e_cd8_hiha,gdT,CD8 T,U,0,1,False,False
+chemokine receptor binding,tf_cd8_ren,gdT,CD8 T,U,0,1,False,False
+chemokine receptor binding,e_nk_hiha,NK_CD56bright,NK,E,2,1,False,False
+chemokine receptor binding,fs_nk_zhao,CX3CR1+ NK,NK,U,1,0,False,False
+chemokine receptor binding,e_nk_hiha,NK,NK,U,3,1,True,False
+chemokine receptor binding,e_b_hiha,Naive B cells,B / ASC,U,0,0,False,False
+chemokine receptor binding,tf_b_ren,Naive B cells,B / ASC,U,0,0,False,False
+chemokine receptor binding,e_b_hiha,Memory B cells,B / ASC,U,0,0,False,False
+chemokine receptor binding,e_asc_wells,cycling ASC,B / ASC,U,0,0,False,False
+chemokine receptor binding,fs_asc_zhao,cycling ASC,B / ASC,U,0,0,False,False
+chemokine receptor binding,e_asc_wells,noncycling ASC,B / ASC,U,0,0,False,False
+chemokine receptor binding,fs_asc_zhao,noncycling ASC,B / ASC,U,0,0,False,False
+chemokine receptor binding,e_mono_aida,Classical monocytes,Mono,U,0,0,False,False
+chemokine receptor binding,tf_mono_ren,Classical monocytes,Mono,U,0,0,False,False
+chemokine receptor binding,e_mono_aida,Non-classical monocytes,Mono,U,0,0,False,False
+chemokine receptor binding,tf_mono_ren,Non-classical monocytes,Mono,U,0,0,False,False
+chemokine receptor binding,e_lung_cellref,AT1,Lung,U,0,0,False,False
+chemokine receptor binding,e_lung_hlca,AT1,Lung,U,0,0,False,False
+chemokine receptor binding,e_lung_madissoon,AT1,Lung,U,0,0,False,False
+chemokine receptor binding,e_lung_natri,AT1,Lung,U,0,0,False,False
+chemokine receptor binding,fs37_lung_rustam,AT1,Lung,U,0,0,False,False
+chemokine receptor binding,e_lung_cellref,AT2,Lung,U,0,0,False,False
+chemokine receptor binding,e_lung_hlca,AT2,Lung,U,0,0,False,False
+chemokine receptor binding,e_lung_madissoon,AT2,Lung,U,0,0,False,False
+chemokine receptor binding,e_lung_natri,AT2,Lung,U,0,0,False,False
+chemokine receptor binding,fs37_lung_rustam,AT2,Lung,U,0,0,False,False
+chemokine receptor binding,e_lung_cellref,basal,Lung,U,0,0,False,False
+chemokine receptor binding,e_lung_hlca,basal,Lung,U,1,0,False,False
+chemokine receptor binding,e_lung_madissoon,basal,Lung,U,0,0,False,False
+chemokine receptor binding,e_lung_natri,basal,Lung,U,0,0,False,False
+chemokine receptor binding,fs37_lung_rustam,basal,Lung,U,0,0,False,False
+chemokine receptor binding,e_lung_cellref,club,Lung,U,1,0,False,False
+chemokine receptor binding,e_lung_hlca,club,Lung,U,0,0,False,False
+chemokine receptor binding,e_lung_madissoon,club,Lung,U,0,0,False,False
+chemokine receptor binding,fs37_lung_rustam,club,Lung,U,0,0,False,False
+chemokine receptor binding,e_lung_cellref,ciliated,Lung,U,0,0,False,False
+chemokine receptor binding,e_lung_hlca,ciliated,Lung,U,0,0,False,False
+chemokine receptor binding,e_lung_madissoon,ciliated,Lung,U,0,0,False,False
+chemokine receptor binding,e_lung_natri,ciliated,Lung,U,0,0,False,False
+chemokine receptor binding,fs37_lung_rustam,ciliated,Lung,U,0,0,False,False
+chemokine receptor binding,e_lung_hlca,ionocyte,Lung,U,0,0,False,False
+chemokine receptor binding,fs37_lung_rustam,ionocyte,Lung,U,0,0,False,False
+chemokine receptor binding,e_gut_htan,enterocyte,Intestine,U,0,0,False,False
+chemokine receptor binding,e_gut_ibdverse,enterocyte,Intestine,U,0,0,False,False
+chemokine receptor binding,e_gut_tabula,enterocyte,Intestine,U,0,0,False,False
+chemokine receptor binding,fs37_gut_burclaff,enterocyte,Intestine,U,0,0,False,False
+chemokine receptor binding,fs37_gut_hickey,enterocyte,Intestine,U,0,0,False,False
+chemokine receptor binding,fs37_gut_kong,enterocyte,Intestine,U,0,0,False,False
+chemokine receptor binding,e_gut_htan,goblet,Intestine,U,0,0,False,False
+chemokine receptor binding,e_gut_ibdverse,goblet,Intestine,U,0,0,False,False
+chemokine receptor binding,e_gut_tabula,goblet,Intestine,U,0,0,False,False
+chemokine receptor binding,fs37_gut_burclaff,goblet,Intestine,U,0,0,False,False
+chemokine receptor binding,fs37_gut_hickey,goblet,Intestine,U,0,0,False,False
+chemokine receptor binding,fs37_gut_kong,goblet,Intestine,U,0,0,False,False
+chemokine receptor binding,e_gut_htan,tuft,Intestine,U,0,0,False,False
+chemokine receptor binding,e_gut_ibdverse,tuft,Intestine,U,0,0,False,False
+chemokine receptor binding,e_gut_tabula,tuft,Intestine,U,0,0,False,False
+chemokine receptor binding,fs37_gut_burclaff,tuft,Intestine,U,0,0,False,False
+chemokine receptor binding,fs37_gut_hickey,tuft,Intestine,U,0,0,False,False
+chemokine receptor binding,fs37_gut_kong,tuft,Intestine,U,0,0,False,False
+chemokine receptor binding,e_gut_htan,enteroendocrine,Intestine,U,0,0,False,False
+chemokine receptor binding,e_gut_ibdverse,enteroendocrine,Intestine,U,0,0,False,False
+chemokine receptor binding,e_gut_tabula,enteroendocrine,Intestine,U,0,0,False,False
+chemokine receptor binding,fs37_gut_burclaff,enteroendocrine,Intestine,U,0,0,False,False
+chemokine receptor binding,fs37_gut_hickey,enteroendocrine,Intestine,U,0,0,False,False
+chemokine receptor binding,fs37_gut_kong,enteroendocrine,Intestine,U,0,0,False,False
+E2F targets,e_cd4_aida,Tcm/Naive helper T cells,CD4 T,U,0,0,False,False
+E2F targets,tf_cd4_ren,Tcm/Naive helper T cells,CD4 T,U,0,0,False,False
+E2F targets,e_cd4_aida,Tem/Effector helper T cells,CD4 T,U,1,1,False,False
+E2F targets,tf_cd4_ren,Tem/Effector helper T cells,CD4 T,U,0,0,False,False
+E2F targets,e_cd4_aida,Tem/Temra helper T cells,CD4 T,U,0,0,False,False
+E2F targets,tf_cd4_ren,Tem/Temra helper T cells,CD4 T,U,0,0,False,False
+E2F targets,e_cd4_aida,Regulatory T cells,CD4 T,U,0,0,False,False
+E2F targets,tf_cd4_ren,Regulatory T cells,CD4 T,U,0,0,False,False
+E2F targets,e_cd8_hiha,Tcm/Naive cytotoxic T cells,CD8 T,U,0,0,False,False
+E2F targets,tf_cd8_ren,Tcm/Naive cytotoxic T cells,CD8 T,U,0,0,False,False
+E2F targets,e_cd8_hiha,Tem/Temra cytotoxic T cells,CD8 T,U,0,0,False,False
+E2F targets,tf_cd8_ren,Tem/Temra cytotoxic T cells,CD8 T,U,0,0,False,False
+E2F targets,tf_cd8_ren,Tem/Trm cytotoxic T cells,CD8 T,U,0,0,False,False
+E2F targets,e_cd8_hiha,MAIT cells,CD8 T,U,0,0,False,False
+E2F targets,tf_cd8_ren,MAIT cells,CD8 T,U,0,0,False,False
+E2F targets,e_cd8_hiha,gdT,CD8 T,U,0,0,False,False
+E2F targets,tf_cd8_ren,gdT,CD8 T,U,0,0,False,False
+E2F targets,e_nk_hiha,NK_CD56bright,NK,U,0,0,False,False
+E2F targets,fs_nk_zhao,CX3CR1+ NK,NK,U,0,0,False,False
+E2F targets,e_nk_hiha,NK,NK,U,0,0,False,False
+E2F targets,e_b_hiha,Naive B cells,B / ASC,U,0,0,False,False
+E2F targets,tf_b_ren,Naive B cells,B / ASC,U,0,0,False,False
+E2F targets,e_b_hiha,Memory B cells,B / ASC,U,0,0,False,False
+E2F targets,e_asc_wells,cycling ASC,B / ASC,E,3,1,True,False
+E2F targets,fs_asc_zhao,cycling ASC,B / ASC,E,1,4,False,True
+E2F targets,e_asc_wells,noncycling ASC,B / ASC,U,0,0,False,False
+E2F targets,fs_asc_zhao,noncycling ASC,B / ASC,U,0,1,False,False
+E2F targets,e_mono_aida,Classical monocytes,Mono,U,0,0,False,False
+E2F targets,tf_mono_ren,Classical monocytes,Mono,U,0,0,False,False
+E2F targets,e_mono_aida,Non-classical monocytes,Mono,U,0,0,False,False
+E2F targets,tf_mono_ren,Non-classical monocytes,Mono,U,0,0,False,False
+E2F targets,e_lung_cellref,AT1,Lung,U,0,0,False,False
+E2F targets,e_lung_hlca,AT1,Lung,U,0,0,False,False
+E2F targets,e_lung_madissoon,AT1,Lung,U,0,0,False,False
+E2F targets,e_lung_natri,AT1,Lung,U,0,0,False,False
+E2F targets,fs37_lung_rustam,AT1,Lung,U,0,0,False,False
+E2F targets,e_lung_cellref,AT2,Lung,U,0,0,False,False
+E2F targets,e_lung_hlca,AT2,Lung,U,0,0,False,False
+E2F targets,e_lung_madissoon,AT2,Lung,U,0,0,False,False
+E2F targets,e_lung_natri,AT2,Lung,U,0,0,False,False
+E2F targets,fs37_lung_rustam,AT2,Lung,U,0,0,False,False
+E2F targets,e_lung_cellref,basal,Lung,U,0,0,False,False
+E2F targets,e_lung_hlca,basal,Lung,U,0,0,False,False
+E2F targets,e_lung_madissoon,basal,Lung,U,0,0,False,False
+E2F targets,e_lung_natri,basal,Lung,U,0,0,False,False
+E2F targets,fs37_lung_rustam,basal,Lung,U,1,0,False,False
+E2F targets,e_lung_cellref,club,Lung,U,0,0,False,False
+E2F targets,e_lung_hlca,club,Lung,U,0,0,False,False
+E2F targets,e_lung_madissoon,club,Lung,U,0,0,False,False
+E2F targets,fs37_lung_rustam,club,Lung,U,0,0,False,False
+E2F targets,e_lung_cellref,ciliated,Lung,U,0,0,False,False
+E2F targets,e_lung_hlca,ciliated,Lung,U,0,0,False,False
+E2F targets,e_lung_madissoon,ciliated,Lung,U,0,0,False,False
+E2F targets,e_lung_natri,ciliated,Lung,U,0,0,False,False
+E2F targets,fs37_lung_rustam,ciliated,Lung,U,0,0,False,False
+E2F targets,e_lung_hlca,ionocyte,Lung,U,0,0,False,False
+E2F targets,fs37_lung_rustam,ionocyte,Lung,U,0,0,False,False
+E2F targets,e_gut_htan,enterocyte,Intestine,U,0,0,False,False
+E2F targets,e_gut_ibdverse,enterocyte,Intestine,U,0,0,False,False
+E2F targets,e_gut_tabula,enterocyte,Intestine,U,0,0,False,False
+E2F targets,fs37_gut_burclaff,enterocyte,Intestine,U,0,0,False,False
+E2F targets,fs37_gut_hickey,enterocyte,Intestine,U,0,0,False,False
+E2F targets,fs37_gut_kong,enterocyte,Intestine,U,0,0,False,False
+E2F targets,e_gut_htan,goblet,Intestine,U,0,0,False,False
+E2F targets,e_gut_ibdverse,goblet,Intestine,U,0,0,False,False
+E2F targets,e_gut_tabula,goblet,Intestine,U,0,0,False,False
+E2F targets,fs37_gut_burclaff,goblet,Intestine,U,0,0,False,False
+E2F targets,fs37_gut_hickey,goblet,Intestine,U,0,0,False,False
+E2F targets,fs37_gut_kong,goblet,Intestine,U,0,0,False,False
+E2F targets,e_gut_htan,tuft,Intestine,U,0,0,False,False
+E2F targets,e_gut_ibdverse,tuft,Intestine,U,0,0,False,False
+E2F targets,e_gut_tabula,tuft,Intestine,U,0,0,False,False
+E2F targets,fs37_gut_burclaff,tuft,Intestine,U,0,0,False,False
+E2F targets,fs37_gut_hickey,tuft,Intestine,U,0,0,False,False
+E2F targets,fs37_gut_kong,tuft,Intestine,U,0,0,False,False
+E2F targets,e_gut_htan,enteroendocrine,Intestine,U,0,0,False,False
+E2F targets,e_gut_ibdverse,enteroendocrine,Intestine,U,0,0,False,False
+E2F targets,e_gut_tabula,enteroendocrine,Intestine,U,0,0,False,False
+E2F targets,fs37_gut_burclaff,enteroendocrine,Intestine,U,0,0,False,False
+E2F targets,fs37_gut_hickey,enteroendocrine,Intestine,U,0,0,False,False
+E2F targets,fs37_gut_kong,enteroendocrine,Intestine,U,0,0,False,False
+PAX5,e_cd4_aida,Tcm/Naive helper T cells,CD4 T,U,1,0,False,False
+PAX5,tf_cd4_ren,Tcm/Naive helper T cells,CD4 T,U,2,0,False,False
+PAX5,e_cd4_aida,Tem/Effector helper T cells,CD4 T,U,0,0,False,False
+PAX5,tf_cd4_ren,Tem/Effector helper T cells,CD4 T,U,0,0,False,False
+PAX5,e_cd4_aida,Tem/Temra helper T cells,CD4 T,U,0,0,False,False
+PAX5,tf_cd4_ren,Tem/Temra helper T cells,CD4 T,U,0,0,False,False
+PAX5,e_cd4_aida,Regulatory T cells,CD4 T,U,0,0,False,False
+PAX5,tf_cd4_ren,Regulatory T cells,CD4 T,U,0,0,False,False
+PAX5,e_cd8_hiha,Tcm/Naive cytotoxic T cells,CD8 T,U,1,1,False,False
+PAX5,tf_cd8_ren,Tcm/Naive cytotoxic T cells,CD8 T,U,1,1,False,False
+PAX5,e_cd8_hiha,Tem/Temra cytotoxic T cells,CD8 T,U,0,0,False,False
+PAX5,tf_cd8_ren,Tem/Temra cytotoxic T cells,CD8 T,U,0,0,False,False
+PAX5,tf_cd8_ren,Tem/Trm cytotoxic T cells,CD8 T,U,0,0,False,False
+PAX5,e_cd8_hiha,MAIT cells,CD8 T,U,0,0,False,False
+PAX5,tf_cd8_ren,MAIT cells,CD8 T,U,0,0,False,False
+PAX5,e_cd8_hiha,gdT,CD8 T,U,0,0,False,False
+PAX5,tf_cd8_ren,gdT,CD8 T,U,0,0,False,False
+PAX5,e_nk_hiha,NK_CD56bright,NK,U,0,0,False,False
+PAX5,fs_nk_zhao,CX3CR1+ NK,NK,U,0,0,False,False
+PAX5,e_nk_hiha,NK,NK,U,0,0,False,False
+PAX5,e_b_hiha,Naive B cells,B / ASC,E,3,2,True,False
+PAX5,tf_b_ren,Naive B cells,B / ASC,E,4,4,True,True
+PAX5,e_b_hiha,Memory B cells,B / ASC,E,0,0,False,False
+PAX5,e_asc_wells,cycling ASC,B / ASC,U,0,0,False,False
+PAX5,fs_asc_zhao,cycling ASC,B / ASC,U,0,0,False,False
+PAX5,e_asc_wells,noncycling ASC,B / ASC,U,1,0,False,False
+PAX5,fs_asc_zhao,noncycling ASC,B / ASC,U,1,2,False,False
+PAX5,e_mono_aida,Classical monocytes,Mono,U,0,0,False,False
+PAX5,tf_mono_ren,Classical monocytes,Mono,U,0,0,False,False
+PAX5,e_mono_aida,Non-classical monocytes,Mono,U,0,0,False,False
+PAX5,tf_mono_ren,Non-classical monocytes,Mono,U,0,0,False,False
+PAX5,e_lung_cellref,AT1,Lung,U,0,0,False,False
+PAX5,e_lung_hlca,AT1,Lung,U,0,0,False,False
+PAX5,e_lung_madissoon,AT1,Lung,U,0,0,False,False
+PAX5,e_lung_natri,AT1,Lung,U,0,0,False,False
+PAX5,fs37_lung_rustam,AT1,Lung,U,0,0,False,False
+PAX5,e_lung_cellref,AT2,Lung,U,0,0,False,False
+PAX5,e_lung_hlca,AT2,Lung,U,0,0,False,False
+PAX5,e_lung_madissoon,AT2,Lung,U,0,0,False,False
+PAX5,e_lung_natri,AT2,Lung,U,0,0,False,False
+PAX5,fs37_lung_rustam,AT2,Lung,U,0,0,False,False
+PAX5,e_lung_cellref,basal,Lung,U,0,1,False,False
+PAX5,e_lung_hlca,basal,Lung,U,0,0,False,False
+PAX5,e_lung_madissoon,basal,Lung,U,0,0,False,False
+PAX5,e_lung_natri,basal,Lung,U,0,1,False,False
+PAX5,fs37_lung_rustam,basal,Lung,U,0,1,False,False
+PAX5,e_lung_cellref,club,Lung,U,0,0,False,False
+PAX5,e_lung_hlca,club,Lung,U,0,0,False,False
+PAX5,e_lung_madissoon,club,Lung,U,1,1,False,False
+PAX5,fs37_lung_rustam,club,Lung,U,0,0,False,False
+PAX5,e_lung_cellref,ciliated,Lung,U,0,0,False,False
+PAX5,e_lung_hlca,ciliated,Lung,U,0,0,False,False
+PAX5,e_lung_madissoon,ciliated,Lung,U,0,0,False,False
+PAX5,e_lung_natri,ciliated,Lung,U,0,0,False,False
+PAX5,fs37_lung_rustam,ciliated,Lung,U,0,0,False,False
+PAX5,e_lung_hlca,ionocyte,Lung,U,0,0,False,False
+PAX5,fs37_lung_rustam,ionocyte,Lung,U,0,0,False,False
+PAX5,e_gut_htan,enterocyte,Intestine,U,0,0,False,False
+PAX5,e_gut_ibdverse,enterocyte,Intestine,U,0,0,False,False
+PAX5,e_gut_tabula,enterocyte,Intestine,U,0,0,False,False
+PAX5,fs37_gut_burclaff,enterocyte,Intestine,U,0,0,False,False
+PAX5,fs37_gut_hickey,enterocyte,Intestine,U,0,0,False,False
+PAX5,fs37_gut_kong,enterocyte,Intestine,U,0,0,False,False
+PAX5,e_gut_htan,goblet,Intestine,U,0,0,False,False
+PAX5,e_gut_ibdverse,goblet,Intestine,U,0,0,False,False
+PAX5,e_gut_tabula,goblet,Intestine,U,0,0,False,False
+PAX5,fs37_gut_burclaff,goblet,Intestine,U,0,0,False,False
+PAX5,fs37_gut_hickey,goblet,Intestine,U,0,0,False,False
+PAX5,fs37_gut_kong,goblet,Intestine,U,0,0,False,False
+PAX5,e_gut_htan,tuft,Intestine,U,0,0,False,False
+PAX5,e_gut_ibdverse,tuft,Intestine,U,0,0,False,False
+PAX5,e_gut_tabula,tuft,Intestine,U,0,0,False,False
+PAX5,fs37_gut_burclaff,tuft,Intestine,U,1,0,False,False
+PAX5,fs37_gut_hickey,tuft,Intestine,U,0,0,False,False
+PAX5,fs37_gut_kong,tuft,Intestine,U,0,0,False,False
+PAX5,e_gut_htan,enteroendocrine,Intestine,U,0,0,False,False
+PAX5,e_gut_ibdverse,enteroendocrine,Intestine,U,0,0,False,False
+PAX5,e_gut_tabula,enteroendocrine,Intestine,U,0,0,False,False
+PAX5,fs37_gut_burclaff,enteroendocrine,Intestine,U,0,0,False,False
+PAX5,fs37_gut_hickey,enteroendocrine,Intestine,U,0,0,False,False
+PAX5,fs37_gut_kong,enteroendocrine,Intestine,U,0,0,False,False
+B-cell receptor signaling,e_cd4_aida,Tcm/Naive helper T cells,CD4 T,U,0,0,False,False
+B-cell receptor signaling,tf_cd4_ren,Tcm/Naive helper T cells,CD4 T,U,0,0,False,False
+B-cell receptor signaling,e_cd4_aida,Tem/Effector helper T cells,CD4 T,U,0,1,False,False
+B-cell receptor signaling,tf_cd4_ren,Tem/Effector helper T cells,CD4 T,U,0,0,False,False
+B-cell receptor signaling,e_cd4_aida,Tem/Temra helper T cells,CD4 T,U,0,0,False,False
+B-cell receptor signaling,tf_cd4_ren,Tem/Temra helper T cells,CD4 T,U,0,0,False,False
+B-cell receptor signaling,e_cd4_aida,Regulatory T cells,CD4 T,U,1,1,False,False
+B-cell receptor signaling,tf_cd4_ren,Regulatory T cells,CD4 T,U,1,1,False,False
+B-cell receptor signaling,e_cd8_hiha,Tcm/Naive cytotoxic T cells,CD8 T,U,0,0,False,False
+B-cell receptor signaling,tf_cd8_ren,Tcm/Naive cytotoxic T cells,CD8 T,U,0,0,False,False
+B-cell receptor signaling,e_cd8_hiha,Tem/Temra cytotoxic T cells,CD8 T,U,0,0,False,False
+B-cell receptor signaling,tf_cd8_ren,Tem/Temra cytotoxic T cells,CD8 T,U,0,0,False,False
+B-cell receptor signaling,tf_cd8_ren,Tem/Trm cytotoxic T cells,CD8 T,U,0,0,False,False
+B-cell receptor signaling,e_cd8_hiha,MAIT cells,CD8 T,U,0,0,False,False
+B-cell receptor signaling,tf_cd8_ren,MAIT cells,CD8 T,U,0,0,False,False
+B-cell receptor signaling,e_cd8_hiha,gdT,CD8 T,U,0,0,False,False
+B-cell receptor signaling,tf_cd8_ren,gdT,CD8 T,U,0,0,False,False
+B-cell receptor signaling,e_nk_hiha,NK_CD56bright,NK,U,0,0,False,False
+B-cell receptor signaling,fs_nk_zhao,CX3CR1+ NK,NK,U,0,0,False,False
+B-cell receptor signaling,e_nk_hiha,NK,NK,U,0,0,False,False
+B-cell receptor signaling,e_b_hiha,Naive B cells,B / ASC,E,3,3,True,True
+B-cell receptor signaling,tf_b_ren,Naive B cells,B / ASC,E,3,3,True,True
+B-cell receptor signaling,e_b_hiha,Memory B cells,B / ASC,E,1,0,False,False
+B-cell receptor signaling,e_asc_wells,cycling ASC,B / ASC,U,4,0,True,False
+B-cell receptor signaling,fs_asc_zhao,cycling ASC,B / ASC,U,0,0,False,False
+B-cell receptor signaling,e_asc_wells,noncycling ASC,B / ASC,U,2,0,False,False
+B-cell receptor signaling,fs_asc_zhao,noncycling ASC,B / ASC,U,4,0,True,False
+B-cell receptor signaling,e_mono_aida,Classical monocytes,Mono,U,0,0,False,False
+B-cell receptor signaling,tf_mono_ren,Classical monocytes,Mono,U,0,0,False,False
+B-cell receptor signaling,e_mono_aida,Non-classical monocytes,Mono,U,0,0,False,False
+B-cell receptor signaling,tf_mono_ren,Non-classical monocytes,Mono,U,0,0,False,False
+B-cell receptor signaling,e_lung_cellref,AT1,Lung,U,0,0,False,False
+B-cell receptor signaling,e_lung_hlca,AT1,Lung,U,0,0,False,False
+B-cell receptor signaling,e_lung_madissoon,AT1,Lung,U,0,0,False,False
+B-cell receptor signaling,e_lung_natri,AT1,Lung,U,0,0,False,False
+B-cell receptor signaling,fs37_lung_rustam,AT1,Lung,U,0,0,False,False
+B-cell receptor signaling,e_lung_cellref,AT2,Lung,U,0,0,False,False
+B-cell receptor signaling,e_lung_hlca,AT2,Lung,U,0,0,False,False
+B-cell receptor signaling,e_lung_madissoon,AT2,Lung,U,0,0,False,False
+B-cell receptor signaling,e_lung_natri,AT2,Lung,U,0,0,False,False
+B-cell receptor signaling,fs37_lung_rustam,AT2,Lung,U,0,0,False,False
+B-cell receptor signaling,e_lung_cellref,basal,Lung,U,0,0,False,False
+B-cell receptor signaling,e_lung_hlca,basal,Lung,U,0,0,False,False
+B-cell receptor signaling,e_lung_madissoon,basal,Lung,U,0,0,False,False
+B-cell receptor signaling,e_lung_natri,basal,Lung,U,0,0,False,False
+B-cell receptor signaling,fs37_lung_rustam,basal,Lung,U,0,0,False,False
+B-cell receptor signaling,e_lung_cellref,club,Lung,U,0,0,False,False
+B-cell receptor signaling,e_lung_hlca,club,Lung,U,0,0,False,False
+B-cell receptor signaling,e_lung_madissoon,club,Lung,U,0,0,False,False
+B-cell receptor signaling,fs37_lung_rustam,club,Lung,U,0,0,False,False
+B-cell receptor signaling,e_lung_cellref,ciliated,Lung,U,0,0,False,False
+B-cell receptor signaling,e_lung_hlca,ciliated,Lung,U,0,0,False,False
+B-cell receptor signaling,e_lung_madissoon,ciliated,Lung,U,0,0,False,False
+B-cell receptor signaling,e_lung_natri,ciliated,Lung,U,0,0,False,False
+B-cell receptor signaling,fs37_lung_rustam,ciliated,Lung,U,0,0,False,False
+B-cell receptor signaling,e_lung_hlca,ionocyte,Lung,U,1,1,False,False
+B-cell receptor signaling,fs37_lung_rustam,ionocyte,Lung,U,1,1,False,False
+B-cell receptor signaling,e_gut_htan,enterocyte,Intestine,U,0,0,False,False
+B-cell receptor signaling,e_gut_ibdverse,enterocyte,Intestine,U,0,0,False,False
+B-cell receptor signaling,e_gut_tabula,enterocyte,Intestine,U,0,0,False,False
+B-cell receptor signaling,fs37_gut_burclaff,enterocyte,Intestine,U,0,0,False,False
+B-cell receptor signaling,fs37_gut_hickey,enterocyte,Intestine,U,0,0,False,False
+B-cell receptor signaling,fs37_gut_kong,enterocyte,Intestine,U,0,0,False,False
+B-cell receptor signaling,e_gut_htan,goblet,Intestine,U,0,0,False,False
+B-cell receptor signaling,e_gut_ibdverse,goblet,Intestine,U,0,0,False,False
+B-cell receptor signaling,e_gut_tabula,goblet,Intestine,U,0,0,False,False
+B-cell receptor signaling,fs37_gut_burclaff,goblet,Intestine,U,0,0,False,False
+B-cell receptor signaling,fs37_gut_hickey,goblet,Intestine,U,0,0,False,False
+B-cell receptor signaling,fs37_gut_kong,goblet,Intestine,U,0,0,False,False
+B-cell receptor signaling,e_gut_htan,tuft,Intestine,U,1,1,False,False
+B-cell receptor signaling,e_gut_ibdverse,tuft,Intestine,U,1,1,False,False
+B-cell receptor signaling,e_gut_tabula,tuft,Intestine,U,1,0,False,False
+B-cell receptor signaling,fs37_gut_burclaff,tuft,Intestine,U,1,1,False,False
+B-cell receptor signaling,fs37_gut_hickey,tuft,Intestine,U,1,1,False,False
+B-cell receptor signaling,fs37_gut_kong,tuft,Intestine,U,1,1,False,False
+B-cell receptor signaling,e_gut_htan,enteroendocrine,Intestine,U,0,0,False,False
+B-cell receptor signaling,e_gut_ibdverse,enteroendocrine,Intestine,U,0,0,False,False
+B-cell receptor signaling,e_gut_tabula,enteroendocrine,Intestine,U,0,0,False,False
+B-cell receptor signaling,fs37_gut_burclaff,enteroendocrine,Intestine,U,0,0,False,False
+B-cell receptor signaling,fs37_gut_hickey,enteroendocrine,Intestine,U,0,0,False,False
+B-cell receptor signaling,fs37_gut_kong,enteroendocrine,Intestine,U,0,0,False,False
+XBP1,e_cd4_aida,Tcm/Naive helper T cells,CD4 T,U,0,0,False,False
+XBP1,tf_cd4_ren,Tcm/Naive helper T cells,CD4 T,U,0,0,False,False
+XBP1,e_cd4_aida,Tem/Effector helper T cells,CD4 T,U,1,0,False,False
+XBP1,tf_cd4_ren,Tem/Effector helper T cells,CD4 T,U,0,0,False,False
+XBP1,e_cd4_aida,Tem/Temra helper T cells,CD4 T,U,1,0,False,False
+XBP1,tf_cd4_ren,Tem/Temra helper T cells,CD4 T,U,0,0,False,False
+XBP1,e_cd4_aida,Regulatory T cells,CD4 T,U,0,0,False,False
+XBP1,tf_cd4_ren,Regulatory T cells,CD4 T,U,0,0,False,False
+XBP1,e_cd8_hiha,Tcm/Naive cytotoxic T cells,CD8 T,U,0,0,False,False
+XBP1,tf_cd8_ren,Tcm/Naive cytotoxic T cells,CD8 T,U,0,0,False,False
+XBP1,e_cd8_hiha,Tem/Temra cytotoxic T cells,CD8 T,U,0,0,False,False
+XBP1,tf_cd8_ren,Tem/Temra cytotoxic T cells,CD8 T,U,0,0,False,False
+XBP1,tf_cd8_ren,Tem/Trm cytotoxic T cells,CD8 T,U,0,0,False,False
+XBP1,e_cd8_hiha,MAIT cells,CD8 T,U,0,0,False,False
+XBP1,tf_cd8_ren,MAIT cells,CD8 T,U,0,0,False,False
+XBP1,e_cd8_hiha,gdT,CD8 T,U,0,0,False,False
+XBP1,tf_cd8_ren,gdT,CD8 T,U,1,0,False,False
+XBP1,e_nk_hiha,NK_CD56bright,NK,U,0,0,False,False
+XBP1,fs_nk_zhao,CX3CR1+ NK,NK,U,0,0,False,False
+XBP1,e_nk_hiha,NK,NK,U,0,0,False,False
+XBP1,e_b_hiha,Naive B cells,B / ASC,U,0,0,False,False
+XBP1,tf_b_ren,Naive B cells,B / ASC,U,0,0,False,False
+XBP1,e_b_hiha,Memory B cells,B / ASC,U,0,0,False,False
+XBP1,e_asc_wells,cycling ASC,B / ASC,E,0,0,False,False
+XBP1,fs_asc_zhao,cycling ASC,B / ASC,E,1,0,False,False
+XBP1,e_asc_wells,noncycling ASC,B / ASC,E,0,1,False,False
+XBP1,fs_asc_zhao,noncycling ASC,B / ASC,E,2,2,True,True
+XBP1,e_mono_aida,Classical monocytes,Mono,U,0,0,False,False
+XBP1,tf_mono_ren,Classical monocytes,Mono,U,0,0,False,False
+XBP1,e_mono_aida,Non-classical monocytes,Mono,U,0,0,False,False
+XBP1,tf_mono_ren,Non-classical monocytes,Mono,U,0,0,False,False
+XBP1,e_lung_cellref,AT1,Lung,U,0,0,False,False
+XBP1,e_lung_hlca,AT1,Lung,U,0,0,False,False
+XBP1,e_lung_madissoon,AT1,Lung,U,0,0,False,False
+XBP1,e_lung_natri,AT1,Lung,U,0,0,False,False
+XBP1,fs37_lung_rustam,AT1,Lung,U,0,0,False,False
+XBP1,e_lung_cellref,AT2,Lung,U,0,0,False,False
+XBP1,e_lung_hlca,AT2,Lung,U,0,0,False,False
+XBP1,e_lung_madissoon,AT2,Lung,U,0,0,False,False
+XBP1,e_lung_natri,AT2,Lung,U,0,0,False,False
+XBP1,fs37_lung_rustam,AT2,Lung,U,0,0,False,False
+XBP1,e_lung_cellref,basal,Lung,U,0,0,False,False
+XBP1,e_lung_hlca,basal,Lung,U,0,0,False,False
+XBP1,e_lung_madissoon,basal,Lung,U,0,0,False,False
+XBP1,e_lung_natri,basal,Lung,U,0,0,False,False
+XBP1,fs37_lung_rustam,basal,Lung,U,0,0,False,False
+XBP1,e_lung_cellref,club,Lung,U,1,0,False,False
+XBP1,e_lung_hlca,club,Lung,U,0,0,False,False
+XBP1,e_lung_madissoon,club,Lung,U,0,0,False,False
+XBP1,fs37_lung_rustam,club,Lung,U,0,0,False,False
+XBP1,e_lung_cellref,ciliated,Lung,U,0,0,False,False
+XBP1,e_lung_hlca,ciliated,Lung,U,0,0,False,False
+XBP1,e_lung_madissoon,ciliated,Lung,U,0,0,False,False
+XBP1,e_lung_natri,ciliated,Lung,U,0,0,False,False
+XBP1,fs37_lung_rustam,ciliated,Lung,U,0,0,False,False
+XBP1,e_lung_hlca,ionocyte,Lung,U,0,1,False,False
+XBP1,fs37_lung_rustam,ionocyte,Lung,U,0,1,False,False
+XBP1,e_gut_htan,enterocyte,Intestine,U,0,0,False,False
+XBP1,e_gut_ibdverse,enterocyte,Intestine,U,0,0,False,False
+XBP1,e_gut_tabula,enterocyte,Intestine,U,0,0,False,False
+XBP1,fs37_gut_burclaff,enterocyte,Intestine,U,0,0,False,False
+XBP1,fs37_gut_hickey,enterocyte,Intestine,U,0,0,False,False
+XBP1,fs37_gut_kong,enterocyte,Intestine,U,0,0,False,False
+XBP1,e_gut_htan,goblet,Intestine,U,0,0,False,False
+XBP1,e_gut_ibdverse,goblet,Intestine,U,0,0,False,False
+XBP1,e_gut_tabula,goblet,Intestine,U,0,0,False,False
+XBP1,fs37_gut_burclaff,goblet,Intestine,U,0,0,False,False
+XBP1,fs37_gut_hickey,goblet,Intestine,U,0,0,False,False
+XBP1,fs37_gut_kong,goblet,Intestine,U,0,0,False,False
+XBP1,e_gut_htan,tuft,Intestine,U,0,0,False,False
+XBP1,e_gut_ibdverse,tuft,Intestine,U,0,0,False,False
+XBP1,e_gut_tabula,tuft,Intestine,U,0,0,False,False
+XBP1,fs37_gut_burclaff,tuft,Intestine,U,0,0,False,False
+XBP1,fs37_gut_hickey,tuft,Intestine,U,0,0,False,False
+XBP1,fs37_gut_kong,tuft,Intestine,U,0,0,False,False
+XBP1,e_gut_htan,enteroendocrine,Intestine,U,0,0,False,False
+XBP1,e_gut_ibdverse,enteroendocrine,Intestine,U,0,0,False,False
+XBP1,e_gut_tabula,enteroendocrine,Intestine,U,0,0,False,False
+XBP1,fs37_gut_burclaff,enteroendocrine,Intestine,U,0,0,False,False
+XBP1,fs37_gut_hickey,enteroendocrine,Intestine,U,0,0,False,False
+XBP1,fs37_gut_kong,enteroendocrine,Intestine,U,0,0,False,False
+SPI1 (PU.1),e_cd4_aida,Tcm/Naive helper T cells,CD4 T,U,1,2,False,False
+SPI1 (PU.1),tf_cd4_ren,Tcm/Naive helper T cells,CD4 T,U,1,1,False,False
+SPI1 (PU.1),e_cd4_aida,Tem/Effector helper T cells,CD4 T,U,2,4,False,True
+SPI1 (PU.1),tf_cd4_ren,Tem/Effector helper T cells,CD4 T,U,1,3,False,False
+SPI1 (PU.1),e_cd4_aida,Tem/Temra helper T cells,CD4 T,U,1,1,False,False
+SPI1 (PU.1),tf_cd4_ren,Tem/Temra helper T cells,CD4 T,U,1,1,False,False
+SPI1 (PU.1),e_cd4_aida,Regulatory T cells,CD4 T,U,0,0,False,False
+SPI1 (PU.1),tf_cd4_ren,Regulatory T cells,CD4 T,U,0,0,False,False
+SPI1 (PU.1),e_cd8_hiha,Tcm/Naive cytotoxic T cells,CD8 T,U,1,1,False,False
+SPI1 (PU.1),tf_cd8_ren,Tcm/Naive cytotoxic T cells,CD8 T,U,1,1,False,False
+SPI1 (PU.1),e_cd8_hiha,Tem/Temra cytotoxic T cells,CD8 T,U,0,1,False,False
+SPI1 (PU.1),tf_cd8_ren,Tem/Temra cytotoxic T cells,CD8 T,U,0,1,False,False
+SPI1 (PU.1),tf_cd8_ren,Tem/Trm cytotoxic T cells,CD8 T,U,1,0,False,False
+SPI1 (PU.1),e_cd8_hiha,MAIT cells,CD8 T,U,1,1,False,False
+SPI1 (PU.1),tf_cd8_ren,MAIT cells,CD8 T,U,1,0,False,False
+SPI1 (PU.1),e_cd8_hiha,gdT,CD8 T,U,1,1,False,False
+SPI1 (PU.1),tf_cd8_ren,gdT,CD8 T,U,1,1,False,False
+SPI1 (PU.1),e_nk_hiha,NK_CD56bright,NK,U,1,1,False,False
+SPI1 (PU.1),fs_nk_zhao,CX3CR1+ NK,NK,U,0,0,False,False
+SPI1 (PU.1),e_nk_hiha,NK,NK,U,1,0,False,False
+SPI1 (PU.1),e_b_hiha,Naive B cells,B / ASC,U,2,1,False,False
+SPI1 (PU.1),tf_b_ren,Naive B cells,B / ASC,U,2,3,False,False
+SPI1 (PU.1),e_b_hiha,Memory B cells,B / ASC,U,0,0,False,False
+SPI1 (PU.1),e_asc_wells,cycling ASC,B / ASC,U,1,0,False,False
+SPI1 (PU.1),fs_asc_zhao,cycling ASC,B / ASC,U,0,0,False,False
+SPI1 (PU.1),e_asc_wells,noncycling ASC,B / ASC,U,1,0,False,False
+SPI1 (PU.1),fs_asc_zhao,noncycling ASC,B / ASC,U,0,1,False,False
+SPI1 (PU.1),e_mono_aida,Classical monocytes,Mono,E,4,4,True,True
+SPI1 (PU.1),tf_mono_ren,Classical monocytes,Mono,E,2,3,False,True
+SPI1 (PU.1),e_mono_aida,Non-classical monocytes,Mono,E,0,0,False,False
+SPI1 (PU.1),tf_mono_ren,Non-classical monocytes,Mono,E,0,0,False,False
+SPI1 (PU.1),e_lung_cellref,AT1,Lung,U,0,0,False,False
+SPI1 (PU.1),e_lung_hlca,AT1,Lung,U,0,0,False,False
+SPI1 (PU.1),e_lung_madissoon,AT1,Lung,U,0,0,False,False
+SPI1 (PU.1),e_lung_natri,AT1,Lung,U,0,0,False,False
+SPI1 (PU.1),fs37_lung_rustam,AT1,Lung,U,0,0,False,False
+SPI1 (PU.1),e_lung_cellref,AT2,Lung,U,0,0,False,False
+SPI1 (PU.1),e_lung_hlca,AT2,Lung,U,0,0,False,False
+SPI1 (PU.1),e_lung_madissoon,AT2,Lung,U,0,1,False,False
+SPI1 (PU.1),e_lung_natri,AT2,Lung,U,0,0,False,False
+SPI1 (PU.1),fs37_lung_rustam,AT2,Lung,U,0,0,False,False
+SPI1 (PU.1),e_lung_cellref,basal,Lung,U,0,0,False,False
+SPI1 (PU.1),e_lung_hlca,basal,Lung,U,0,0,False,False
+SPI1 (PU.1),e_lung_madissoon,basal,Lung,U,0,0,False,False
+SPI1 (PU.1),e_lung_natri,basal,Lung,U,0,0,False,False
+SPI1 (PU.1),fs37_lung_rustam,basal,Lung,U,1,0,False,False
+SPI1 (PU.1),e_lung_cellref,club,Lung,U,2,2,False,False
+SPI1 (PU.1),e_lung_hlca,club,Lung,U,0,0,False,False
+SPI1 (PU.1),e_lung_madissoon,club,Lung,U,2,2,False,False
+SPI1 (PU.1),fs37_lung_rustam,club,Lung,U,2,2,False,False
+SPI1 (PU.1),e_lung_cellref,ciliated,Lung,U,0,0,False,False
+SPI1 (PU.1),e_lung_hlca,ciliated,Lung,U,0,0,False,False
+SPI1 (PU.1),e_lung_madissoon,ciliated,Lung,U,0,0,False,False
+SPI1 (PU.1),e_lung_natri,ciliated,Lung,U,0,0,False,False
+SPI1 (PU.1),fs37_lung_rustam,ciliated,Lung,U,0,0,False,False
+SPI1 (PU.1),e_lung_hlca,ionocyte,Lung,U,0,1,False,False
+SPI1 (PU.1),fs37_lung_rustam,ionocyte,Lung,U,0,1,False,False
+SPI1 (PU.1),e_gut_htan,enterocyte,Intestine,U,0,0,False,False
+SPI1 (PU.1),e_gut_ibdverse,enterocyte,Intestine,U,1,1,False,False
+SPI1 (PU.1),e_gut_tabula,enterocyte,Intestine,U,1,1,False,False
+SPI1 (PU.1),fs37_gut_burclaff,enterocyte,Intestine,U,0,0,False,False
+SPI1 (PU.1),fs37_gut_hickey,enterocyte,Intestine,U,0,0,False,False
+SPI1 (PU.1),fs37_gut_kong,enterocyte,Intestine,U,0,0,False,False
+SPI1 (PU.1),e_gut_htan,goblet,Intestine,U,0,0,False,False
+SPI1 (PU.1),e_gut_ibdverse,goblet,Intestine,U,0,0,False,False
+SPI1 (PU.1),e_gut_tabula,goblet,Intestine,U,0,0,False,False
+SPI1 (PU.1),fs37_gut_burclaff,goblet,Intestine,U,0,0,False,False
+SPI1 (PU.1),fs37_gut_hickey,goblet,Intestine,U,0,0,False,False
+SPI1 (PU.1),fs37_gut_kong,goblet,Intestine,U,0,0,False,False
+SPI1 (PU.1),e_gut_htan,tuft,Intestine,U,0,1,False,False
+SPI1 (PU.1),e_gut_ibdverse,tuft,Intestine,U,0,1,False,False
+SPI1 (PU.1),e_gut_tabula,tuft,Intestine,U,0,1,False,False
+SPI1 (PU.1),fs37_gut_burclaff,tuft,Intestine,U,1,1,False,False
+SPI1 (PU.1),fs37_gut_hickey,tuft,Intestine,U,0,1,False,False
+SPI1 (PU.1),fs37_gut_kong,tuft,Intestine,U,0,0,False,False
+SPI1 (PU.1),e_gut_htan,enteroendocrine,Intestine,U,0,1,False,False
+SPI1 (PU.1),e_gut_ibdverse,enteroendocrine,Intestine,U,0,0,False,False
+SPI1 (PU.1),e_gut_tabula,enteroendocrine,Intestine,U,0,0,False,False
+SPI1 (PU.1),fs37_gut_burclaff,enteroendocrine,Intestine,U,0,0,False,False
+SPI1 (PU.1),fs37_gut_hickey,enteroendocrine,Intestine,U,0,0,False,False
+SPI1 (PU.1),fs37_gut_kong,enteroendocrine,Intestine,U,0,0,False,False
+myeloid leukocyte migration,e_cd4_aida,Tcm/Naive helper T cells,CD4 T,U,1,1,False,False
+myeloid leukocyte migration,tf_cd4_ren,Tcm/Naive helper T cells,CD4 T,U,2,1,False,False
+myeloid leukocyte migration,e_cd4_aida,Tem/Effector helper T cells,CD4 T,U,1,2,False,False
+myeloid leukocyte migration,tf_cd4_ren,Tem/Effector helper T cells,CD4 T,U,1,1,False,False
+myeloid leukocyte migration,e_cd4_aida,Tem/Temra helper T cells,CD4 T,U,2,1,False,False
+myeloid leukocyte migration,tf_cd4_ren,Tem/Temra helper T cells,CD4 T,U,2,1,False,False
+myeloid leukocyte migration,e_cd4_aida,Regulatory T cells,CD4 T,U,0,0,False,False
+myeloid leukocyte migration,tf_cd4_ren,Regulatory T cells,CD4 T,U,0,0,False,False
+myeloid leukocyte migration,e_cd8_hiha,Tcm/Naive cytotoxic T cells,CD8 T,U,1,1,False,False
+myeloid leukocyte migration,tf_cd8_ren,Tcm/Naive cytotoxic T cells,CD8 T,U,1,2,False,False
+myeloid leukocyte migration,e_cd8_hiha,Tem/Temra cytotoxic T cells,CD8 T,U,1,1,False,False
+myeloid leukocyte migration,tf_cd8_ren,Tem/Temra cytotoxic T cells,CD8 T,U,1,1,False,False
+myeloid leukocyte migration,tf_cd8_ren,Tem/Trm cytotoxic T cells,CD8 T,U,0,1,False,False
+myeloid leukocyte migration,e_cd8_hiha,MAIT cells,CD8 T,U,0,0,False,False
+myeloid leukocyte migration,tf_cd8_ren,MAIT cells,CD8 T,U,0,0,False,False
+myeloid leukocyte migration,e_cd8_hiha,gdT,CD8 T,U,0,1,False,False
+myeloid leukocyte migration,tf_cd8_ren,gdT,CD8 T,U,0,1,False,False
+myeloid leukocyte migration,e_nk_hiha,NK_CD56bright,NK,U,1,1,False,False
+myeloid leukocyte migration,fs_nk_zhao,CX3CR1+ NK,NK,U,1,0,False,False
+myeloid leukocyte migration,e_nk_hiha,NK,NK,U,3,1,True,False
+myeloid leukocyte migration,e_b_hiha,Naive B cells,B / ASC,U,0,0,False,False
+myeloid leukocyte migration,tf_b_ren,Naive B cells,B / ASC,U,0,0,False,False
+myeloid leukocyte migration,e_b_hiha,Memory B cells,B / ASC,U,0,0,False,False
+myeloid leukocyte migration,e_asc_wells,cycling ASC,B / ASC,U,0,1,False,False
+myeloid leukocyte migration,fs_asc_zhao,cycling ASC,B / ASC,U,0,1,False,False
+myeloid leukocyte migration,e_asc_wells,noncycling ASC,B / ASC,U,1,0,False,False
+myeloid leukocyte migration,fs_asc_zhao,noncycling ASC,B / ASC,U,0,0,False,False
+myeloid leukocyte migration,e_mono_aida,Classical monocytes,Mono,E,4,5,True,True
+myeloid leukocyte migration,tf_mono_ren,Classical monocytes,Mono,E,5,5,True,True
+myeloid leukocyte migration,e_mono_aida,Non-classical monocytes,Mono,E,0,1,False,False
+myeloid leukocyte migration,tf_mono_ren,Non-classical monocytes,Mono,E,0,0,False,False
+myeloid leukocyte migration,e_lung_cellref,AT1,Lung,U,2,2,False,False
+myeloid leukocyte migration,e_lung_hlca,AT1,Lung,U,1,2,False,False
+myeloid leukocyte migration,e_lung_madissoon,AT1,Lung,U,0,1,False,False
+myeloid leukocyte migration,e_lung_natri,AT1,Lung,U,2,2,False,False
+myeloid leukocyte migration,fs37_lung_rustam,AT1,Lung,U,2,2,False,False
+myeloid leukocyte migration,e_lung_cellref,AT2,Lung,U,1,1,False,False
+myeloid leukocyte migration,e_lung_hlca,AT2,Lung,U,1,1,False,False
+myeloid leukocyte migration,e_lung_madissoon,AT2,Lung,U,0,1,False,False
+myeloid leukocyte migration,e_lung_natri,AT2,Lung,U,2,0,False,False
+myeloid leukocyte migration,fs37_lung_rustam,AT2,Lung,U,1,1,False,False
+myeloid leukocyte migration,e_lung_cellref,basal,Lung,U,0,0,False,False
+myeloid leukocyte migration,e_lung_hlca,basal,Lung,U,0,1,False,False
+myeloid leukocyte migration,e_lung_madissoon,basal,Lung,U,0,0,False,False
+myeloid leukocyte migration,e_lung_natri,basal,Lung,U,0,0,False,False
+myeloid leukocyte migration,fs37_lung_rustam,basal,Lung,U,0,0,False,False
+myeloid leukocyte migration,e_lung_cellref,club,Lung,U,2,1,False,False
+myeloid leukocyte migration,e_lung_hlca,club,Lung,U,0,1,False,False
+myeloid leukocyte migration,e_lung_madissoon,club,Lung,U,0,1,False,False
+myeloid leukocyte migration,fs37_lung_rustam,club,Lung,U,1,3,False,False
+myeloid leukocyte migration,e_lung_cellref,ciliated,Lung,U,0,0,False,False
+myeloid leukocyte migration,e_lung_hlca,ciliated,Lung,U,0,0,False,False
+myeloid leukocyte migration,e_lung_madissoon,ciliated,Lung,U,0,0,False,False
+myeloid leukocyte migration,e_lung_natri,ciliated,Lung,U,0,0,False,False
+myeloid leukocyte migration,fs37_lung_rustam,ciliated,Lung,U,0,0,False,False
+myeloid leukocyte migration,e_lung_hlca,ionocyte,Lung,U,2,2,False,False
+myeloid leukocyte migration,fs37_lung_rustam,ionocyte,Lung,U,2,2,False,False
+myeloid leukocyte migration,e_gut_htan,enterocyte,Intestine,U,0,0,False,False
+myeloid leukocyte migration,e_gut_ibdverse,enterocyte,Intestine,U,0,0,False,False
+myeloid leukocyte migration,e_gut_tabula,enterocyte,Intestine,U,0,0,False,False
+myeloid leukocyte migration,fs37_gut_burclaff,enterocyte,Intestine,U,0,0,False,False
+myeloid leukocyte migration,fs37_gut_hickey,enterocyte,Intestine,U,0,0,False,False
+myeloid leukocyte migration,fs37_gut_kong,enterocyte,Intestine,U,1,1,False,False
+myeloid leukocyte migration,e_gut_htan,goblet,Intestine,U,0,0,False,False
+myeloid leukocyte migration,e_gut_ibdverse,goblet,Intestine,U,0,0,False,False
+myeloid leukocyte migration,e_gut_tabula,goblet,Intestine,U,0,0,False,False
+myeloid leukocyte migration,fs37_gut_burclaff,goblet,Intestine,U,0,0,False,False
+myeloid leukocyte migration,fs37_gut_hickey,goblet,Intestine,U,0,0,False,False
+myeloid leukocyte migration,fs37_gut_kong,goblet,Intestine,U,0,0,False,False
+myeloid leukocyte migration,e_gut_htan,tuft,Intestine,U,0,0,False,False
+myeloid leukocyte migration,e_gut_ibdverse,tuft,Intestine,U,0,0,False,False
+myeloid leukocyte migration,e_gut_tabula,tuft,Intestine,U,0,0,False,False
+myeloid leukocyte migration,fs37_gut_burclaff,tuft,Intestine,U,0,0,False,False
+myeloid leukocyte migration,fs37_gut_hickey,tuft,Intestine,U,0,0,False,False
+myeloid leukocyte migration,fs37_gut_kong,tuft,Intestine,U,0,0,False,False
+myeloid leukocyte migration,e_gut_htan,enteroendocrine,Intestine,U,1,1,False,False
+myeloid leukocyte migration,e_gut_ibdverse,enteroendocrine,Intestine,U,1,0,False,False
+myeloid leukocyte migration,e_gut_tabula,enteroendocrine,Intestine,U,2,1,False,False
+myeloid leukocyte migration,fs37_gut_burclaff,enteroendocrine,Intestine,U,1,0,False,False
+myeloid leukocyte migration,fs37_gut_hickey,enteroendocrine,Intestine,U,1,0,False,False
+myeloid leukocyte migration,fs37_gut_kong,enteroendocrine,Intestine,U,1,1,False,False
+caveola assembly,e_cd4_aida,Tcm/Naive helper T cells,CD4 T,U,0,0,False,False
+caveola assembly,tf_cd4_ren,Tcm/Naive helper T cells,CD4 T,U,0,0,False,False
+caveola assembly,e_cd4_aida,Tem/Effector helper T cells,CD4 T,U,0,0,False,False
+caveola assembly,tf_cd4_ren,Tem/Effector helper T cells,CD4 T,U,0,0,False,False
+caveola assembly,e_cd4_aida,Tem/Temra helper T cells,CD4 T,U,0,0,False,False
+caveola assembly,tf_cd4_ren,Tem/Temra helper T cells,CD4 T,U,0,0,False,False
+caveola assembly,e_cd4_aida,Regulatory T cells,CD4 T,U,0,0,False,False
+caveola assembly,tf_cd4_ren,Regulatory T cells,CD4 T,U,0,0,False,False
+caveola assembly,e_cd8_hiha,Tcm/Naive cytotoxic T cells,CD8 T,U,0,0,False,False
+caveola assembly,tf_cd8_ren,Tcm/Naive cytotoxic T cells,CD8 T,U,0,0,False,False
+caveola assembly,e_cd8_hiha,Tem/Temra cytotoxic T cells,CD8 T,U,0,0,False,False
+caveola assembly,tf_cd8_ren,Tem/Temra cytotoxic T cells,CD8 T,U,0,0,False,False
+caveola assembly,tf_cd8_ren,Tem/Trm cytotoxic T cells,CD8 T,U,0,0,False,False
+caveola assembly,e_cd8_hiha,MAIT cells,CD8 T,U,0,0,False,False
+caveola assembly,tf_cd8_ren,MAIT cells,CD8 T,U,0,0,False,False
+caveola assembly,e_cd8_hiha,gdT,CD8 T,U,0,0,False,False
+caveola assembly,tf_cd8_ren,gdT,CD8 T,U,0,0,False,False
+caveola assembly,e_nk_hiha,NK_CD56bright,NK,U,0,0,False,False
+caveola assembly,fs_nk_zhao,CX3CR1+ NK,NK,U,0,0,False,False
+caveola assembly,e_nk_hiha,NK,NK,U,0,0,False,False
+caveola assembly,e_b_hiha,Naive B cells,B / ASC,U,0,0,False,False
+caveola assembly,tf_b_ren,Naive B cells,B / ASC,U,0,0,False,False
+caveola assembly,e_b_hiha,Memory B cells,B / ASC,U,0,0,False,False
+caveola assembly,e_asc_wells,cycling ASC,B / ASC,U,0,0,False,False
+caveola assembly,fs_asc_zhao,cycling ASC,B / ASC,U,0,0,False,False
+caveola assembly,e_asc_wells,noncycling ASC,B / ASC,U,0,0,False,False
+caveola assembly,fs_asc_zhao,noncycling ASC,B / ASC,U,0,0,False,False
+caveola assembly,e_mono_aida,Classical monocytes,Mono,U,0,0,False,False
+caveola assembly,tf_mono_ren,Classical monocytes,Mono,U,0,0,False,False
+caveola assembly,e_mono_aida,Non-classical monocytes,Mono,U,0,0,False,False
+caveola assembly,tf_mono_ren,Non-classical monocytes,Mono,U,0,0,False,False
+caveola assembly,e_lung_cellref,AT1,Lung,E,3,3,True,True
+caveola assembly,e_lung_hlca,AT1,Lung,E,1,2,False,True
+caveola assembly,e_lung_madissoon,AT1,Lung,E,0,1,False,False
+caveola assembly,e_lung_natri,AT1,Lung,E,3,3,True,True
+caveola assembly,fs37_lung_rustam,AT1,Lung,E,2,2,True,True
+caveola assembly,e_lung_cellref,AT2,Lung,U,0,0,False,False
+caveola assembly,e_lung_hlca,AT2,Lung,U,0,0,False,False
+caveola assembly,e_lung_madissoon,AT2,Lung,U,0,0,False,False
+caveola assembly,e_lung_natri,AT2,Lung,U,0,0,False,False
+caveola assembly,fs37_lung_rustam,AT2,Lung,U,0,0,False,False
+caveola assembly,e_lung_cellref,basal,Lung,U,0,0,False,False
+caveola assembly,e_lung_hlca,basal,Lung,U,0,0,False,False
+caveola assembly,e_lung_madissoon,basal,Lung,U,0,0,False,False
+caveola assembly,e_lung_natri,basal,Lung,U,0,0,False,False
+caveola assembly,fs37_lung_rustam,basal,Lung,U,0,0,False,False
+caveola assembly,e_lung_cellref,club,Lung,U,0,0,False,False
+caveola assembly,e_lung_hlca,club,Lung,U,0,0,False,False
+caveola assembly,e_lung_madissoon,club,Lung,U,0,0,False,False
+caveola assembly,fs37_lung_rustam,club,Lung,U,0,0,False,False
+caveola assembly,e_lung_cellref,ciliated,Lung,U,0,0,False,False
+caveola assembly,e_lung_hlca,ciliated,Lung,U,0,0,False,False
+caveola assembly,e_lung_madissoon,ciliated,Lung,U,0,0,False,False
+caveola assembly,e_lung_natri,ciliated,Lung,U,0,0,False,False
+caveola assembly,fs37_lung_rustam,ciliated,Lung,U,0,0,False,False
+caveola assembly,e_lung_hlca,ionocyte,Lung,U,0,0,False,False
+caveola assembly,fs37_lung_rustam,ionocyte,Lung,U,0,0,False,False
+caveola assembly,e_gut_htan,enterocyte,Intestine,U,0,0,False,False
+caveola assembly,e_gut_ibdverse,enterocyte,Intestine,U,0,0,False,False
+caveola assembly,e_gut_tabula,enterocyte,Intestine,U,0,0,False,False
+caveola assembly,fs37_gut_burclaff,enterocyte,Intestine,U,0,0,False,False
+caveola assembly,fs37_gut_hickey,enterocyte,Intestine,U,0,0,False,False
+caveola assembly,fs37_gut_kong,enterocyte,Intestine,U,0,0,False,False
+caveola assembly,e_gut_htan,goblet,Intestine,U,0,0,False,False
+caveola assembly,e_gut_ibdverse,goblet,Intestine,U,0,0,False,False
+caveola assembly,e_gut_tabula,goblet,Intestine,U,0,0,False,False
+caveola assembly,fs37_gut_burclaff,goblet,Intestine,U,0,0,False,False
+caveola assembly,fs37_gut_hickey,goblet,Intestine,U,0,0,False,False
+caveola assembly,fs37_gut_kong,goblet,Intestine,U,0,0,False,False
+caveola assembly,e_gut_htan,tuft,Intestine,U,0,0,False,False
+caveola assembly,e_gut_ibdverse,tuft,Intestine,U,0,0,False,False
+caveola assembly,e_gut_tabula,tuft,Intestine,U,0,0,False,False
+caveola assembly,fs37_gut_burclaff,tuft,Intestine,U,0,0,False,False
+caveola assembly,fs37_gut_hickey,tuft,Intestine,U,0,0,False,False
+caveola assembly,fs37_gut_kong,tuft,Intestine,U,0,0,False,False
+caveola assembly,e_gut_htan,enteroendocrine,Intestine,U,0,0,False,False
+caveola assembly,e_gut_ibdverse,enteroendocrine,Intestine,U,0,0,False,False
+caveola assembly,e_gut_tabula,enteroendocrine,Intestine,U,0,0,False,False
+caveola assembly,fs37_gut_burclaff,enteroendocrine,Intestine,U,0,0,False,False
+caveola assembly,fs37_gut_hickey,enteroendocrine,Intestine,U,0,0,False,False
+caveola assembly,fs37_gut_kong,enteroendocrine,Intestine,U,0,0,False,False
+NKX2-1,e_cd4_aida,Tcm/Naive helper T cells,CD4 T,U,0,0,False,False
+NKX2-1,tf_cd4_ren,Tcm/Naive helper T cells,CD4 T,U,0,0,False,False
+NKX2-1,e_cd4_aida,Tem/Effector helper T cells,CD4 T,U,0,0,False,False
+NKX2-1,tf_cd4_ren,Tem/Effector helper T cells,CD4 T,U,0,0,False,False
+NKX2-1,e_cd4_aida,Tem/Temra helper T cells,CD4 T,U,0,0,False,False
+NKX2-1,tf_cd4_ren,Tem/Temra helper T cells,CD4 T,U,0,0,False,False
+NKX2-1,e_cd4_aida,Regulatory T cells,CD4 T,U,0,0,False,False
+NKX2-1,tf_cd4_ren,Regulatory T cells,CD4 T,U,0,0,False,False
+NKX2-1,e_cd8_hiha,Tcm/Naive cytotoxic T cells,CD8 T,U,0,0,False,False
+NKX2-1,tf_cd8_ren,Tcm/Naive cytotoxic T cells,CD8 T,U,0,0,False,False
+NKX2-1,e_cd8_hiha,Tem/Temra cytotoxic T cells,CD8 T,U,0,0,False,False
+NKX2-1,tf_cd8_ren,Tem/Temra cytotoxic T cells,CD8 T,U,0,0,False,False
+NKX2-1,tf_cd8_ren,Tem/Trm cytotoxic T cells,CD8 T,U,0,0,False,False
+NKX2-1,e_cd8_hiha,MAIT cells,CD8 T,U,0,0,False,False
+NKX2-1,tf_cd8_ren,MAIT cells,CD8 T,U,0,0,False,False
+NKX2-1,e_cd8_hiha,gdT,CD8 T,U,0,0,False,False
+NKX2-1,tf_cd8_ren,gdT,CD8 T,U,0,0,False,False
+NKX2-1,e_nk_hiha,NK_CD56bright,NK,U,0,0,False,False
+NKX2-1,fs_nk_zhao,CX3CR1+ NK,NK,U,0,0,False,False
+NKX2-1,e_nk_hiha,NK,NK,U,0,0,False,False
+NKX2-1,e_b_hiha,Naive B cells,B / ASC,U,0,0,False,False
+NKX2-1,tf_b_ren,Naive B cells,B / ASC,U,0,0,False,False
+NKX2-1,e_b_hiha,Memory B cells,B / ASC,U,0,1,False,False
+NKX2-1,e_asc_wells,cycling ASC,B / ASC,U,0,0,False,False
+NKX2-1,fs_asc_zhao,cycling ASC,B / ASC,U,1,0,False,False
+NKX2-1,e_asc_wells,noncycling ASC,B / ASC,U,0,0,False,False
+NKX2-1,fs_asc_zhao,noncycling ASC,B / ASC,U,0,0,False,False
+NKX2-1,e_mono_aida,Classical monocytes,Mono,U,0,0,False,False
+NKX2-1,tf_mono_ren,Classical monocytes,Mono,U,0,0,False,False
+NKX2-1,e_mono_aida,Non-classical monocytes,Mono,U,0,0,False,False
+NKX2-1,tf_mono_ren,Non-classical monocytes,Mono,U,0,0,False,False
+NKX2-1,e_lung_cellref,AT1,Lung,U,1,1,False,False
+NKX2-1,e_lung_hlca,AT1,Lung,U,1,1,False,False
+NKX2-1,e_lung_madissoon,AT1,Lung,U,0,0,False,False
+NKX2-1,e_lung_natri,AT1,Lung,U,1,1,False,False
+NKX2-1,fs37_lung_rustam,AT1,Lung,U,1,1,False,False
+NKX2-1,e_lung_cellref,AT2,Lung,E,5,5,True,True
+NKX2-1,e_lung_hlca,AT2,Lung,E,5,5,True,True
+NKX2-1,e_lung_madissoon,AT2,Lung,E,4,3,True,True
+NKX2-1,e_lung_natri,AT2,Lung,E,4,4,True,True
+NKX2-1,fs37_lung_rustam,AT2,Lung,E,5,5,True,True
+NKX2-1,e_lung_cellref,basal,Lung,U,0,0,False,False
+NKX2-1,e_lung_hlca,basal,Lung,U,0,0,False,False
+NKX2-1,e_lung_madissoon,basal,Lung,U,0,0,False,False
+NKX2-1,e_lung_natri,basal,Lung,U,0,0,False,False
+NKX2-1,fs37_lung_rustam,basal,Lung,U,0,0,False,False
+NKX2-1,e_lung_cellref,club,Lung,U,2,3,True,True
+NKX2-1,e_lung_hlca,club,Lung,U,0,1,False,False
+NKX2-1,e_lung_madissoon,club,Lung,U,5,5,True,True
+NKX2-1,fs37_lung_rustam,club,Lung,U,2,2,True,False
+NKX2-1,e_lung_cellref,ciliated,Lung,U,0,0,False,False
+NKX2-1,e_lung_hlca,ciliated,Lung,U,0,0,False,False
+NKX2-1,e_lung_madissoon,ciliated,Lung,U,0,0,False,False
+NKX2-1,e_lung_natri,ciliated,Lung,U,0,0,False,False
+NKX2-1,fs37_lung_rustam,ciliated,Lung,U,0,0,False,False
+NKX2-1,e_lung_hlca,ionocyte,Lung,U,0,0,False,False
+NKX2-1,fs37_lung_rustam,ionocyte,Lung,U,0,0,False,False
+NKX2-1,e_gut_htan,enterocyte,Intestine,U,0,0,False,False
+NKX2-1,e_gut_ibdverse,enterocyte,Intestine,U,0,0,False,False
+NKX2-1,e_gut_tabula,enterocyte,Intestine,U,0,0,False,False
+NKX2-1,fs37_gut_burclaff,enterocyte,Intestine,U,0,0,False,False
+NKX2-1,fs37_gut_hickey,enterocyte,Intestine,U,0,0,False,False
+NKX2-1,fs37_gut_kong,enterocyte,Intestine,U,0,0,False,False
+NKX2-1,e_gut_htan,goblet,Intestine,U,0,0,False,False
+NKX2-1,e_gut_ibdverse,goblet,Intestine,U,0,0,False,False
+NKX2-1,e_gut_tabula,goblet,Intestine,U,0,0,False,False
+NKX2-1,fs37_gut_burclaff,goblet,Intestine,U,0,0,False,False
+NKX2-1,fs37_gut_hickey,goblet,Intestine,U,0,0,False,False
+NKX2-1,fs37_gut_kong,goblet,Intestine,U,0,0,False,False
+NKX2-1,e_gut_htan,tuft,Intestine,U,0,0,False,False
+NKX2-1,e_gut_ibdverse,tuft,Intestine,U,0,0,False,False
+NKX2-1,e_gut_tabula,tuft,Intestine,U,0,0,False,False
+NKX2-1,fs37_gut_burclaff,tuft,Intestine,U,0,0,False,False
+NKX2-1,fs37_gut_hickey,tuft,Intestine,U,0,0,False,False
+NKX2-1,fs37_gut_kong,tuft,Intestine,U,0,0,False,False
+NKX2-1,e_gut_htan,enteroendocrine,Intestine,U,0,0,False,False
+NKX2-1,e_gut_ibdverse,enteroendocrine,Intestine,U,0,0,False,False
+NKX2-1,e_gut_tabula,enteroendocrine,Intestine,U,0,0,False,False
+NKX2-1,fs37_gut_burclaff,enteroendocrine,Intestine,U,0,0,False,False
+NKX2-1,fs37_gut_hickey,enteroendocrine,Intestine,U,0,0,False,False
+NKX2-1,fs37_gut_kong,enteroendocrine,Intestine,U,0,0,False,False
+surfactant metabolism,e_cd4_aida,Tcm/Naive helper T cells,CD4 T,U,0,0,False,False
+surfactant metabolism,tf_cd4_ren,Tcm/Naive helper T cells,CD4 T,U,0,0,False,False
+surfactant metabolism,e_cd4_aida,Tem/Effector helper T cells,CD4 T,U,0,0,False,False
+surfactant metabolism,tf_cd4_ren,Tem/Effector helper T cells,CD4 T,U,0,0,False,False
+surfactant metabolism,e_cd4_aida,Tem/Temra helper T cells,CD4 T,U,0,0,False,False
+surfactant metabolism,tf_cd4_ren,Tem/Temra helper T cells,CD4 T,U,0,0,False,False
+surfactant metabolism,e_cd4_aida,Regulatory T cells,CD4 T,U,0,0,False,False
+surfactant metabolism,tf_cd4_ren,Regulatory T cells,CD4 T,U,0,0,False,False
+surfactant metabolism,e_cd8_hiha,Tcm/Naive cytotoxic T cells,CD8 T,U,0,0,False,False
+surfactant metabolism,tf_cd8_ren,Tcm/Naive cytotoxic T cells,CD8 T,U,0,0,False,False
+surfactant metabolism,e_cd8_hiha,Tem/Temra cytotoxic T cells,CD8 T,U,0,0,False,False
+surfactant metabolism,tf_cd8_ren,Tem/Temra cytotoxic T cells,CD8 T,U,0,0,False,False
+surfactant metabolism,tf_cd8_ren,Tem/Trm cytotoxic T cells,CD8 T,U,0,0,False,False
+surfactant metabolism,e_cd8_hiha,MAIT cells,CD8 T,U,0,0,False,False
+surfactant metabolism,tf_cd8_ren,MAIT cells,CD8 T,U,0,0,False,False
+surfactant metabolism,e_cd8_hiha,gdT,CD8 T,U,0,0,False,False
+surfactant metabolism,tf_cd8_ren,gdT,CD8 T,U,0,0,False,False
+surfactant metabolism,e_nk_hiha,NK_CD56bright,NK,U,0,0,False,False
+surfactant metabolism,fs_nk_zhao,CX3CR1+ NK,NK,U,0,0,False,False
+surfactant metabolism,e_nk_hiha,NK,NK,U,0,0,False,False
+surfactant metabolism,e_b_hiha,Naive B cells,B / ASC,U,0,0,False,False
+surfactant metabolism,tf_b_ren,Naive B cells,B / ASC,U,0,0,False,False
+surfactant metabolism,e_b_hiha,Memory B cells,B / ASC,U,0,0,False,False
+surfactant metabolism,e_asc_wells,cycling ASC,B / ASC,U,0,0,False,False
+surfactant metabolism,fs_asc_zhao,cycling ASC,B / ASC,U,0,0,False,False
+surfactant metabolism,e_asc_wells,noncycling ASC,B / ASC,U,0,0,False,False
+surfactant metabolism,fs_asc_zhao,noncycling ASC,B / ASC,U,0,0,False,False
+surfactant metabolism,e_mono_aida,Classical monocytes,Mono,U,0,0,False,False
+surfactant metabolism,tf_mono_ren,Classical monocytes,Mono,U,0,0,False,False
+surfactant metabolism,e_mono_aida,Non-classical monocytes,Mono,U,0,0,False,False
+surfactant metabolism,tf_mono_ren,Non-classical monocytes,Mono,U,0,0,False,False
+surfactant metabolism,e_lung_cellref,AT1,Lung,U,0,0,False,False
+surfactant metabolism,e_lung_hlca,AT1,Lung,U,0,0,False,False
+surfactant metabolism,e_lung_madissoon,AT1,Lung,U,0,0,False,False
+surfactant metabolism,e_lung_natri,AT1,Lung,U,0,0,False,False
+surfactant metabolism,fs37_lung_rustam,AT1,Lung,U,0,0,False,False
+surfactant metabolism,e_lung_cellref,AT2,Lung,E,6,7,True,True
+surfactant metabolism,e_lung_hlca,AT2,Lung,E,7,8,True,True
+surfactant metabolism,e_lung_madissoon,AT2,Lung,E,4,3,True,True
+surfactant metabolism,e_lung_natri,AT2,Lung,E,6,7,True,True
+surfactant metabolism,fs37_lung_rustam,AT2,Lung,E,7,7,True,True
+surfactant metabolism,e_lung_cellref,basal,Lung,U,0,0,False,False
+surfactant metabolism,e_lung_hlca,basal,Lung,U,0,0,False,False
+surfactant metabolism,e_lung_madissoon,basal,Lung,U,0,0,False,False
+surfactant metabolism,e_lung_natri,basal,Lung,U,0,0,False,False
+surfactant metabolism,fs37_lung_rustam,basal,Lung,U,0,0,False,False
+surfactant metabolism,e_lung_cellref,club,Lung,U,0,0,False,False
+surfactant metabolism,e_lung_hlca,club,Lung,U,0,0,False,False
+surfactant metabolism,e_lung_madissoon,club,Lung,U,1,1,False,False
+surfactant metabolism,fs37_lung_rustam,club,Lung,U,0,0,False,False
+surfactant metabolism,e_lung_cellref,ciliated,Lung,U,0,0,False,False
+surfactant metabolism,e_lung_hlca,ciliated,Lung,U,0,0,False,False
+surfactant metabolism,e_lung_madissoon,ciliated,Lung,U,0,0,False,False
+surfactant metabolism,e_lung_natri,ciliated,Lung,U,0,0,False,False
+surfactant metabolism,fs37_lung_rustam,ciliated,Lung,U,0,0,False,False
+surfactant metabolism,e_lung_hlca,ionocyte,Lung,U,0,0,False,False
+surfactant metabolism,fs37_lung_rustam,ionocyte,Lung,U,0,0,False,False
+surfactant metabolism,e_gut_htan,enterocyte,Intestine,U,0,0,False,False
+surfactant metabolism,e_gut_ibdverse,enterocyte,Intestine,U,0,0,False,False
+surfactant metabolism,e_gut_tabula,enterocyte,Intestine,U,0,0,False,False
+surfactant metabolism,fs37_gut_burclaff,enterocyte,Intestine,U,0,0,False,False
+surfactant metabolism,fs37_gut_hickey,enterocyte,Intestine,U,0,0,False,False
+surfactant metabolism,fs37_gut_kong,enterocyte,Intestine,U,0,0,False,False
+surfactant metabolism,e_gut_htan,goblet,Intestine,U,0,0,False,False
+surfactant metabolism,e_gut_ibdverse,goblet,Intestine,U,0,0,False,False
+surfactant metabolism,e_gut_tabula,goblet,Intestine,U,0,0,False,False
+surfactant metabolism,fs37_gut_burclaff,goblet,Intestine,U,0,0,False,False
+surfactant metabolism,fs37_gut_hickey,goblet,Intestine,U,0,0,False,False
+surfactant metabolism,fs37_gut_kong,goblet,Intestine,U,0,0,False,False
+surfactant metabolism,e_gut_htan,tuft,Intestine,U,0,0,False,False
+surfactant metabolism,e_gut_ibdverse,tuft,Intestine,U,0,0,False,False
+surfactant metabolism,e_gut_tabula,tuft,Intestine,U,0,0,False,False
+surfactant metabolism,fs37_gut_burclaff,tuft,Intestine,U,0,0,False,False
+surfactant metabolism,fs37_gut_hickey,tuft,Intestine,U,0,0,False,False
+surfactant metabolism,fs37_gut_kong,tuft,Intestine,U,0,0,False,False
+surfactant metabolism,e_gut_htan,enteroendocrine,Intestine,U,0,0,False,False
+surfactant metabolism,e_gut_ibdverse,enteroendocrine,Intestine,U,0,0,False,False
+surfactant metabolism,e_gut_tabula,enteroendocrine,Intestine,U,0,0,False,False
+surfactant metabolism,fs37_gut_burclaff,enteroendocrine,Intestine,U,0,0,False,False
+surfactant metabolism,fs37_gut_hickey,enteroendocrine,Intestine,U,0,0,False,False
+surfactant metabolism,fs37_gut_kong,enteroendocrine,Intestine,U,0,0,False,False
+TP63,e_cd4_aida,Tcm/Naive helper T cells,CD4 T,U,0,0,False,False
+TP63,tf_cd4_ren,Tcm/Naive helper T cells,CD4 T,U,1,1,False,False
+TP63,e_cd4_aida,Tem/Effector helper T cells,CD4 T,U,0,0,False,False
+TP63,tf_cd4_ren,Tem/Effector helper T cells,CD4 T,U,0,1,False,False
+TP63,e_cd4_aida,Tem/Temra helper T cells,CD4 T,U,0,0,False,False
+TP63,tf_cd4_ren,Tem/Temra helper T cells,CD4 T,U,0,0,False,False
+TP63,e_cd4_aida,Regulatory T cells,CD4 T,U,0,0,False,False
+TP63,tf_cd4_ren,Regulatory T cells,CD4 T,U,0,0,False,False
+TP63,e_cd8_hiha,Tcm/Naive cytotoxic T cells,CD8 T,U,0,0,False,False
+TP63,tf_cd8_ren,Tcm/Naive cytotoxic T cells,CD8 T,U,0,0,False,False
+TP63,e_cd8_hiha,Tem/Temra cytotoxic T cells,CD8 T,U,0,0,False,False
+TP63,tf_cd8_ren,Tem/Temra cytotoxic T cells,CD8 T,U,0,1,False,False
+TP63,tf_cd8_ren,Tem/Trm cytotoxic T cells,CD8 T,U,0,0,False,False
+TP63,e_cd8_hiha,MAIT cells,CD8 T,U,1,1,False,False
+TP63,tf_cd8_ren,MAIT cells,CD8 T,U,1,1,False,False
+TP63,e_cd8_hiha,gdT,CD8 T,U,0,0,False,False
+TP63,tf_cd8_ren,gdT,CD8 T,U,0,0,False,False
+TP63,e_nk_hiha,NK_CD56bright,NK,U,0,0,False,False
+TP63,fs_nk_zhao,CX3CR1+ NK,NK,U,0,0,False,False
+TP63,e_nk_hiha,NK,NK,U,0,0,False,False
+TP63,e_b_hiha,Naive B cells,B / ASC,U,0,0,False,False
+TP63,tf_b_ren,Naive B cells,B / ASC,U,0,0,False,False
+TP63,e_b_hiha,Memory B cells,B / ASC,U,0,0,False,False
+TP63,e_asc_wells,cycling ASC,B / ASC,U,0,2,False,False
+TP63,fs_asc_zhao,cycling ASC,B / ASC,U,0,0,False,False
+TP63,e_asc_wells,noncycling ASC,B / ASC,U,0,0,False,False
+TP63,fs_asc_zhao,noncycling ASC,B / ASC,U,0,0,False,False
+TP63,e_mono_aida,Classical monocytes,Mono,U,0,0,False,False
+TP63,tf_mono_ren,Classical monocytes,Mono,U,0,0,False,False
+TP63,e_mono_aida,Non-classical monocytes,Mono,U,1,1,False,False
+TP63,tf_mono_ren,Non-classical monocytes,Mono,U,1,1,False,False
+TP63,e_lung_cellref,AT1,Lung,U,0,0,False,False
+TP63,e_lung_hlca,AT1,Lung,U,0,0,False,False
+TP63,e_lung_madissoon,AT1,Lung,U,0,0,False,False
+TP63,e_lung_natri,AT1,Lung,U,0,0,False,False
+TP63,fs37_lung_rustam,AT1,Lung,U,0,0,False,False
+TP63,e_lung_cellref,AT2,Lung,U,0,0,False,False
+TP63,e_lung_hlca,AT2,Lung,U,0,0,False,False
+TP63,e_lung_madissoon,AT2,Lung,U,0,0,False,False
+TP63,e_lung_natri,AT2,Lung,U,0,0,False,False
+TP63,fs37_lung_rustam,AT2,Lung,U,0,0,False,False
+TP63,e_lung_cellref,basal,Lung,E,5,3,True,True
+TP63,e_lung_hlca,basal,Lung,E,2,2,False,False
+TP63,e_lung_madissoon,basal,Lung,E,2,3,False,True
+TP63,e_lung_natri,basal,Lung,E,4,2,True,False
+TP63,fs37_lung_rustam,basal,Lung,E,3,3,True,True
+TP63,e_lung_cellref,club,Lung,U,1,0,False,False
+TP63,e_lung_hlca,club,Lung,U,0,0,False,False
+TP63,e_lung_madissoon,club,Lung,U,0,0,False,False
+TP63,fs37_lung_rustam,club,Lung,U,0,0,False,False
+TP63,e_lung_cellref,ciliated,Lung,U,0,0,False,False
+TP63,e_lung_hlca,ciliated,Lung,U,0,0,False,False
+TP63,e_lung_madissoon,ciliated,Lung,U,0,0,False,False
+TP63,e_lung_natri,ciliated,Lung,U,0,0,False,False
+TP63,fs37_lung_rustam,ciliated,Lung,U,0,0,False,False
+TP63,e_lung_hlca,ionocyte,Lung,U,0,0,False,False
+TP63,fs37_lung_rustam,ionocyte,Lung,U,0,0,False,False
+TP63,e_gut_htan,enterocyte,Intestine,U,0,0,False,False
+TP63,e_gut_ibdverse,enterocyte,Intestine,U,0,0,False,False
+TP63,e_gut_tabula,enterocyte,Intestine,U,0,0,False,False
+TP63,fs37_gut_burclaff,enterocyte,Intestine,U,0,0,False,False
+TP63,fs37_gut_hickey,enterocyte,Intestine,U,0,0,False,False
+TP63,fs37_gut_kong,enterocyte,Intestine,U,0,0,False,False
+TP63,e_gut_htan,goblet,Intestine,U,0,0,False,False
+TP63,e_gut_ibdverse,goblet,Intestine,U,0,0,False,False
+TP63,e_gut_tabula,goblet,Intestine,U,0,0,False,False
+TP63,fs37_gut_burclaff,goblet,Intestine,U,0,0,False,False
+TP63,fs37_gut_hickey,goblet,Intestine,U,0,0,False,False
+TP63,fs37_gut_kong,goblet,Intestine,U,0,0,False,False
+TP63,e_gut_htan,tuft,Intestine,U,0,0,False,False
+TP63,e_gut_ibdverse,tuft,Intestine,U,0,0,False,False
+TP63,e_gut_tabula,tuft,Intestine,U,0,0,False,False
+TP63,fs37_gut_burclaff,tuft,Intestine,U,0,0,False,False
+TP63,fs37_gut_hickey,tuft,Intestine,U,0,0,False,False
+TP63,fs37_gut_kong,tuft,Intestine,U,0,0,False,False
+TP63,e_gut_htan,enteroendocrine,Intestine,U,0,0,False,False
+TP63,e_gut_ibdverse,enteroendocrine,Intestine,U,0,0,False,False
+TP63,e_gut_tabula,enteroendocrine,Intestine,U,0,0,False,False
+TP63,fs37_gut_burclaff,enteroendocrine,Intestine,U,0,0,False,False
+TP63,fs37_gut_hickey,enteroendocrine,Intestine,U,0,0,False,False
+TP63,fs37_gut_kong,enteroendocrine,Intestine,U,0,0,False,False
+xenobiotic metabolism,e_cd4_aida,Tcm/Naive helper T cells,CD4 T,U,0,0,False,False
+xenobiotic metabolism,tf_cd4_ren,Tcm/Naive helper T cells,CD4 T,U,0,0,False,False
+xenobiotic metabolism,e_cd4_aida,Tem/Effector helper T cells,CD4 T,U,0,0,False,False
+xenobiotic metabolism,tf_cd4_ren,Tem/Effector helper T cells,CD4 T,U,0,0,False,False
+xenobiotic metabolism,e_cd4_aida,Tem/Temra helper T cells,CD4 T,U,0,0,False,False
+xenobiotic metabolism,tf_cd4_ren,Tem/Temra helper T cells,CD4 T,U,0,0,False,False
+xenobiotic metabolism,e_cd4_aida,Regulatory T cells,CD4 T,U,0,0,False,False
+xenobiotic metabolism,tf_cd4_ren,Regulatory T cells,CD4 T,U,0,0,False,False
+xenobiotic metabolism,e_cd8_hiha,Tcm/Naive cytotoxic T cells,CD8 T,U,0,0,False,False
+xenobiotic metabolism,tf_cd8_ren,Tcm/Naive cytotoxic T cells,CD8 T,U,0,0,False,False
+xenobiotic metabolism,e_cd8_hiha,Tem/Temra cytotoxic T cells,CD8 T,U,0,0,False,False
+xenobiotic metabolism,tf_cd8_ren,Tem/Temra cytotoxic T cells,CD8 T,U,0,0,False,False
+xenobiotic metabolism,tf_cd8_ren,Tem/Trm cytotoxic T cells,CD8 T,U,0,0,False,False
+xenobiotic metabolism,e_cd8_hiha,MAIT cells,CD8 T,U,0,0,False,False
+xenobiotic metabolism,tf_cd8_ren,MAIT cells,CD8 T,U,0,1,False,False
+xenobiotic metabolism,e_cd8_hiha,gdT,CD8 T,U,0,0,False,False
+xenobiotic metabolism,tf_cd8_ren,gdT,CD8 T,U,0,0,False,False
+xenobiotic metabolism,e_nk_hiha,NK_CD56bright,NK,U,0,0,False,False
+xenobiotic metabolism,fs_nk_zhao,CX3CR1+ NK,NK,U,0,0,False,False
+xenobiotic metabolism,e_nk_hiha,NK,NK,U,0,0,False,False
+xenobiotic metabolism,e_b_hiha,Naive B cells,B / ASC,U,0,0,False,False
+xenobiotic metabolism,tf_b_ren,Naive B cells,B / ASC,U,0,0,False,False
+xenobiotic metabolism,e_b_hiha,Memory B cells,B / ASC,U,0,0,False,False
+xenobiotic metabolism,e_asc_wells,cycling ASC,B / ASC,U,0,0,False,False
+xenobiotic metabolism,fs_asc_zhao,cycling ASC,B / ASC,U,0,0,False,False
+xenobiotic metabolism,e_asc_wells,noncycling ASC,B / ASC,U,0,0,False,False
+xenobiotic metabolism,fs_asc_zhao,noncycling ASC,B / ASC,U,0,0,False,False
+xenobiotic metabolism,e_mono_aida,Classical monocytes,Mono,U,1,1,False,False
+xenobiotic metabolism,tf_mono_ren,Classical monocytes,Mono,U,1,1,False,False
+xenobiotic metabolism,e_mono_aida,Non-classical monocytes,Mono,U,0,0,False,False
+xenobiotic metabolism,tf_mono_ren,Non-classical monocytes,Mono,U,0,0,False,False
+xenobiotic metabolism,e_lung_cellref,AT1,Lung,U,0,0,False,False
+xenobiotic metabolism,e_lung_hlca,AT1,Lung,U,0,0,False,False
+xenobiotic metabolism,e_lung_madissoon,AT1,Lung,U,0,0,False,False
+xenobiotic metabolism,e_lung_natri,AT1,Lung,U,0,0,False,False
+xenobiotic metabolism,fs37_lung_rustam,AT1,Lung,U,0,0,False,False
+xenobiotic metabolism,e_lung_cellref,AT2,Lung,U,0,0,False,False
+xenobiotic metabolism,e_lung_hlca,AT2,Lung,U,0,0,False,False
+xenobiotic metabolism,e_lung_madissoon,AT2,Lung,U,0,0,False,False
+xenobiotic metabolism,e_lung_natri,AT2,Lung,U,0,0,False,False
+xenobiotic metabolism,fs37_lung_rustam,AT2,Lung,U,0,0,False,False
+xenobiotic metabolism,e_lung_cellref,basal,Lung,U,1,0,False,False
+xenobiotic metabolism,e_lung_hlca,basal,Lung,U,0,0,False,False
+xenobiotic metabolism,e_lung_madissoon,basal,Lung,U,0,0,False,False
+xenobiotic metabolism,e_lung_natri,basal,Lung,U,0,0,False,False
+xenobiotic metabolism,fs37_lung_rustam,basal,Lung,U,1,0,False,False
+xenobiotic metabolism,e_lung_cellref,club,Lung,E,0,0,False,False
+xenobiotic metabolism,e_lung_hlca,club,Lung,E,1,1,False,False
+xenobiotic metabolism,e_lung_madissoon,club,Lung,E,0,0,False,False
+xenobiotic metabolism,fs37_lung_rustam,club,Lung,E,0,0,False,False
+xenobiotic metabolism,e_lung_cellref,ciliated,Lung,U,0,0,False,False
+xenobiotic metabolism,e_lung_hlca,ciliated,Lung,U,0,0,False,False
+xenobiotic metabolism,e_lung_madissoon,ciliated,Lung,U,0,0,False,False
+xenobiotic metabolism,e_lung_natri,ciliated,Lung,U,0,0,False,False
+xenobiotic metabolism,fs37_lung_rustam,ciliated,Lung,U,0,0,False,False
+xenobiotic metabolism,e_lung_hlca,ionocyte,Lung,U,0,0,False,False
+xenobiotic metabolism,fs37_lung_rustam,ionocyte,Lung,U,0,0,False,False
+xenobiotic metabolism,e_gut_htan,enterocyte,Intestine,E,1,1,False,False
+xenobiotic metabolism,e_gut_ibdverse,enterocyte,Intestine,E,0,2,False,False
+xenobiotic metabolism,e_gut_tabula,enterocyte,Intestine,E,0,0,False,False
+xenobiotic metabolism,fs37_gut_burclaff,enterocyte,Intestine,E,2,2,False,False
+xenobiotic metabolism,fs37_gut_hickey,enterocyte,Intestine,E,0,0,False,False
+xenobiotic metabolism,fs37_gut_kong,enterocyte,Intestine,E,0,0,False,False
+xenobiotic metabolism,e_gut_htan,goblet,Intestine,U,0,0,False,False
+xenobiotic metabolism,e_gut_ibdverse,goblet,Intestine,U,0,0,False,False
+xenobiotic metabolism,e_gut_tabula,goblet,Intestine,U,0,0,False,False
+xenobiotic metabolism,fs37_gut_burclaff,goblet,Intestine,U,0,0,False,False
+xenobiotic metabolism,fs37_gut_hickey,goblet,Intestine,U,0,0,False,False
+xenobiotic metabolism,fs37_gut_kong,goblet,Intestine,U,0,0,False,False
+xenobiotic metabolism,e_gut_htan,tuft,Intestine,U,0,0,False,False
+xenobiotic metabolism,e_gut_ibdverse,tuft,Intestine,U,0,0,False,False
+xenobiotic metabolism,e_gut_tabula,tuft,Intestine,U,0,0,False,False
+xenobiotic metabolism,fs37_gut_burclaff,tuft,Intestine,U,0,0,False,False
+xenobiotic metabolism,fs37_gut_hickey,tuft,Intestine,U,0,0,False,False
+xenobiotic metabolism,fs37_gut_kong,tuft,Intestine,U,0,0,False,False
+xenobiotic metabolism,e_gut_htan,enteroendocrine,Intestine,U,0,0,False,False
+xenobiotic metabolism,e_gut_ibdverse,enteroendocrine,Intestine,U,0,0,False,False
+xenobiotic metabolism,e_gut_tabula,enteroendocrine,Intestine,U,0,0,False,False
+xenobiotic metabolism,fs37_gut_burclaff,enteroendocrine,Intestine,U,0,0,False,False
+xenobiotic metabolism,fs37_gut_hickey,enteroendocrine,Intestine,U,0,0,False,False
+xenobiotic metabolism,fs37_gut_kong,enteroendocrine,Intestine,U,0,0,False,False
+cilium movement,e_cd4_aida,Tcm/Naive helper T cells,CD4 T,U,0,0,False,False
+cilium movement,tf_cd4_ren,Tcm/Naive helper T cells,CD4 T,U,0,0,False,False
+cilium movement,e_cd4_aida,Tem/Effector helper T cells,CD4 T,U,0,0,False,False
+cilium movement,tf_cd4_ren,Tem/Effector helper T cells,CD4 T,U,0,0,False,False
+cilium movement,e_cd4_aida,Tem/Temra helper T cells,CD4 T,U,0,0,False,False
+cilium movement,tf_cd4_ren,Tem/Temra helper T cells,CD4 T,U,0,0,False,False
+cilium movement,e_cd4_aida,Regulatory T cells,CD4 T,U,0,0,False,False
+cilium movement,tf_cd4_ren,Regulatory T cells,CD4 T,U,0,0,False,False
+cilium movement,e_cd8_hiha,Tcm/Naive cytotoxic T cells,CD8 T,U,0,0,False,False
+cilium movement,tf_cd8_ren,Tcm/Naive cytotoxic T cells,CD8 T,U,0,0,False,False
+cilium movement,e_cd8_hiha,Tem/Temra cytotoxic T cells,CD8 T,U,0,0,False,False
+cilium movement,tf_cd8_ren,Tem/Temra cytotoxic T cells,CD8 T,U,0,0,False,False
+cilium movement,tf_cd8_ren,Tem/Trm cytotoxic T cells,CD8 T,U,0,0,False,False
+cilium movement,e_cd8_hiha,MAIT cells,CD8 T,U,0,0,False,False
+cilium movement,tf_cd8_ren,MAIT cells,CD8 T,U,1,1,False,False
+cilium movement,e_cd8_hiha,gdT,CD8 T,U,0,0,False,False
+cilium movement,tf_cd8_ren,gdT,CD8 T,U,0,0,False,False
+cilium movement,e_nk_hiha,NK_CD56bright,NK,U,0,0,False,False
+cilium movement,fs_nk_zhao,CX3CR1+ NK,NK,U,0,0,False,False
+cilium movement,e_nk_hiha,NK,NK,U,0,0,False,False
+cilium movement,e_b_hiha,Naive B cells,B / ASC,U,0,0,False,False
+cilium movement,tf_b_ren,Naive B cells,B / ASC,U,0,0,False,False
+cilium movement,e_b_hiha,Memory B cells,B / ASC,U,0,0,False,False
+cilium movement,e_asc_wells,cycling ASC,B / ASC,U,0,0,False,False
+cilium movement,fs_asc_zhao,cycling ASC,B / ASC,U,0,0,False,False
+cilium movement,e_asc_wells,noncycling ASC,B / ASC,U,0,0,False,False
+cilium movement,fs_asc_zhao,noncycling ASC,B / ASC,U,0,0,False,False
+cilium movement,e_mono_aida,Classical monocytes,Mono,U,0,0,False,False
+cilium movement,tf_mono_ren,Classical monocytes,Mono,U,0,0,False,False
+cilium movement,e_mono_aida,Non-classical monocytes,Mono,U,0,0,False,False
+cilium movement,tf_mono_ren,Non-classical monocytes,Mono,U,0,0,False,False
+cilium movement,e_lung_cellref,AT1,Lung,U,0,0,False,False
+cilium movement,e_lung_hlca,AT1,Lung,U,0,0,False,False
+cilium movement,e_lung_madissoon,AT1,Lung,U,0,0,False,False
+cilium movement,e_lung_natri,AT1,Lung,U,0,0,False,False
+cilium movement,fs37_lung_rustam,AT1,Lung,U,1,0,False,False
+cilium movement,e_lung_cellref,AT2,Lung,U,0,0,False,False
+cilium movement,e_lung_hlca,AT2,Lung,U,0,0,False,False
+cilium movement,e_lung_madissoon,AT2,Lung,U,0,0,False,False
+cilium movement,e_lung_natri,AT2,Lung,U,0,0,False,False
+cilium movement,fs37_lung_rustam,AT2,Lung,U,0,0,False,False
+cilium movement,e_lung_cellref,basal,Lung,U,0,0,False,False
+cilium movement,e_lung_hlca,basal,Lung,U,0,0,False,False
+cilium movement,e_lung_madissoon,basal,Lung,U,0,0,False,False
+cilium movement,e_lung_natri,basal,Lung,U,0,0,False,False
+cilium movement,fs37_lung_rustam,basal,Lung,U,0,0,False,False
+cilium movement,e_lung_cellref,club,Lung,U,0,0,False,False
+cilium movement,e_lung_hlca,club,Lung,U,0,0,False,False
+cilium movement,e_lung_madissoon,club,Lung,U,0,0,False,False
+cilium movement,fs37_lung_rustam,club,Lung,U,0,0,False,False
+cilium movement,e_lung_cellref,ciliated,Lung,E,1,0,False,False
+cilium movement,e_lung_hlca,ciliated,Lung,E,2,1,False,False
+cilium movement,e_lung_madissoon,ciliated,Lung,E,4,6,True,True
+cilium movement,e_lung_natri,ciliated,Lung,E,4,1,True,False
+cilium movement,fs37_lung_rustam,ciliated,Lung,E,3,3,True,True
+cilium movement,e_lung_hlca,ionocyte,Lung,U,0,0,False,False
+cilium movement,fs37_lung_rustam,ionocyte,Lung,U,0,0,False,False
+cilium movement,e_gut_htan,enterocyte,Intestine,U,0,0,False,False
+cilium movement,e_gut_ibdverse,enterocyte,Intestine,U,0,0,False,False
+cilium movement,e_gut_tabula,enterocyte,Intestine,U,0,0,False,False
+cilium movement,fs37_gut_burclaff,enterocyte,Intestine,U,0,0,False,False
+cilium movement,fs37_gut_hickey,enterocyte,Intestine,U,0,0,False,False
+cilium movement,fs37_gut_kong,enterocyte,Intestine,U,0,0,False,False
+cilium movement,e_gut_htan,goblet,Intestine,U,0,0,False,False
+cilium movement,e_gut_ibdverse,goblet,Intestine,U,0,0,False,False
+cilium movement,e_gut_tabula,goblet,Intestine,U,0,0,False,False
+cilium movement,fs37_gut_burclaff,goblet,Intestine,U,0,0,False,False
+cilium movement,fs37_gut_hickey,goblet,Intestine,U,0,0,False,False
+cilium movement,fs37_gut_kong,goblet,Intestine,U,0,0,False,False
+cilium movement,e_gut_htan,tuft,Intestine,U,0,0,False,False
+cilium movement,e_gut_ibdverse,tuft,Intestine,U,0,0,False,False
+cilium movement,e_gut_tabula,tuft,Intestine,U,0,0,False,False
+cilium movement,fs37_gut_burclaff,tuft,Intestine,U,0,0,False,False
+cilium movement,fs37_gut_hickey,tuft,Intestine,U,0,0,False,False
+cilium movement,fs37_gut_kong,tuft,Intestine,U,0,0,False,False
+cilium movement,e_gut_htan,enteroendocrine,Intestine,U,0,0,False,False
+cilium movement,e_gut_ibdverse,enteroendocrine,Intestine,U,0,0,False,False
+cilium movement,e_gut_tabula,enteroendocrine,Intestine,U,0,0,False,False
+cilium movement,fs37_gut_burclaff,enteroendocrine,Intestine,U,0,0,False,False
+cilium movement,fs37_gut_hickey,enteroendocrine,Intestine,U,0,0,False,False
+cilium movement,fs37_gut_kong,enteroendocrine,Intestine,U,0,0,False,False
+vacuolar acidification,e_cd4_aida,Tcm/Naive helper T cells,CD4 T,U,0,0,False,False
+vacuolar acidification,tf_cd4_ren,Tcm/Naive helper T cells,CD4 T,U,0,0,False,False
+vacuolar acidification,e_cd4_aida,Tem/Effector helper T cells,CD4 T,U,0,0,False,False
+vacuolar acidification,tf_cd4_ren,Tem/Effector helper T cells,CD4 T,U,0,0,False,False
+vacuolar acidification,e_cd4_aida,Tem/Temra helper T cells,CD4 T,U,0,0,False,False
+vacuolar acidification,tf_cd4_ren,Tem/Temra helper T cells,CD4 T,U,0,0,False,False
+vacuolar acidification,e_cd4_aida,Regulatory T cells,CD4 T,U,0,0,False,False
+vacuolar acidification,tf_cd4_ren,Regulatory T cells,CD4 T,U,0,0,False,False
+vacuolar acidification,e_cd8_hiha,Tcm/Naive cytotoxic T cells,CD8 T,U,0,0,False,False
+vacuolar acidification,tf_cd8_ren,Tcm/Naive cytotoxic T cells,CD8 T,U,0,0,False,False
+vacuolar acidification,e_cd8_hiha,Tem/Temra cytotoxic T cells,CD8 T,U,0,0,False,False
+vacuolar acidification,tf_cd8_ren,Tem/Temra cytotoxic T cells,CD8 T,U,0,0,False,False
+vacuolar acidification,tf_cd8_ren,Tem/Trm cytotoxic T cells,CD8 T,U,0,0,False,False
+vacuolar acidification,e_cd8_hiha,MAIT cells,CD8 T,U,0,0,False,False
+vacuolar acidification,tf_cd8_ren,MAIT cells,CD8 T,U,0,0,False,False
+vacuolar acidification,e_cd8_hiha,gdT,CD8 T,U,0,0,False,False
+vacuolar acidification,tf_cd8_ren,gdT,CD8 T,U,0,0,False,False
+vacuolar acidification,e_nk_hiha,NK_CD56bright,NK,U,0,0,False,False
+vacuolar acidification,fs_nk_zhao,CX3CR1+ NK,NK,U,0,0,False,False
+vacuolar acidification,e_nk_hiha,NK,NK,U,0,0,False,False
+vacuolar acidification,e_b_hiha,Naive B cells,B / ASC,U,0,0,False,False
+vacuolar acidification,tf_b_ren,Naive B cells,B / ASC,U,0,0,False,False
+vacuolar acidification,e_b_hiha,Memory B cells,B / ASC,U,0,0,False,False
+vacuolar acidification,e_asc_wells,cycling ASC,B / ASC,U,0,0,False,False
+vacuolar acidification,fs_asc_zhao,cycling ASC,B / ASC,U,0,0,False,False
+vacuolar acidification,e_asc_wells,noncycling ASC,B / ASC,U,0,0,False,False
+vacuolar acidification,fs_asc_zhao,noncycling ASC,B / ASC,U,0,0,False,False
+vacuolar acidification,e_mono_aida,Classical monocytes,Mono,U,0,0,False,False
+vacuolar acidification,tf_mono_ren,Classical monocytes,Mono,U,0,0,False,False
+vacuolar acidification,e_mono_aida,Non-classical monocytes,Mono,U,0,0,False,False
+vacuolar acidification,tf_mono_ren,Non-classical monocytes,Mono,U,0,0,False,False
+vacuolar acidification,e_lung_cellref,AT1,Lung,U,0,0,False,False
+vacuolar acidification,e_lung_hlca,AT1,Lung,U,0,0,False,False
+vacuolar acidification,e_lung_madissoon,AT1,Lung,U,0,0,False,False
+vacuolar acidification,e_lung_natri,AT1,Lung,U,0,0,False,False
+vacuolar acidification,fs37_lung_rustam,AT1,Lung,U,0,0,False,False
+vacuolar acidification,e_lung_cellref,AT2,Lung,U,0,0,False,False
+vacuolar acidification,e_lung_hlca,AT2,Lung,U,0,0,False,False
+vacuolar acidification,e_lung_madissoon,AT2,Lung,U,0,0,False,False
+vacuolar acidification,e_lung_natri,AT2,Lung,U,0,0,False,False
+vacuolar acidification,fs37_lung_rustam,AT2,Lung,U,0,0,False,False
+vacuolar acidification,e_lung_cellref,basal,Lung,U,0,0,False,False
+vacuolar acidification,e_lung_hlca,basal,Lung,U,0,0,False,False
+vacuolar acidification,e_lung_madissoon,basal,Lung,U,0,0,False,False
+vacuolar acidification,e_lung_natri,basal,Lung,U,0,0,False,False
+vacuolar acidification,fs37_lung_rustam,basal,Lung,U,0,0,False,False
+vacuolar acidification,e_lung_cellref,club,Lung,U,0,0,False,False
+vacuolar acidification,e_lung_hlca,club,Lung,U,0,0,False,False
+vacuolar acidification,e_lung_madissoon,club,Lung,U,0,0,False,False
+vacuolar acidification,fs37_lung_rustam,club,Lung,U,0,0,False,False
+vacuolar acidification,e_lung_cellref,ciliated,Lung,U,0,0,False,False
+vacuolar acidification,e_lung_hlca,ciliated,Lung,U,0,0,False,False
+vacuolar acidification,e_lung_madissoon,ciliated,Lung,U,0,0,False,False
+vacuolar acidification,e_lung_natri,ciliated,Lung,U,0,0,False,False
+vacuolar acidification,fs37_lung_rustam,ciliated,Lung,U,0,0,False,False
+vacuolar acidification,e_lung_hlca,ionocyte,Lung,E,0,0,False,False
+vacuolar acidification,fs37_lung_rustam,ionocyte,Lung,E,0,0,False,False
+vacuolar acidification,e_gut_htan,enterocyte,Intestine,U,0,0,False,False
+vacuolar acidification,e_gut_ibdverse,enterocyte,Intestine,U,0,0,False,False
+vacuolar acidification,e_gut_tabula,enterocyte,Intestine,U,0,0,False,False
+vacuolar acidification,fs37_gut_burclaff,enterocyte,Intestine,U,0,0,False,False
+vacuolar acidification,fs37_gut_hickey,enterocyte,Intestine,U,0,0,False,False
+vacuolar acidification,fs37_gut_kong,enterocyte,Intestine,U,0,0,False,False
+vacuolar acidification,e_gut_htan,goblet,Intestine,U,0,0,False,False
+vacuolar acidification,e_gut_ibdverse,goblet,Intestine,U,0,0,False,False
+vacuolar acidification,e_gut_tabula,goblet,Intestine,U,0,0,False,False
+vacuolar acidification,fs37_gut_burclaff,goblet,Intestine,U,0,0,False,False
+vacuolar acidification,fs37_gut_hickey,goblet,Intestine,U,0,0,False,False
+vacuolar acidification,fs37_gut_kong,goblet,Intestine,U,0,0,False,False
+vacuolar acidification,e_gut_htan,tuft,Intestine,U,0,0,False,False
+vacuolar acidification,e_gut_ibdverse,tuft,Intestine,U,0,0,False,False
+vacuolar acidification,e_gut_tabula,tuft,Intestine,U,0,0,False,False
+vacuolar acidification,fs37_gut_burclaff,tuft,Intestine,U,0,0,False,False
+vacuolar acidification,fs37_gut_hickey,tuft,Intestine,U,0,0,False,False
+vacuolar acidification,fs37_gut_kong,tuft,Intestine,U,0,0,False,False
+vacuolar acidification,e_gut_htan,enteroendocrine,Intestine,U,0,0,False,False
+vacuolar acidification,e_gut_ibdverse,enteroendocrine,Intestine,U,0,0,False,False
+vacuolar acidification,e_gut_tabula,enteroendocrine,Intestine,U,0,0,False,False
+vacuolar acidification,fs37_gut_burclaff,enteroendocrine,Intestine,U,0,0,False,False
+vacuolar acidification,fs37_gut_hickey,enteroendocrine,Intestine,U,0,0,False,False
+vacuolar acidification,fs37_gut_kong,enteroendocrine,Intestine,U,0,0,False,False
+chloride transport,e_cd4_aida,Tcm/Naive helper T cells,CD4 T,U,0,0,False,False
+chloride transport,tf_cd4_ren,Tcm/Naive helper T cells,CD4 T,U,0,0,False,False
+chloride transport,e_cd4_aida,Tem/Effector helper T cells,CD4 T,U,0,0,False,False
+chloride transport,tf_cd4_ren,Tem/Effector helper T cells,CD4 T,U,0,0,False,False
+chloride transport,e_cd4_aida,Tem/Temra helper T cells,CD4 T,U,0,0,False,False
+chloride transport,tf_cd4_ren,Tem/Temra helper T cells,CD4 T,U,0,0,False,False
+chloride transport,e_cd4_aida,Regulatory T cells,CD4 T,U,0,0,False,False
+chloride transport,tf_cd4_ren,Regulatory T cells,CD4 T,U,0,0,False,False
+chloride transport,e_cd8_hiha,Tcm/Naive cytotoxic T cells,CD8 T,U,0,0,False,False
+chloride transport,tf_cd8_ren,Tcm/Naive cytotoxic T cells,CD8 T,U,0,0,False,False
+chloride transport,e_cd8_hiha,Tem/Temra cytotoxic T cells,CD8 T,U,0,0,False,False
+chloride transport,tf_cd8_ren,Tem/Temra cytotoxic T cells,CD8 T,U,0,0,False,False
+chloride transport,tf_cd8_ren,Tem/Trm cytotoxic T cells,CD8 T,U,0,0,False,False
+chloride transport,e_cd8_hiha,MAIT cells,CD8 T,U,1,1,False,False
+chloride transport,tf_cd8_ren,MAIT cells,CD8 T,U,1,1,False,False
+chloride transport,e_cd8_hiha,gdT,CD8 T,U,0,0,False,False
+chloride transport,tf_cd8_ren,gdT,CD8 T,U,0,0,False,False
+chloride transport,e_nk_hiha,NK_CD56bright,NK,U,0,0,False,False
+chloride transport,fs_nk_zhao,CX3CR1+ NK,NK,U,0,0,False,False
+chloride transport,e_nk_hiha,NK,NK,U,1,1,False,False
+chloride transport,e_b_hiha,Naive B cells,B / ASC,U,0,0,False,False
+chloride transport,tf_b_ren,Naive B cells,B / ASC,U,0,0,False,False
+chloride transport,e_b_hiha,Memory B cells,B / ASC,U,0,0,False,False
+chloride transport,e_asc_wells,cycling ASC,B / ASC,U,0,0,False,False
+chloride transport,fs_asc_zhao,cycling ASC,B / ASC,U,0,0,False,False
+chloride transport,e_asc_wells,noncycling ASC,B / ASC,U,0,0,False,False
+chloride transport,fs_asc_zhao,noncycling ASC,B / ASC,U,0,0,False,False
+chloride transport,e_mono_aida,Classical monocytes,Mono,U,0,0,False,False
+chloride transport,tf_mono_ren,Classical monocytes,Mono,U,0,0,False,False
+chloride transport,e_mono_aida,Non-classical monocytes,Mono,U,0,0,False,False
+chloride transport,tf_mono_ren,Non-classical monocytes,Mono,U,0,0,False,False
+chloride transport,e_lung_cellref,AT1,Lung,U,0,0,False,False
+chloride transport,e_lung_hlca,AT1,Lung,U,1,0,False,False
+chloride transport,e_lung_madissoon,AT1,Lung,U,0,0,False,False
+chloride transport,e_lung_natri,AT1,Lung,U,0,0,False,False
+chloride transport,fs37_lung_rustam,AT1,Lung,U,1,0,False,False
+chloride transport,e_lung_cellref,AT2,Lung,U,0,0,False,False
+chloride transport,e_lung_hlca,AT2,Lung,U,0,0,False,False
+chloride transport,e_lung_madissoon,AT2,Lung,U,0,0,False,False
+chloride transport,e_lung_natri,AT2,Lung,U,0,0,False,False
+chloride transport,fs37_lung_rustam,AT2,Lung,U,0,0,False,False
+chloride transport,e_lung_cellref,basal,Lung,U,0,0,False,False
+chloride transport,e_lung_hlca,basal,Lung,U,0,0,False,False
+chloride transport,e_lung_madissoon,basal,Lung,U,0,0,False,False
+chloride transport,e_lung_natri,basal,Lung,U,0,1,False,False
+chloride transport,fs37_lung_rustam,basal,Lung,U,0,0,False,False
+chloride transport,e_lung_cellref,club,Lung,U,0,0,False,False
+chloride transport,e_lung_hlca,club,Lung,U,0,0,False,False
+chloride transport,e_lung_madissoon,club,Lung,U,1,0,False,False
+chloride transport,fs37_lung_rustam,club,Lung,U,0,0,False,False
+chloride transport,e_lung_cellref,ciliated,Lung,U,0,0,False,False
+chloride transport,e_lung_hlca,ciliated,Lung,U,0,0,False,False
+chloride transport,e_lung_madissoon,ciliated,Lung,U,0,0,False,False
+chloride transport,e_lung_natri,ciliated,Lung,U,0,0,False,False
+chloride transport,fs37_lung_rustam,ciliated,Lung,U,0,0,False,False
+chloride transport,e_lung_hlca,ionocyte,Lung,U,2,2,False,False
+chloride transport,fs37_lung_rustam,ionocyte,Lung,U,2,1,False,False
+chloride transport,e_gut_htan,enterocyte,Intestine,E,1,1,False,False
+chloride transport,e_gut_ibdverse,enterocyte,Intestine,E,0,0,False,False
+chloride transport,e_gut_tabula,enterocyte,Intestine,E,1,1,False,False
+chloride transport,fs37_gut_burclaff,enterocyte,Intestine,E,1,1,False,False
+chloride transport,fs37_gut_hickey,enterocyte,Intestine,E,3,1,True,False
+chloride transport,fs37_gut_kong,enterocyte,Intestine,E,0,0,False,False
+chloride transport,e_gut_htan,goblet,Intestine,U,2,1,False,False
+chloride transport,e_gut_ibdverse,goblet,Intestine,U,1,1,False,False
+chloride transport,e_gut_tabula,goblet,Intestine,U,1,1,False,False
+chloride transport,fs37_gut_burclaff,goblet,Intestine,U,1,1,False,False
+chloride transport,fs37_gut_hickey,goblet,Intestine,U,1,0,False,False
+chloride transport,fs37_gut_kong,goblet,Intestine,U,1,1,False,False
+chloride transport,e_gut_htan,tuft,Intestine,U,0,0,False,False
+chloride transport,e_gut_ibdverse,tuft,Intestine,U,0,0,False,False
+chloride transport,e_gut_tabula,tuft,Intestine,U,0,0,False,False
+chloride transport,fs37_gut_burclaff,tuft,Intestine,U,0,0,False,False
+chloride transport,fs37_gut_hickey,tuft,Intestine,U,0,0,False,False
+chloride transport,fs37_gut_kong,tuft,Intestine,U,0,0,False,False
+chloride transport,e_gut_htan,enteroendocrine,Intestine,U,0,0,False,False
+chloride transport,e_gut_ibdverse,enteroendocrine,Intestine,U,0,0,False,False
+chloride transport,e_gut_tabula,enteroendocrine,Intestine,U,0,0,False,False
+chloride transport,fs37_gut_burclaff,enteroendocrine,Intestine,U,0,0,False,False
+chloride transport,fs37_gut_hickey,enteroendocrine,Intestine,U,0,0,False,False
+chloride transport,fs37_gut_kong,enteroendocrine,Intestine,U,0,0,False,False
+SPDEF,e_cd4_aida,Tcm/Naive helper T cells,CD4 T,U,0,0,False,False
+SPDEF,tf_cd4_ren,Tcm/Naive helper T cells,CD4 T,U,0,0,False,False
+SPDEF,e_cd4_aida,Tem/Effector helper T cells,CD4 T,U,0,0,False,False
+SPDEF,tf_cd4_ren,Tem/Effector helper T cells,CD4 T,U,0,0,False,False
+SPDEF,e_cd4_aida,Tem/Temra helper T cells,CD4 T,U,0,0,False,False
+SPDEF,tf_cd4_ren,Tem/Temra helper T cells,CD4 T,U,0,0,False,False
+SPDEF,e_cd4_aida,Regulatory T cells,CD4 T,U,0,0,False,False
+SPDEF,tf_cd4_ren,Regulatory T cells,CD4 T,U,0,0,False,False
+SPDEF,e_cd8_hiha,Tcm/Naive cytotoxic T cells,CD8 T,U,0,0,False,False
+SPDEF,tf_cd8_ren,Tcm/Naive cytotoxic T cells,CD8 T,U,0,0,False,False
+SPDEF,e_cd8_hiha,Tem/Temra cytotoxic T cells,CD8 T,U,0,0,False,False
+SPDEF,tf_cd8_ren,Tem/Temra cytotoxic T cells,CD8 T,U,0,0,False,False
+SPDEF,tf_cd8_ren,Tem/Trm cytotoxic T cells,CD8 T,U,0,0,False,False
+SPDEF,e_cd8_hiha,MAIT cells,CD8 T,U,0,0,False,False
+SPDEF,tf_cd8_ren,MAIT cells,CD8 T,U,0,0,False,False
+SPDEF,e_cd8_hiha,gdT,CD8 T,U,0,0,False,False
+SPDEF,tf_cd8_ren,gdT,CD8 T,U,0,0,False,False
+SPDEF,e_nk_hiha,NK_CD56bright,NK,U,0,0,False,False
+SPDEF,fs_nk_zhao,CX3CR1+ NK,NK,U,0,0,False,False
+SPDEF,e_nk_hiha,NK,NK,U,0,0,False,False
+SPDEF,e_b_hiha,Naive B cells,B / ASC,U,0,0,False,False
+SPDEF,tf_b_ren,Naive B cells,B / ASC,U,0,0,False,False
+SPDEF,e_b_hiha,Memory B cells,B / ASC,U,0,0,False,False
+SPDEF,e_asc_wells,cycling ASC,B / ASC,U,0,0,False,False
+SPDEF,fs_asc_zhao,cycling ASC,B / ASC,U,0,2,False,True
+SPDEF,e_asc_wells,noncycling ASC,B / ASC,U,0,0,False,False
+SPDEF,fs_asc_zhao,noncycling ASC,B / ASC,U,0,0,False,False
+SPDEF,e_mono_aida,Classical monocytes,Mono,U,0,0,False,False
+SPDEF,tf_mono_ren,Classical monocytes,Mono,U,0,0,False,False
+SPDEF,e_mono_aida,Non-classical monocytes,Mono,U,0,0,False,False
+SPDEF,tf_mono_ren,Non-classical monocytes,Mono,U,0,0,False,False
+SPDEF,e_lung_cellref,AT1,Lung,U,0,0,False,False
+SPDEF,e_lung_hlca,AT1,Lung,U,0,0,False,False
+SPDEF,e_lung_madissoon,AT1,Lung,U,0,0,False,False
+SPDEF,e_lung_natri,AT1,Lung,U,0,0,False,False
+SPDEF,fs37_lung_rustam,AT1,Lung,U,0,0,False,False
+SPDEF,e_lung_cellref,AT2,Lung,U,0,0,False,False
+SPDEF,e_lung_hlca,AT2,Lung,U,0,0,False,False
+SPDEF,e_lung_madissoon,AT2,Lung,U,0,0,False,False
+SPDEF,e_lung_natri,AT2,Lung,U,0,0,False,False
+SPDEF,fs37_lung_rustam,AT2,Lung,U,0,0,False,False
+SPDEF,e_lung_cellref,basal,Lung,U,0,0,False,False
+SPDEF,e_lung_hlca,basal,Lung,U,0,0,False,False
+SPDEF,e_lung_madissoon,basal,Lung,U,0,0,False,False
+SPDEF,e_lung_natri,basal,Lung,U,0,0,False,False
+SPDEF,fs37_lung_rustam,basal,Lung,U,0,0,False,False
+SPDEF,e_lung_cellref,club,Lung,U,0,0,False,False
+SPDEF,e_lung_hlca,club,Lung,U,0,0,False,False
+SPDEF,e_lung_madissoon,club,Lung,U,0,0,False,False
+SPDEF,fs37_lung_rustam,club,Lung,U,0,0,False,False
+SPDEF,e_lung_cellref,ciliated,Lung,U,0,0,False,False
+SPDEF,e_lung_hlca,ciliated,Lung,U,0,0,False,False
+SPDEF,e_lung_madissoon,ciliated,Lung,U,0,0,False,False
+SPDEF,e_lung_natri,ciliated,Lung,U,0,0,False,False
+SPDEF,fs37_lung_rustam,ciliated,Lung,U,0,0,False,False
+SPDEF,e_lung_hlca,ionocyte,Lung,U,0,0,False,False
+SPDEF,fs37_lung_rustam,ionocyte,Lung,U,0,0,False,False
+SPDEF,e_gut_htan,enterocyte,Intestine,U,0,0,False,False
+SPDEF,e_gut_ibdverse,enterocyte,Intestine,U,0,0,False,False
+SPDEF,e_gut_tabula,enterocyte,Intestine,U,0,0,False,False
+SPDEF,fs37_gut_burclaff,enterocyte,Intestine,U,0,0,False,False
+SPDEF,fs37_gut_hickey,enterocyte,Intestine,U,0,0,False,False
+SPDEF,fs37_gut_kong,enterocyte,Intestine,U,0,0,False,False
+SPDEF,e_gut_htan,goblet,Intestine,E,0,0,False,False
+SPDEF,e_gut_ibdverse,goblet,Intestine,E,0,1,False,False
+SPDEF,e_gut_tabula,goblet,Intestine,E,1,1,False,False
+SPDEF,fs37_gut_burclaff,goblet,Intestine,E,1,2,False,True
+SPDEF,fs37_gut_hickey,goblet,Intestine,E,0,0,False,False
+SPDEF,fs37_gut_kong,goblet,Intestine,E,1,2,False,True
+SPDEF,e_gut_htan,tuft,Intestine,U,0,0,False,False
+SPDEF,e_gut_ibdverse,tuft,Intestine,U,0,0,False,False
+SPDEF,e_gut_tabula,tuft,Intestine,U,0,0,False,False
+SPDEF,fs37_gut_burclaff,tuft,Intestine,U,0,0,False,False
+SPDEF,fs37_gut_hickey,tuft,Intestine,U,0,0,False,False
+SPDEF,fs37_gut_kong,tuft,Intestine,U,0,0,False,False
+SPDEF,e_gut_htan,enteroendocrine,Intestine,U,0,0,False,False
+SPDEF,e_gut_ibdverse,enteroendocrine,Intestine,U,0,0,False,False
+SPDEF,e_gut_tabula,enteroendocrine,Intestine,U,0,0,False,False
+SPDEF,fs37_gut_burclaff,enteroendocrine,Intestine,U,0,0,False,False
+SPDEF,fs37_gut_hickey,enteroendocrine,Intestine,U,0,0,False,False
+SPDEF,fs37_gut_kong,enteroendocrine,Intestine,U,0,0,False,False
+taste perception,e_cd4_aida,Tcm/Naive helper T cells,CD4 T,U,0,0,False,False
+taste perception,tf_cd4_ren,Tcm/Naive helper T cells,CD4 T,U,0,0,False,False
+taste perception,e_cd4_aida,Tem/Effector helper T cells,CD4 T,U,0,0,False,False
+taste perception,tf_cd4_ren,Tem/Effector helper T cells,CD4 T,U,0,0,False,False
+taste perception,e_cd4_aida,Tem/Temra helper T cells,CD4 T,U,0,0,False,False
+taste perception,tf_cd4_ren,Tem/Temra helper T cells,CD4 T,U,0,0,False,False
+taste perception,e_cd4_aida,Regulatory T cells,CD4 T,U,0,0,False,False
+taste perception,tf_cd4_ren,Regulatory T cells,CD4 T,U,0,0,False,False
+taste perception,e_cd8_hiha,Tcm/Naive cytotoxic T cells,CD8 T,U,0,0,False,False
+taste perception,tf_cd8_ren,Tcm/Naive cytotoxic T cells,CD8 T,U,0,0,False,False
+taste perception,e_cd8_hiha,Tem/Temra cytotoxic T cells,CD8 T,U,0,0,False,False
+taste perception,tf_cd8_ren,Tem/Temra cytotoxic T cells,CD8 T,U,0,0,False,False
+taste perception,tf_cd8_ren,Tem/Trm cytotoxic T cells,CD8 T,U,0,0,False,False
+taste perception,e_cd8_hiha,MAIT cells,CD8 T,U,0,0,False,False
+taste perception,tf_cd8_ren,MAIT cells,CD8 T,U,0,0,False,False
+taste perception,e_cd8_hiha,gdT,CD8 T,U,0,0,False,False
+taste perception,tf_cd8_ren,gdT,CD8 T,U,0,0,False,False
+taste perception,e_nk_hiha,NK_CD56bright,NK,U,0,0,False,False
+taste perception,fs_nk_zhao,CX3CR1+ NK,NK,U,0,0,False,False
+taste perception,e_nk_hiha,NK,NK,U,0,0,False,False
+taste perception,e_b_hiha,Naive B cells,B / ASC,U,0,0,False,False
+taste perception,tf_b_ren,Naive B cells,B / ASC,U,0,0,False,False
+taste perception,e_b_hiha,Memory B cells,B / ASC,U,0,0,False,False
+taste perception,e_asc_wells,cycling ASC,B / ASC,U,0,0,False,False
+taste perception,fs_asc_zhao,cycling ASC,B / ASC,U,0,0,False,False
+taste perception,e_asc_wells,noncycling ASC,B / ASC,U,0,0,False,False
+taste perception,fs_asc_zhao,noncycling ASC,B / ASC,U,0,0,False,False
+taste perception,e_mono_aida,Classical monocytes,Mono,U,0,0,False,False
+taste perception,tf_mono_ren,Classical monocytes,Mono,U,0,0,False,False
+taste perception,e_mono_aida,Non-classical monocytes,Mono,U,0,0,False,False
+taste perception,tf_mono_ren,Non-classical monocytes,Mono,U,0,0,False,False
+taste perception,e_lung_cellref,AT1,Lung,U,0,0,False,False
+taste perception,e_lung_hlca,AT1,Lung,U,0,0,False,False
+taste perception,e_lung_madissoon,AT1,Lung,U,0,0,False,False
+taste perception,e_lung_natri,AT1,Lung,U,0,0,False,False
+taste perception,fs37_lung_rustam,AT1,Lung,U,0,0,False,False
+taste perception,e_lung_cellref,AT2,Lung,U,0,0,False,False
+taste perception,e_lung_hlca,AT2,Lung,U,0,0,False,False
+taste perception,e_lung_madissoon,AT2,Lung,U,0,0,False,False
+taste perception,e_lung_natri,AT2,Lung,U,0,0,False,False
+taste perception,fs37_lung_rustam,AT2,Lung,U,0,0,False,False
+taste perception,e_lung_cellref,basal,Lung,U,0,0,False,False
+taste perception,e_lung_hlca,basal,Lung,U,0,0,False,False
+taste perception,e_lung_madissoon,basal,Lung,U,0,0,False,False
+taste perception,e_lung_natri,basal,Lung,U,0,0,False,False
+taste perception,fs37_lung_rustam,basal,Lung,U,0,0,False,False
+taste perception,e_lung_cellref,club,Lung,U,0,0,False,False
+taste perception,e_lung_hlca,club,Lung,U,0,0,False,False
+taste perception,e_lung_madissoon,club,Lung,U,0,0,False,False
+taste perception,fs37_lung_rustam,club,Lung,U,0,0,False,False
+taste perception,e_lung_cellref,ciliated,Lung,U,0,0,False,False
+taste perception,e_lung_hlca,ciliated,Lung,U,0,0,False,False
+taste perception,e_lung_madissoon,ciliated,Lung,U,0,0,False,False
+taste perception,e_lung_natri,ciliated,Lung,U,0,0,False,False
+taste perception,fs37_lung_rustam,ciliated,Lung,U,0,0,False,False
+taste perception,e_lung_hlca,ionocyte,Lung,U,0,0,False,False
+taste perception,fs37_lung_rustam,ionocyte,Lung,U,0,0,False,False
+taste perception,e_gut_htan,enterocyte,Intestine,U,0,0,False,False
+taste perception,e_gut_ibdverse,enterocyte,Intestine,U,0,0,False,False
+taste perception,e_gut_tabula,enterocyte,Intestine,U,0,0,False,False
+taste perception,fs37_gut_burclaff,enterocyte,Intestine,U,0,0,False,False
+taste perception,fs37_gut_hickey,enterocyte,Intestine,U,0,0,False,False
+taste perception,fs37_gut_kong,enterocyte,Intestine,U,0,0,False,False
+taste perception,e_gut_htan,goblet,Intestine,U,0,0,False,False
+taste perception,e_gut_ibdverse,goblet,Intestine,U,0,0,False,False
+taste perception,e_gut_tabula,goblet,Intestine,U,0,0,False,False
+taste perception,fs37_gut_burclaff,goblet,Intestine,U,0,0,False,False
+taste perception,fs37_gut_hickey,goblet,Intestine,U,0,0,False,False
+taste perception,fs37_gut_kong,goblet,Intestine,U,0,0,False,False
+taste perception,e_gut_htan,tuft,Intestine,E,0,0,False,False
+taste perception,e_gut_ibdverse,tuft,Intestine,E,3,0,True,False
+taste perception,e_gut_tabula,tuft,Intestine,E,2,2,False,False
+taste perception,fs37_gut_burclaff,tuft,Intestine,E,2,1,False,False
+taste perception,fs37_gut_hickey,tuft,Intestine,E,1,1,False,False
+taste perception,fs37_gut_kong,tuft,Intestine,E,2,2,False,False
+taste perception,e_gut_htan,enteroendocrine,Intestine,U,0,0,False,False
+taste perception,e_gut_ibdverse,enteroendocrine,Intestine,U,0,0,False,False
+taste perception,e_gut_tabula,enteroendocrine,Intestine,U,0,0,False,False
+taste perception,fs37_gut_burclaff,enteroendocrine,Intestine,U,0,0,False,False
+taste perception,fs37_gut_hickey,enteroendocrine,Intestine,U,0,0,False,False
+taste perception,fs37_gut_kong,enteroendocrine,Intestine,U,0,0,False,False
+NEUROD1,e_cd4_aida,Tcm/Naive helper T cells,CD4 T,U,0,0,False,False
+NEUROD1,tf_cd4_ren,Tcm/Naive helper T cells,CD4 T,U,0,0,False,False
+NEUROD1,e_cd4_aida,Tem/Effector helper T cells,CD4 T,U,0,0,False,False
+NEUROD1,tf_cd4_ren,Tem/Effector helper T cells,CD4 T,U,0,0,False,False
+NEUROD1,e_cd4_aida,Tem/Temra helper T cells,CD4 T,U,0,0,False,False
+NEUROD1,tf_cd4_ren,Tem/Temra helper T cells,CD4 T,U,0,0,False,False
+NEUROD1,e_cd4_aida,Regulatory T cells,CD4 T,U,0,0,False,False
+NEUROD1,tf_cd4_ren,Regulatory T cells,CD4 T,U,0,0,False,False
+NEUROD1,e_cd8_hiha,Tcm/Naive cytotoxic T cells,CD8 T,U,0,0,False,False
+NEUROD1,tf_cd8_ren,Tcm/Naive cytotoxic T cells,CD8 T,U,0,0,False,False
+NEUROD1,e_cd8_hiha,Tem/Temra cytotoxic T cells,CD8 T,U,0,0,False,False
+NEUROD1,tf_cd8_ren,Tem/Temra cytotoxic T cells,CD8 T,U,0,0,False,False
+NEUROD1,tf_cd8_ren,Tem/Trm cytotoxic T cells,CD8 T,U,0,0,False,False
+NEUROD1,e_cd8_hiha,MAIT cells,CD8 T,U,0,0,False,False
+NEUROD1,tf_cd8_ren,MAIT cells,CD8 T,U,0,0,False,False
+NEUROD1,e_cd8_hiha,gdT,CD8 T,U,0,0,False,False
+NEUROD1,tf_cd8_ren,gdT,CD8 T,U,0,0,False,False
+NEUROD1,e_nk_hiha,NK_CD56bright,NK,U,0,0,False,False
+NEUROD1,fs_nk_zhao,CX3CR1+ NK,NK,U,0,0,False,False
+NEUROD1,e_nk_hiha,NK,NK,U,0,0,False,False
+NEUROD1,e_b_hiha,Naive B cells,B / ASC,U,0,0,False,False
+NEUROD1,tf_b_ren,Naive B cells,B / ASC,U,0,0,False,False
+NEUROD1,e_b_hiha,Memory B cells,B / ASC,U,0,0,False,False
+NEUROD1,e_asc_wells,cycling ASC,B / ASC,U,0,0,False,False
+NEUROD1,fs_asc_zhao,cycling ASC,B / ASC,U,0,0,False,False
+NEUROD1,e_asc_wells,noncycling ASC,B / ASC,U,1,0,False,False
+NEUROD1,fs_asc_zhao,noncycling ASC,B / ASC,U,0,0,False,False
+NEUROD1,e_mono_aida,Classical monocytes,Mono,U,0,0,False,False
+NEUROD1,tf_mono_ren,Classical monocytes,Mono,U,0,0,False,False
+NEUROD1,e_mono_aida,Non-classical monocytes,Mono,U,0,0,False,False
+NEUROD1,tf_mono_ren,Non-classical monocytes,Mono,U,0,0,False,False
+NEUROD1,e_lung_cellref,AT1,Lung,U,0,0,False,False
+NEUROD1,e_lung_hlca,AT1,Lung,U,0,0,False,False
+NEUROD1,e_lung_madissoon,AT1,Lung,U,0,0,False,False
+NEUROD1,e_lung_natri,AT1,Lung,U,0,0,False,False
+NEUROD1,fs37_lung_rustam,AT1,Lung,U,0,0,False,False
+NEUROD1,e_lung_cellref,AT2,Lung,U,0,0,False,False
+NEUROD1,e_lung_hlca,AT2,Lung,U,0,0,False,False
+NEUROD1,e_lung_madissoon,AT2,Lung,U,0,0,False,False
+NEUROD1,e_lung_natri,AT2,Lung,U,0,0,False,False
+NEUROD1,fs37_lung_rustam,AT2,Lung,U,0,0,False,False
+NEUROD1,e_lung_cellref,basal,Lung,U,1,0,False,False
+NEUROD1,e_lung_hlca,basal,Lung,U,0,0,False,False
+NEUROD1,e_lung_madissoon,basal,Lung,U,0,0,False,False
+NEUROD1,e_lung_natri,basal,Lung,U,0,0,False,False
+NEUROD1,fs37_lung_rustam,basal,Lung,U,0,1,False,False
+NEUROD1,e_lung_cellref,club,Lung,U,0,0,False,False
+NEUROD1,e_lung_hlca,club,Lung,U,0,0,False,False
+NEUROD1,e_lung_madissoon,club,Lung,U,0,0,False,False
+NEUROD1,fs37_lung_rustam,club,Lung,U,0,0,False,False
+NEUROD1,e_lung_cellref,ciliated,Lung,U,0,0,False,False
+NEUROD1,e_lung_hlca,ciliated,Lung,U,0,0,False,False
+NEUROD1,e_lung_madissoon,ciliated,Lung,U,0,0,False,False
+NEUROD1,e_lung_natri,ciliated,Lung,U,0,0,False,False
+NEUROD1,fs37_lung_rustam,ciliated,Lung,U,0,0,False,False
+NEUROD1,e_lung_hlca,ionocyte,Lung,U,0,0,False,False
+NEUROD1,fs37_lung_rustam,ionocyte,Lung,U,0,0,False,False
+NEUROD1,e_gut_htan,enterocyte,Intestine,U,0,0,False,False
+NEUROD1,e_gut_ibdverse,enterocyte,Intestine,U,0,0,False,False
+NEUROD1,e_gut_tabula,enterocyte,Intestine,U,0,0,False,False
+NEUROD1,fs37_gut_burclaff,enterocyte,Intestine,U,0,0,False,False
+NEUROD1,fs37_gut_hickey,enterocyte,Intestine,U,0,0,False,False
+NEUROD1,fs37_gut_kong,enterocyte,Intestine,U,0,0,False,False
+NEUROD1,e_gut_htan,goblet,Intestine,U,1,0,False,False
+NEUROD1,e_gut_ibdverse,goblet,Intestine,U,1,0,False,False
+NEUROD1,e_gut_tabula,goblet,Intestine,U,0,0,False,False
+NEUROD1,fs37_gut_burclaff,goblet,Intestine,U,1,1,False,False
+NEUROD1,fs37_gut_hickey,goblet,Intestine,U,0,0,False,False
+NEUROD1,fs37_gut_kong,goblet,Intestine,U,0,0,False,False
+NEUROD1,e_gut_htan,tuft,Intestine,U,0,0,False,False
+NEUROD1,e_gut_ibdverse,tuft,Intestine,U,0,0,False,False
+NEUROD1,e_gut_tabula,tuft,Intestine,U,0,0,False,False
+NEUROD1,fs37_gut_burclaff,tuft,Intestine,U,0,0,False,False
+NEUROD1,fs37_gut_hickey,tuft,Intestine,U,0,0,False,False
+NEUROD1,fs37_gut_kong,tuft,Intestine,U,0,0,False,False
+NEUROD1,e_gut_htan,enteroendocrine,Intestine,E,2,2,True,True
+NEUROD1,e_gut_ibdverse,enteroendocrine,Intestine,E,2,1,True,False
+NEUROD1,e_gut_tabula,enteroendocrine,Intestine,E,1,0,False,False
+NEUROD1,fs37_gut_burclaff,enteroendocrine,Intestine,E,3,1,True,False
+NEUROD1,fs37_gut_hickey,enteroendocrine,Intestine,E,1,0,False,False
+NEUROD1,fs37_gut_kong,enteroendocrine,Intestine,E,3,3,True,True

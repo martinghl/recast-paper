@@ -1,0 +1,7 @@
+dataset,n_cells,n_types,lognorm_s,embed_s,profiles_s,select_s,select_qc_s,ig_s,select_ms_per_cell,embed_ms_per_cell,ig_ms_per_state,gpu,cpu,torch,recast_version,n_rep,encoder_path,numpy_madvise_hugepage,load_avg_1min,warm_up_s,warm_up_on,free_gb_at_end
+pbmc3k,2638,9,0.0936,0.1756,0.0998,0.3284,0.3454,0.0529,0.1245,0.0666,5.8806,NVIDIA RTX PRO 6000 Blackwell Server Edition,x86_64,2.11.0+cu130,0.8.2,3,recast.SCimilarityEncoder(normalize=True),0,7.2,0.5154,pbmc3k,98
+lawlor,333,5,0.1473,0.1618,0.1646,0.3551,0.3594,0.0287,1.0665,0.4858,5.7482,NVIDIA RTX PRO 6000 Blackwell Server Edition,x86_64,2.11.0+cu130,0.8.2,3,recast.SCimilarityEncoder(normalize=True),0,7.2,0.5154,pbmc3k,98
+dominguez_conde,25971,11,1.0912,2.1157,1.3448,3.6058,3.9801,0.1453,0.1388,0.0815,13.2061,NVIDIA RTX PRO 6000 Blackwell Server Edition,x86_64,2.11.0+cu130,0.8.2,3,recast.SCimilarityEncoder(normalize=True),0,7.2,0.5154,pbmc3k,98
+ren,24472,16,0.8768,1.8127,1.0694,3.0505,3.5975,0.1685,0.1247,0.0741,10.5289,NVIDIA RTX PRO 6000 Blackwell Server Edition,x86_64,2.11.0+cu130,0.8.2,3,recast.SCimilarityEncoder(normalize=True),0,7.2,0.5154,pbmc3k,98
+stephenson,24350,15,0.7979,1.7017,0.9815,2.8556,3.3507,0.1725,0.1173,0.0699,11.4969,NVIDIA RTX PRO 6000 Blackwell Server Edition,x86_64,2.11.0+cu130,0.8.2,3,recast.SCimilarityEncoder(normalize=True),0,7.2,0.5154,pbmc3k,98
+yoshida,46380,19,1.1862,2.7928,1.5332,4.7258,6.1975,0.3998,0.1019,0.0602,21.0441,NVIDIA RTX PRO 6000 Blackwell Server Edition,x86_64,2.11.0+cu130,0.8.2,3,recast.SCimilarityEncoder(normalize=True),0,7.2,0.5154,pbmc3k,98

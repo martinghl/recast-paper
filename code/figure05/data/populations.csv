@@ -1,0 +1,82 @@
+lineage,state,comp
+e_cd4_aida,Tcm/Naive helper T cells,CD4 T
+tf_cd4_ren,Tcm/Naive helper T cells,CD4 T
+e_cd4_aida,Tem/Effector helper T cells,CD4 T
+tf_cd4_ren,Tem/Effector helper T cells,CD4 T
+e_cd4_aida,Tem/Temra helper T cells,CD4 T
+tf_cd4_ren,Tem/Temra helper T cells,CD4 T
+e_cd4_aida,Regulatory T cells,CD4 T
+tf_cd4_ren,Regulatory T cells,CD4 T
+e_cd8_hiha,Tcm/Naive cytotoxic T cells,CD8 T
+tf_cd8_ren,Tcm/Naive cytotoxic T cells,CD8 T
+e_cd8_hiha,Tem/Temra cytotoxic T cells,CD8 T
+tf_cd8_ren,Tem/Temra cytotoxic T cells,CD8 T
+tf_cd8_ren,Tem/Trm cytotoxic T cells,CD8 T
+e_cd8_hiha,MAIT cells,CD8 T
+tf_cd8_ren,MAIT cells,CD8 T
+e_cd8_hiha,gdT,CD8 T
+tf_cd8_ren,gdT,CD8 T
+e_nk_hiha,NK_CD56bright,NK
+fs_nk_zhao,CX3CR1+ NK,NK
+e_nk_hiha,NK,NK
+e_b_hiha,Naive B cells,B / ASC
+tf_b_ren,Naive B cells,B / ASC
+e_b_hiha,Memory B cells,B / ASC
+e_asc_wells,cycling ASC,B / ASC
+fs_asc_zhao,cycling ASC,B / ASC
+e_asc_wells,noncycling ASC,B / ASC
+fs_asc_zhao,noncycling ASC,B / ASC
+e_mono_aida,Classical monocytes,Mono
+tf_mono_ren,Classical monocytes,Mono
+e_mono_aida,Non-classical monocytes,Mono
+tf_mono_ren,Non-classical monocytes,Mono
+e_lung_cellref,AT1,Lung
+e_lung_hlca,AT1,Lung
+e_lung_madissoon,AT1,Lung
+e_lung_natri,AT1,Lung
+fs37_lung_rustam,AT1,Lung
+e_lung_cellref,AT2,Lung
+e_lung_hlca,AT2,Lung
+e_lung_madissoon,AT2,Lung
+e_lung_natri,AT2,Lung
+fs37_lung_rustam,AT2,Lung
+e_lung_cellref,basal,Lung
+e_lung_hlca,basal,Lung
+e_lung_madissoon,basal,Lung
+e_lung_natri,basal,Lung
+fs37_lung_rustam,basal,Lung
+e_lung_cellref,club,Lung
+e_lung_hlca,club,Lung
+e_lung_madissoon,club,Lung
+fs37_lung_rustam,club,Lung
+e_lung_cellref,ciliated,Lung
+e_lung_hlca,ciliated,Lung
+e_lung_madissoon,ciliated,Lung
+e_lung_natri,ciliated,Lung
+fs37_lung_rustam,ciliated,Lung
+e_lung_hlca,ionocyte,Lung
+fs37_lung_rustam,ionocyte,Lung
+e_gut_htan,enterocyte,Intestine
+e_gut_ibdverse,enterocyte,Intestine
+e_gut_tabula,enterocyte,Intestine
+fs37_gut_burclaff,enterocyte,Intestine
+fs37_gut_hickey,enterocyte,Intestine
+fs37_gut_kong,enterocyte,Intestine
+e_gut_htan,goblet,Intestine
+e_gut_ibdverse,goblet,Intestine
+e_gut_tabula,goblet,Intestine
+fs37_gut_burclaff,goblet,Intestine
+fs37_gut_hickey,goblet,Intestine
+fs37_gut_kong,goblet,Intestine
+e_gut_htan,tuft,Intestine
+e_gut_ibdverse,tuft,Intestine
+e_gut_tabula,tuft,Intestine
+fs37_gut_burclaff,tuft,Intestine
+fs37_gut_hickey,tuft,Intestine
+fs37_gut_kong,tuft,Intestine
+e_gut_htan,enteroendocrine,Intestine
+e_gut_ibdverse,enteroendocrine,Intestine
+e_gut_tabula,enteroendocrine,Intestine
+fs37_gut_burclaff,enteroendocrine,Intestine
+fs37_gut_hickey,enteroendocrine,Intestine
+fs37_gut_kong,enteroendocrine,Intestine

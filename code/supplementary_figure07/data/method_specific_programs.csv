@@ -1,0 +1,17 @@
+pairs,group,n,recast,limma,recast_low,recast_high,limma_low,limma_high
+characteristic,All,112,10,6,4.704901960784314,15.316239316239319,0.0,12.959710743801647
+characteristic,CD4 T,8,1,0,,,,
+characteristic,CD8 T,18,2,0,,,,
+characteristic,NK,5,0,0,,,,
+characteristic,B / ASC,12,0,1,,,,
+characteristic,Mono,8,0,0,,,,
+characteristic,Lung,31,5,5,,,,
+characteristic,Intestine,30,2,0,,,,
+other,All,1751,4,3,1.0034240277408533,7.064553314121037,0.925952862563629,5.461805004903749
+other,CD4 T,176,1,0,,,,
+other,CD8 T,189,0,1,,,,
+other,NK,64,1,0,,,,
+other,B / ASC,149,2,2,,,,
+other,Mono,84,0,0,,,,
+other,Lung,567,0,0,,,,
+other,Intestine,522,0,0,,,,

@@ -1,0 +1,536 @@
+encoder,lineage,target,k,RECAST,expression,n_states,delta
+SCimilarity,e_asc_wells,cycling ASC,20,0.2,0.0,2,0.2
+SCimilarity,e_asc_wells,noncycling ASC,20,0.25,0.2,2,0.04999999999999999
+SCimilarity,e_b_hiha,Memory B cells,20,0.3,0.3,2,0.0
+SCimilarity,e_b_hiha,Naive B cells,20,0.45,0.4,2,0.04999999999999999
+SCimilarity,e_cd4_aida,Regulatory T cells,20,0.45,0.35,4,0.10000000000000003
+SCimilarity,e_cd4_aida,Tcm/Naive helper T cells,20,0.45,0.45,4,0.0
+SCimilarity,e_cd4_aida,Tem/Effector helper T cells,20,0.1666666666666666,0.1666666666666666,4,0.0
+SCimilarity,e_cd4_aida,Tem/Temra helper T cells,20,0.15,0.1,4,0.04999999999999999
+SCimilarity,e_cd8_hiha,MAIT cells,20,0.75,0.75,4,0.0
+SCimilarity,e_cd8_hiha,Tcm/Naive cytotoxic T cells,20,0.45,0.3,4,0.15000000000000002
+SCimilarity,e_cd8_hiha,Tem/Temra cytotoxic T cells,20,0.1,0.15,4,-0.04999999999999999
+SCimilarity,e_cd8_hiha,gdT,20,0.4375,0.3125,4,0.125
+SCimilarity,e_glia_seaad,OPC,20,0.45,0.4,3,0.04999999999999999
+SCimilarity,e_glia_seaad,astrocyte,20,0.25,0.1,3,0.15
+SCimilarity,e_glia_seaad,oligodendrocyte,20,0.1,0.15,3,-0.04999999999999999
+SCimilarity,e_gut_htan,enterocyte,20,0.15,0.15,6,0.0
+SCimilarity,e_gut_htan,enteroendocrine,20,0.5833333333333334,0.5833333333333334,6,0.0
+SCimilarity,e_gut_htan,goblet,20,0.4,0.35,6,0.050000000000000044
+SCimilarity,e_gut_htan,tuft,20,0.25,0.3333333333333333,6,-0.08333333333333331
+SCimilarity,e_gut_ibdverse,enterocyte,20,0.25,0.1,6,0.15
+SCimilarity,e_gut_ibdverse,enteroendocrine,20,0.4166666666666667,0.4166666666666667,6,0.0
+SCimilarity,e_gut_ibdverse,goblet,20,0.4,0.4,6,0.0
+SCimilarity,e_gut_ibdverse,tuft,20,0.5833333333333334,0.5833333333333334,6,0.0
+SCimilarity,e_gut_tabula,Paneth,20,0.0,0.0,7,0.0
+SCimilarity,e_gut_tabula,enterocyte,20,0.3,0.2,7,0.09999999999999998
+SCimilarity,e_gut_tabula,enteroendocrine,20,0.5833333333333334,0.1666666666666666,7,0.41666666666666674
+SCimilarity,e_gut_tabula,goblet,20,0.4,0.35,7,0.050000000000000044
+SCimilarity,e_gut_tabula,tuft,20,0.6666666666666666,0.5833333333333334,7,0.08333333333333326
+SCimilarity,e_lung_cellref,AT1,20,0.4,0.6,5,-0.19999999999999996
+SCimilarity,e_lung_cellref,AT2,20,0.7142857142857143,0.8571428571428571,5,-0.1428571428571428
+SCimilarity,e_lung_cellref,basal,20,0.35,0.2,5,0.14999999999999997
+SCimilarity,e_lung_cellref,ciliated,20,0.35,0.4,5,-0.050000000000000044
+SCimilarity,e_lung_cellref,club,20,0.7272727272727273,0.6363636363636364,5,0.09090909090909094
+SCimilarity,e_lung_hlca,AT1,20,0.6,0.6,6,0.0
+SCimilarity,e_lung_hlca,AT2,20,0.7142857142857143,0.7142857142857143,6,0.0
+SCimilarity,e_lung_hlca,basal,20,0.25,0.2,6,0.04999999999999999
+SCimilarity,e_lung_hlca,ciliated,20,0.35,0.2,6,0.14999999999999997
+SCimilarity,e_lung_hlca,club,20,0.1818181818181818,0.1818181818181818,6,0.0
+SCimilarity,e_lung_hlca,ionocyte,20,0.55,0.3,6,0.25000000000000006
+SCimilarity,e_lung_madissoon,AT1,20,0.4,0.2,5,0.2
+SCimilarity,e_lung_madissoon,AT2,20,0.5714285714285714,0.4285714285714285,5,0.1428571428571429
+SCimilarity,e_lung_madissoon,basal,20,0.3,0.2,5,0.09999999999999998
+SCimilarity,e_lung_madissoon,ciliated,20,0.25,0.15,5,0.1
+SCimilarity,e_lung_madissoon,club,20,0.2727272727272727,0.3636363636363636,5,-0.09090909090909088
+SCimilarity,e_lung_natri,AT1,20,0.2,0.4,4,-0.2
+SCimilarity,e_lung_natri,AT2,20,0.7142857142857143,0.8571428571428571,4,-0.1428571428571428
+SCimilarity,e_lung_natri,basal,20,0.3,0.2,4,0.09999999999999998
+SCimilarity,e_lung_natri,ciliated,20,0.3,0.2,4,0.09999999999999998
+SCimilarity,e_mono_aida,Classical monocytes,20,0.4,0.35,2,0.050000000000000044
+SCimilarity,e_mono_aida,Non-classical monocytes,20,0.5555555555555556,0.4444444444444444,2,0.11111111111111116
+SCimilarity,e_neuron_pdatlas,excitatory,20,0.15,0.1,2,0.04999999999999999
+SCimilarity,e_neuron_pdatlas,inhibitory,20,0.3,0.25,2,0.04999999999999999
+SCimilarity,e_neuron_psychad,excitatory,20,0.1,0.05,2,0.05
+SCimilarity,e_neuron_psychad,inhibitory,20,0.4,0.2,2,0.2
+SCimilarity,e_neuron_seaad,excitatory,20,0.15,0.05,2,0.09999999999999999
+SCimilarity,e_neuron_seaad,inhibitory,20,0.35,0.15,2,0.19999999999999998
+SCimilarity,e_nk_hiha,NK,20,0.4166666666666667,0.5833333333333334,3,-0.16666666666666669
+SCimilarity,e_nk_hiha,NK_CD56bright,20,0.7,0.7,3,0.0
+SCimilarity,fs37_glia_gittings,OPC,20,0.45,0.35,3,0.10000000000000003
+SCimilarity,fs37_glia_gittings,astrocyte,20,0.35,0.15,3,0.19999999999999998
+SCimilarity,fs37_glia_gittings,oligodendrocyte,20,0.05,0.1,3,-0.05
+SCimilarity,fs37_glia_maitra,OPC,20,0.4,0.3,3,0.10000000000000003
+SCimilarity,fs37_glia_maitra,astrocyte,20,0.3,0.2,3,0.09999999999999998
+SCimilarity,fs37_glia_maitra,oligodendrocyte,20,0.1,0.15,3,-0.04999999999999999
+SCimilarity,fs37_glia_rexach,OPC,20,0.4,0.35,3,0.050000000000000044
+SCimilarity,fs37_glia_rexach,astrocyte,20,0.35,0.15,3,0.19999999999999998
+SCimilarity,fs37_glia_rexach,oligodendrocyte,20,0.1,0.15,3,-0.04999999999999999
+SCimilarity,fs37_gut_burclaff,enterocyte,20,0.05,0.05,6,0.0
+SCimilarity,fs37_gut_burclaff,enteroendocrine,20,0.5,0.4166666666666667,6,0.08333333333333331
+SCimilarity,fs37_gut_burclaff,goblet,20,0.4,0.45,6,-0.04999999999999999
+SCimilarity,fs37_gut_burclaff,tuft,20,0.4166666666666667,0.3333333333333333,6,0.08333333333333337
+SCimilarity,fs37_gut_hickey,enterocyte,20,0.2,0.1,6,0.1
+SCimilarity,fs37_gut_hickey,enteroendocrine,20,0.4166666666666667,0.1666666666666666,6,0.2500000000000001
+SCimilarity,fs37_gut_hickey,goblet,20,0.35,0.15,6,0.19999999999999998
+SCimilarity,fs37_gut_hickey,tuft,20,0.5,0.5,6,0.0
+SCimilarity,fs37_gut_kong,Paneth,20,0.25,0.25,7,0.0
+SCimilarity,fs37_gut_kong,enterocyte,20,0.35,0.2,7,0.14999999999999997
+SCimilarity,fs37_gut_kong,enteroendocrine,20,0.6666666666666666,0.6666666666666666,7,0.0
+SCimilarity,fs37_gut_kong,goblet,20,0.4,0.4,7,0.0
+SCimilarity,fs37_gut_kong,tuft,20,0.5,0.4166666666666667,7,0.08333333333333331
+SCimilarity,fs37_lung_rustam,AT1,20,0.6,0.4,6,0.19999999999999996
+SCimilarity,fs37_lung_rustam,AT2,20,0.8571428571428571,0.7142857142857143,6,0.1428571428571428
+SCimilarity,fs37_lung_rustam,basal,20,0.35,0.25,6,0.09999999999999998
+SCimilarity,fs37_lung_rustam,ciliated,20,0.25,0.2,6,0.04999999999999999
+SCimilarity,fs37_lung_rustam,club,20,0.4545454545454545,0.6363636363636364,6,-0.18181818181818188
+SCimilarity,fs37_lung_rustam,ionocyte,20,0.55,0.05,6,0.5
+SCimilarity,fs37_neuron_gittings,excitatory,20,0.15,0.05,2,0.09999999999999999
+SCimilarity,fs37_neuron_gittings,inhibitory,20,0.3,0.2,2,0.09999999999999998
+SCimilarity,fs37_neuron_maitra,excitatory,20,0.15,0.1,2,0.04999999999999999
+SCimilarity,fs37_neuron_maitra,inhibitory,20,0.3,0.25,2,0.04999999999999999
+SCimilarity,fs37_neuron_rexach,excitatory,20,0.15,0.1,2,0.04999999999999999
+SCimilarity,fs37_neuron_rexach,inhibitory,20,0.35,0.2,2,0.14999999999999997
+SCimilarity,fs_asc_zhao,cycling ASC,20,0.2,0.2,3,0.0
+SCimilarity,fs_asc_zhao,noncycling ASC,20,0.35,0.45,3,-0.10000000000000003
+SCimilarity,fs_nk_zhao,CX3CR1+ NK,20,0.3076923076923077,0.4615384615384615,2,-0.1538461538461538
+SCimilarity,tf_b_ren,Naive B cells,20,0.3,0.3,3,0.0
+SCimilarity,tf_cd4_ren,Regulatory T cells,20,0.45,0.1,4,0.35
+SCimilarity,tf_cd4_ren,Tcm/Naive helper T cells,20,0.35,0.25,4,0.09999999999999998
+SCimilarity,tf_cd4_ren,Tem/Effector helper T cells,20,0.0,0.0,4,0.0
+SCimilarity,tf_cd4_ren,Tem/Temra helper T cells,20,0.1,0.1,4,0.0
+SCimilarity,tf_cd8_ren,MAIT cells,20,0.75,0.5,5,0.25
+SCimilarity,tf_cd8_ren,Tcm/Naive cytotoxic T cells,20,0.35,0.3,5,0.04999999999999999
+SCimilarity,tf_cd8_ren,Tem/Temra cytotoxic T cells,20,0.2,0.25,5,-0.04999999999999999
+SCimilarity,tf_cd8_ren,Tem/Trm cytotoxic T cells,20,0.0,0.0,5,0.0
+SCimilarity,tf_cd8_ren,gdT,20,0.4375,0.375,5,0.0625
+SCimilarity,tf_mono_ren,Classical monocytes,20,0.35,0.3,2,0.04999999999999999
+SCimilarity,tf_mono_ren,Non-classical monocytes,20,0.5555555555555556,0.2222222222222222,2,0.33333333333333337
+scTab_SSL,e_asc_wells,cycling ASC,20,0.2,0.0,2,0.2
+scTab_SSL,e_asc_wells,noncycling ASC,20,0.1,0.15,2,-0.04999999999999999
+scTab_SSL,e_b_hiha,Memory B cells,20,0.25,0.2,2,0.04999999999999999
+scTab_SSL,e_b_hiha,Naive B cells,20,0.35,0.3,2,0.04999999999999999
+scTab_SSL,e_cd4_aida,Regulatory T cells,20,0.5,0.35,4,0.15000000000000002
+scTab_SSL,e_cd4_aida,Tcm/Naive helper T cells,20,0.5,0.45,4,0.04999999999999999
+scTab_SSL,e_cd4_aida,Tem/Effector helper T cells,20,0.25,0.1666666666666666,4,0.0833333333333334
+scTab_SSL,e_cd4_aida,Tem/Temra helper T cells,20,0.15,0.1,4,0.04999999999999999
+scTab_SSL,e_cd8_hiha,MAIT cells,20,1.0,0.75,4,0.25
+scTab_SSL,e_cd8_hiha,Tcm/Naive cytotoxic T cells,20,0.4,0.35,4,0.050000000000000044
+scTab_SSL,e_cd8_hiha,Tem/Temra cytotoxic T cells,20,0.1,0.15,4,-0.04999999999999999
+scTab_SSL,e_cd8_hiha,gdT,20,0.1875,0.1875,4,0.0
+scTab_SSL,e_glia_seaad,OPC,20,0.5,0.4,3,0.09999999999999998
+scTab_SSL,e_glia_seaad,astrocyte,20,0.15,0.1,3,0.04999999999999999
+scTab_SSL,e_glia_seaad,oligodendrocyte,20,0.25,0.15,3,0.1
+scTab_SSL,e_gut_htan,enterocyte,20,0.05,0.15,6,-0.09999999999999999
+scTab_SSL,e_gut_htan,enteroendocrine,20,0.6666666666666666,0.5833333333333334,6,0.08333333333333326
+scTab_SSL,e_gut_htan,goblet,20,0.4,0.35,6,0.050000000000000044
+scTab_SSL,e_gut_htan,tuft,20,0.3333333333333333,0.3333333333333333,6,0.0
+scTab_SSL,e_gut_ibdverse,enterocyte,20,0.25,0.1,6,0.15
+scTab_SSL,e_gut_ibdverse,enteroendocrine,20,0.5833333333333334,0.4166666666666667,6,0.16666666666666669
+scTab_SSL,e_gut_ibdverse,goblet,20,0.45,0.4,6,0.04999999999999999
+scTab_SSL,e_gut_ibdverse,tuft,20,0.4166666666666667,0.5833333333333334,6,-0.16666666666666669
+scTab_SSL,e_gut_tabula,Paneth,20,0.0,0.0,7,0.0
+scTab_SSL,e_gut_tabula,enterocyte,20,0.3,0.2,7,0.09999999999999998
+scTab_SSL,e_gut_tabula,enteroendocrine,20,0.5833333333333334,0.1666666666666666,7,0.41666666666666674
+scTab_SSL,e_gut_tabula,goblet,20,0.45,0.35,7,0.10000000000000003
+scTab_SSL,e_gut_tabula,tuft,20,0.5,0.5833333333333334,7,-0.08333333333333337
+scTab_SSL,e_lung_cellref,AT1,20,0.4,0.6,5,-0.19999999999999996
+scTab_SSL,e_lung_cellref,AT2,20,0.5714285714285714,0.8571428571428571,5,-0.2857142857142857
+scTab_SSL,e_lung_cellref,basal,20,0.35,0.2,5,0.14999999999999997
+scTab_SSL,e_lung_cellref,ciliated,20,0.4,0.35,5,0.050000000000000044
+scTab_SSL,e_lung_cellref,club,20,0.7272727272727273,0.6363636363636364,5,0.09090909090909094
+scTab_SSL,e_lung_hlca,AT1,20,0.4,0.6,6,-0.19999999999999996
+scTab_SSL,e_lung_hlca,AT2,20,0.7142857142857143,0.7142857142857143,6,0.0
+scTab_SSL,e_lung_hlca,basal,20,0.25,0.2,6,0.04999999999999999
+scTab_SSL,e_lung_hlca,ciliated,20,0.3,0.2,6,0.09999999999999998
+scTab_SSL,e_lung_hlca,club,20,0.2727272727272727,0.1818181818181818,6,0.09090909090909091
+scTab_SSL,e_lung_hlca,ionocyte,20,0.4,0.3,6,0.10000000000000003
+scTab_SSL,e_lung_madissoon,AT1,20,0.4,0.2,5,0.2
+scTab_SSL,e_lung_madissoon,AT2,20,0.5714285714285714,0.4285714285714285,5,0.1428571428571429
+scTab_SSL,e_lung_madissoon,basal,20,0.4,0.2,5,0.2
+scTab_SSL,e_lung_madissoon,ciliated,20,0.15,0.15,5,0.0
+scTab_SSL,e_lung_madissoon,club,20,0.4545454545454545,0.3636363636363636,5,0.09090909090909088
+scTab_SSL,e_lung_natri,AT1,20,0.4,0.4,4,0.0
+scTab_SSL,e_lung_natri,AT2,20,0.7142857142857143,0.8571428571428571,4,-0.1428571428571428
+scTab_SSL,e_lung_natri,basal,20,0.35,0.2,4,0.14999999999999997
+scTab_SSL,e_lung_natri,ciliated,20,0.3,0.2,4,0.09999999999999998
+scTab_SSL,e_mono_aida,Classical monocytes,20,0.35,0.35,2,0.0
+scTab_SSL,e_mono_aida,Non-classical monocytes,20,0.4444444444444444,0.4444444444444444,2,0.0
+scTab_SSL,e_neuron_pdatlas,excitatory,20,0.15,0.05,2,0.09999999999999999
+scTab_SSL,e_neuron_pdatlas,inhibitory,20,0.25,0.25,2,0.0
+scTab_SSL,e_neuron_psychad,excitatory,20,0.15,0.05,2,0.09999999999999999
+scTab_SSL,e_neuron_psychad,inhibitory,20,0.25,0.15,2,0.1
+scTab_SSL,e_neuron_seaad,excitatory,20,0.15,0.05,2,0.09999999999999999
+scTab_SSL,e_neuron_seaad,inhibitory,20,0.25,0.15,2,0.1
+scTab_SSL,e_nk_hiha,NK,20,0.5,0.5833333333333334,3,-0.08333333333333337
+scTab_SSL,e_nk_hiha,NK_CD56bright,20,0.7,0.7,3,0.0
+scTab_SSL,fs37_glia_gittings,OPC,20,0.5,0.35,3,0.15000000000000002
+scTab_SSL,fs37_glia_gittings,astrocyte,20,0.1,0.15,3,-0.04999999999999999
+scTab_SSL,fs37_glia_gittings,oligodendrocyte,20,0.25,0.1,3,0.15
+scTab_SSL,fs37_glia_maitra,OPC,20,0.5,0.3,3,0.2
+scTab_SSL,fs37_glia_maitra,astrocyte,20,0.15,0.2,3,-0.05000000000000002
+scTab_SSL,fs37_glia_maitra,oligodendrocyte,20,0.25,0.15,3,0.1
+scTab_SSL,fs37_glia_rexach,OPC,20,0.45,0.35,3,0.10000000000000003
+scTab_SSL,fs37_glia_rexach,astrocyte,20,0.2,0.15,3,0.05000000000000002
+scTab_SSL,fs37_glia_rexach,oligodendrocyte,20,0.2,0.15,3,0.05000000000000002
+scTab_SSL,fs37_gut_burclaff,enterocyte,20,0.1,0.05,6,0.05
+scTab_SSL,fs37_gut_burclaff,enteroendocrine,20,0.5833333333333334,0.4166666666666667,6,0.16666666666666669
+scTab_SSL,fs37_gut_burclaff,goblet,20,0.4,0.45,6,-0.04999999999999999
+scTab_SSL,fs37_gut_burclaff,tuft,20,0.3333333333333333,0.3333333333333333,6,0.0
+scTab_SSL,fs37_gut_hickey,enterocyte,20,0.15,0.1,6,0.04999999999999999
+scTab_SSL,fs37_gut_hickey,enteroendocrine,20,0.4166666666666667,0.1666666666666666,6,0.2500000000000001
+scTab_SSL,fs37_gut_hickey,goblet,20,0.35,0.15,6,0.19999999999999998
+scTab_SSL,fs37_gut_hickey,tuft,20,0.5,0.5,6,0.0
+scTab_SSL,fs37_gut_kong,Paneth,20,0.25,0.25,7,0.0
+scTab_SSL,fs37_gut_kong,enterocyte,20,0.25,0.2,7,0.04999999999999999
+scTab_SSL,fs37_gut_kong,enteroendocrine,20,0.6666666666666666,0.6666666666666666,7,0.0
+scTab_SSL,fs37_gut_kong,goblet,20,0.45,0.4,7,0.04999999999999999
+scTab_SSL,fs37_gut_kong,tuft,20,0.3333333333333333,0.4166666666666667,7,-0.08333333333333337
+scTab_SSL,fs37_lung_rustam,AT1,20,0.4,0.4,6,0.0
+scTab_SSL,fs37_lung_rustam,AT2,20,0.8571428571428571,0.7142857142857143,6,0.1428571428571428
+scTab_SSL,fs37_lung_rustam,basal,20,0.25,0.25,6,0.0
+scTab_SSL,fs37_lung_rustam,ciliated,20,0.2,0.2,6,0.0
+scTab_SSL,fs37_lung_rustam,club,20,0.7272727272727273,0.6363636363636364,6,0.09090909090909094
+scTab_SSL,fs37_lung_rustam,ionocyte,20,0.5,0.05,6,0.45
+scTab_SSL,fs37_neuron_gittings,excitatory,20,0.1,0.05,2,0.05
+scTab_SSL,fs37_neuron_gittings,inhibitory,20,0.25,0.2,2,0.04999999999999999
+scTab_SSL,fs37_neuron_maitra,excitatory,20,0.1,0.1,2,0.0
+scTab_SSL,fs37_neuron_maitra,inhibitory,20,0.25,0.25,2,0.0
+scTab_SSL,fs37_neuron_rexach,excitatory,20,0.05,0.1,2,-0.05
+scTab_SSL,fs37_neuron_rexach,inhibitory,20,0.2,0.2,2,0.0
+scTab_SSL,fs_asc_zhao,cycling ASC,20,0.2,0.2,3,0.0
+scTab_SSL,fs_asc_zhao,noncycling ASC,20,0.35,0.2,3,0.14999999999999997
+scTab_SSL,fs_nk_zhao,CX3CR1+ NK,20,0.4615384615384615,0.4615384615384615,2,0.0
+scTab_SSL,tf_b_ren,Naive B cells,20,0.25,0.2,3,0.04999999999999999
+scTab_SSL,tf_cd4_ren,Regulatory T cells,20,0.35,0.1,4,0.24999999999999997
+scTab_SSL,tf_cd4_ren,Tcm/Naive helper T cells,20,0.35,0.25,4,0.09999999999999998
+scTab_SSL,tf_cd4_ren,Tem/Effector helper T cells,20,0.0833333333333333,0.0,4,0.0833333333333333
+scTab_SSL,tf_cd4_ren,Tem/Temra helper T cells,20,0.15,0.1,4,0.04999999999999999
+scTab_SSL,tf_cd8_ren,MAIT cells,20,0.5,0.5,5,0.0
+scTab_SSL,tf_cd8_ren,Tcm/Naive cytotoxic T cells,20,0.4,0.3,5,0.10000000000000003
+scTab_SSL,tf_cd8_ren,Tem/Temra cytotoxic T cells,20,0.3,0.25,5,0.04999999999999999
+scTab_SSL,tf_cd8_ren,Tem/Trm cytotoxic T cells,20,0.0909090909090909,0.0,5,0.0909090909090909
+scTab_SSL,tf_cd8_ren,gdT,20,0.1875,0.1875,5,0.0
+scTab_SSL,tf_mono_ren,Classical monocytes,20,0.35,0.3,2,0.04999999999999999
+scTab_SSL,tf_mono_ren,Non-classical monocytes,20,0.4444444444444444,0.3333333333333333,2,0.1111111111111111
+PBMC_SSL,e_asc_wells,cycling ASC,20,0.2,0.0,2,0.2
+PBMC_SSL,e_asc_wells,noncycling ASC,20,0.3,0.15,2,0.15
+PBMC_SSL,e_b_hiha,Memory B cells,20,0.25,0.2,2,0.04999999999999999
+PBMC_SSL,e_b_hiha,Naive B cells,20,0.35,0.3,2,0.04999999999999999
+PBMC_SSL,e_cd4_aida,Regulatory T cells,20,0.45,0.35,4,0.10000000000000003
+PBMC_SSL,e_cd4_aida,Tcm/Naive helper T cells,20,0.5,0.45,4,0.04999999999999999
+PBMC_SSL,e_cd4_aida,Tem/Effector helper T cells,20,0.1666666666666666,0.1666666666666666,4,0.0
+PBMC_SSL,e_cd4_aida,Tem/Temra helper T cells,20,0.1,0.1,4,0.0
+PBMC_SSL,e_cd8_hiha,MAIT cells,20,0.75,0.75,4,0.0
+PBMC_SSL,e_cd8_hiha,Tcm/Naive cytotoxic T cells,20,0.5,0.35,4,0.15000000000000002
+PBMC_SSL,e_cd8_hiha,Tem/Temra cytotoxic T cells,20,0.15,0.15,4,0.0
+PBMC_SSL,e_cd8_hiha,gdT,20,0.1875,0.1875,4,0.0
+PBMC_SSL,e_glia_seaad,OPC,20,0.25,0.4,3,-0.15000000000000002
+PBMC_SSL,e_glia_seaad,astrocyte,20,0.1,0.1,3,0.0
+PBMC_SSL,e_glia_seaad,oligodendrocyte,20,0.1,0.15,3,-0.04999999999999999
+PBMC_SSL,e_gut_htan,enterocyte,20,0.05,0.15,6,-0.09999999999999999
+PBMC_SSL,e_gut_htan,enteroendocrine,20,0.4166666666666667,0.5833333333333334,6,-0.16666666666666669
+PBMC_SSL,e_gut_htan,goblet,20,0.4,0.35,6,0.050000000000000044
+PBMC_SSL,e_gut_htan,tuft,20,0.25,0.3333333333333333,6,-0.08333333333333331
+PBMC_SSL,e_gut_ibdverse,enterocyte,20,0.15,0.1,6,0.04999999999999999
+PBMC_SSL,e_gut_ibdverse,enteroendocrine,20,0.0833333333333333,0.4166666666666667,6,-0.33333333333333337
+PBMC_SSL,e_gut_ibdverse,goblet,20,0.35,0.4,6,-0.050000000000000044
+PBMC_SSL,e_gut_ibdverse,tuft,20,0.1666666666666666,0.5833333333333334,6,-0.41666666666666674
+PBMC_SSL,e_gut_tabula,Paneth,20,0.0,0.0,7,0.0
+PBMC_SSL,e_gut_tabula,enterocyte,20,0.1,0.2,7,-0.1
+PBMC_SSL,e_gut_tabula,enteroendocrine,20,0.0833333333333333,0.1666666666666666,7,-0.0833333333333333
+PBMC_SSL,e_gut_tabula,goblet,20,0.45,0.35,7,0.10000000000000003
+PBMC_SSL,e_gut_tabula,tuft,20,0.25,0.5833333333333334,7,-0.33333333333333337
+PBMC_SSL,e_lung_cellref,AT1,20,0.4,0.6,5,-0.19999999999999996
+PBMC_SSL,e_lung_cellref,AT2,20,0.7142857142857143,0.8571428571428571,5,-0.1428571428571428
+PBMC_SSL,e_lung_cellref,basal,20,0.3,0.2,5,0.09999999999999998
+PBMC_SSL,e_lung_cellref,ciliated,20,0.2,0.35,5,-0.14999999999999997
+PBMC_SSL,e_lung_cellref,club,20,0.5454545454545454,0.6363636363636364,5,-0.09090909090909094
+PBMC_SSL,e_lung_hlca,AT1,20,0.4,0.6,6,-0.19999999999999996
+PBMC_SSL,e_lung_hlca,AT2,20,0.8571428571428571,0.7142857142857143,6,0.1428571428571428
+PBMC_SSL,e_lung_hlca,basal,20,0.15,0.2,6,-0.05000000000000002
+PBMC_SSL,e_lung_hlca,ciliated,20,0.2,0.2,6,0.0
+PBMC_SSL,e_lung_hlca,club,20,0.0909090909090909,0.1818181818181818,6,-0.0909090909090909
+PBMC_SSL,e_lung_hlca,ionocyte,20,0.45,0.3,6,0.15000000000000002
+PBMC_SSL,e_lung_madissoon,AT1,20,0.2,0.2,5,0.0
+PBMC_SSL,e_lung_madissoon,AT2,20,0.7142857142857143,0.4285714285714285,5,0.2857142857142858
+PBMC_SSL,e_lung_madissoon,basal,20,0.3,0.2,5,0.09999999999999998
+PBMC_SSL,e_lung_madissoon,ciliated,20,0.05,0.15,5,-0.09999999999999999
+PBMC_SSL,e_lung_madissoon,club,20,0.3636363636363636,0.3636363636363636,5,0.0
+PBMC_SSL,e_lung_natri,AT1,20,0.4,0.4,4,0.0
+PBMC_SSL,e_lung_natri,AT2,20,0.7142857142857143,0.8571428571428571,4,-0.1428571428571428
+PBMC_SSL,e_lung_natri,basal,20,0.3,0.2,4,0.09999999999999998
+PBMC_SSL,e_lung_natri,ciliated,20,0.2,0.2,4,0.0
+PBMC_SSL,e_mono_aida,Classical monocytes,20,0.3,0.35,2,-0.04999999999999999
+PBMC_SSL,e_mono_aida,Non-classical monocytes,20,0.4444444444444444,0.4444444444444444,2,0.0
+PBMC_SSL,e_neuron_pdatlas,excitatory,20,0.1,0.05,2,0.05
+PBMC_SSL,e_neuron_pdatlas,inhibitory,20,0.2,0.25,2,-0.04999999999999999
+PBMC_SSL,e_neuron_psychad,excitatory,20,0.0,0.05,2,-0.05
+PBMC_SSL,e_neuron_psychad,inhibitory,20,0.2,0.15,2,0.05000000000000002
+PBMC_SSL,e_neuron_seaad,excitatory,20,0.1,0.05,2,0.05
+PBMC_SSL,e_neuron_seaad,inhibitory,20,0.15,0.15,2,0.0
+PBMC_SSL,e_nk_hiha,NK,20,0.4166666666666667,0.5833333333333334,3,-0.16666666666666669
+PBMC_SSL,e_nk_hiha,NK_CD56bright,20,0.7,0.7,3,0.0
+PBMC_SSL,fs37_glia_gittings,OPC,20,0.2,0.35,3,-0.14999999999999997
+PBMC_SSL,fs37_glia_gittings,astrocyte,20,0.1,0.15,3,-0.04999999999999999
+PBMC_SSL,fs37_glia_gittings,oligodendrocyte,20,0.05,0.1,3,-0.05
+PBMC_SSL,fs37_glia_maitra,OPC,20,0.25,0.3,3,-0.04999999999999999
+PBMC_SSL,fs37_glia_maitra,astrocyte,20,0.2,0.2,3,0.0
+PBMC_SSL,fs37_glia_maitra,oligodendrocyte,20,0.05,0.15,3,-0.09999999999999999
+PBMC_SSL,fs37_glia_rexach,OPC,20,0.25,0.35,3,-0.09999999999999998
+PBMC_SSL,fs37_glia_rexach,astrocyte,20,0.15,0.15,3,0.0
+PBMC_SSL,fs37_glia_rexach,oligodendrocyte,20,0.05,0.15,3,-0.09999999999999999
+PBMC_SSL,fs37_gut_burclaff,enterocyte,20,0.05,0.05,6,0.0
+PBMC_SSL,fs37_gut_burclaff,enteroendocrine,20,0.0,0.4166666666666667,6,-0.4166666666666667
+PBMC_SSL,fs37_gut_burclaff,goblet,20,0.6,0.45,6,0.14999999999999997
+PBMC_SSL,fs37_gut_burclaff,tuft,20,0.1666666666666666,0.3333333333333333,6,-0.1666666666666667
+PBMC_SSL,fs37_gut_hickey,enterocyte,20,0.05,0.1,6,-0.05
+PBMC_SSL,fs37_gut_hickey,enteroendocrine,20,0.0833333333333333,0.1666666666666666,6,-0.0833333333333333
+PBMC_SSL,fs37_gut_hickey,goblet,20,0.3,0.15,6,0.15
+PBMC_SSL,fs37_gut_hickey,tuft,20,0.3333333333333333,0.5,6,-0.16666666666666669
+PBMC_SSL,fs37_gut_kong,Paneth,20,0.15,0.25,7,-0.1
+PBMC_SSL,fs37_gut_kong,enterocyte,20,0.15,0.2,7,-0.05000000000000002
+PBMC_SSL,fs37_gut_kong,enteroendocrine,20,0.3333333333333333,0.6666666666666666,7,-0.3333333333333333
+PBMC_SSL,fs37_gut_kong,goblet,20,0.45,0.4,7,0.04999999999999999
+PBMC_SSL,fs37_gut_kong,tuft,20,0.25,0.4166666666666667,7,-0.16666666666666669
+PBMC_SSL,fs37_lung_rustam,AT1,20,0.4,0.4,6,0.0
+PBMC_SSL,fs37_lung_rustam,AT2,20,0.7142857142857143,0.7142857142857143,6,0.0
+PBMC_SSL,fs37_lung_rustam,basal,20,0.15,0.25,6,-0.1
+PBMC_SSL,fs37_lung_rustam,ciliated,20,0.15,0.2,6,-0.05000000000000002
+PBMC_SSL,fs37_lung_rustam,club,20,0.6363636363636364,0.6363636363636364,6,0.0
+PBMC_SSL,fs37_lung_rustam,ionocyte,20,0.35,0.05,6,0.3
+PBMC_SSL,fs37_neuron_gittings,excitatory,20,0.0,0.05,2,-0.05
+PBMC_SSL,fs37_neuron_gittings,inhibitory,20,0.2,0.2,2,0.0
+PBMC_SSL,fs37_neuron_maitra,excitatory,20,0.05,0.1,2,-0.05
+PBMC_SSL,fs37_neuron_maitra,inhibitory,20,0.2,0.25,2,-0.04999999999999999
+PBMC_SSL,fs37_neuron_rexach,excitatory,20,0.1,0.1,2,0.0
+PBMC_SSL,fs37_neuron_rexach,inhibitory,20,0.2,0.2,2,0.0
+PBMC_SSL,fs_asc_zhao,cycling ASC,20,0.2,0.2,3,0.0
+PBMC_SSL,fs_asc_zhao,noncycling ASC,20,0.3,0.2,3,0.09999999999999998
+PBMC_SSL,fs_nk_zhao,CX3CR1+ NK,20,0.3076923076923077,0.4615384615384615,2,-0.1538461538461538
+PBMC_SSL,tf_b_ren,Naive B cells,20,0.2,0.2,3,0.0
+PBMC_SSL,tf_cd4_ren,Regulatory T cells,20,0.4,0.1,4,0.30000000000000004
+PBMC_SSL,tf_cd4_ren,Tcm/Naive helper T cells,20,0.3,0.25,4,0.04999999999999999
+PBMC_SSL,tf_cd4_ren,Tem/Effector helper T cells,20,0.0,0.0,4,0.0
+PBMC_SSL,tf_cd4_ren,Tem/Temra helper T cells,20,0.1,0.1,4,0.0
+PBMC_SSL,tf_cd8_ren,MAIT cells,20,0.75,0.5,5,0.25
+PBMC_SSL,tf_cd8_ren,Tcm/Naive cytotoxic T cells,20,0.45,0.3,5,0.15000000000000002
+PBMC_SSL,tf_cd8_ren,Tem/Temra cytotoxic T cells,20,0.2,0.25,5,-0.04999999999999999
+PBMC_SSL,tf_cd8_ren,Tem/Trm cytotoxic T cells,20,0.0,0.0,5,0.0
+PBMC_SSL,tf_cd8_ren,gdT,20,0.1875,0.1875,5,0.0
+PBMC_SSL,tf_mono_ren,Classical monocytes,20,0.3,0.3,2,0.0
+PBMC_SSL,tf_mono_ren,Non-classical monocytes,20,0.4444444444444444,0.3333333333333333,2,0.1111111111111111
+scVI,e_asc_wells,cycling ASC,20,0.0,0.0,2,0.0
+scVI,e_asc_wells,noncycling ASC,20,0.05,0.0,2,0.05
+scVI,e_b_hiha,Memory B cells,20,0.3,0.3,2,0.0
+scVI,e_b_hiha,Naive B cells,20,0.45,0.45,2,0.0
+scVI,e_cd4_aida,Regulatory T cells,20,0.35,0.35,4,0.0
+scVI,e_cd4_aida,Tcm/Naive helper T cells,20,0.4,0.4,4,0.0
+scVI,e_cd4_aida,Tem/Effector helper T cells,20,0.1666666666666666,0.25,4,-0.0833333333333334
+scVI,e_cd4_aida,Tem/Temra helper T cells,20,0.15,0.1,4,0.04999999999999999
+scVI,e_cd8_hiha,MAIT cells,20,0.75,0.75,4,0.0
+scVI,e_cd8_hiha,Tcm/Naive cytotoxic T cells,20,0.2,0.4,4,-0.2
+scVI,e_cd8_hiha,Tem/Temra cytotoxic T cells,20,0.05,0.15,4,-0.09999999999999999
+scVI,e_cd8_hiha,gdT,20,0.375,0.375,4,0.0
+scVI,e_glia_seaad,OPC,20,0.35,0.45,3,-0.10000000000000003
+scVI,e_glia_seaad,astrocyte,20,0.1,0.15,3,-0.04999999999999999
+scVI,e_glia_seaad,oligodendrocyte,20,0.15,0.2,3,-0.05000000000000002
+scVI,e_gut_htan,enterocyte,20,0.2,0.15,6,0.05000000000000002
+scVI,e_gut_htan,enteroendocrine,20,0.5833333333333334,0.5833333333333334,6,0.0
+scVI,e_gut_htan,goblet,20,0.35,0.4,6,-0.050000000000000044
+scVI,e_gut_htan,tuft,20,0.0,0.3333333333333333,6,-0.3333333333333333
+scVI,e_gut_ibdverse,enterocyte,20,0.3,0.1,6,0.19999999999999998
+scVI,e_gut_ibdverse,enteroendocrine,20,0.5,0.3333333333333333,6,0.16666666666666669
+scVI,e_gut_ibdverse,goblet,20,0.35,0.35,6,0.0
+scVI,e_gut_ibdverse,tuft,20,0.5,0.5,6,0.0
+scVI,e_gut_tabula,Paneth,20,0.0,0.0,7,0.0
+scVI,e_gut_tabula,enterocyte,20,0.25,0.25,7,0.0
+scVI,e_gut_tabula,enteroendocrine,20,0.25,0.1666666666666666,7,0.0833333333333334
+scVI,e_gut_tabula,goblet,20,0.35,0.35,7,0.0
+scVI,e_gut_tabula,tuft,20,0.4166666666666667,0.5,7,-0.08333333333333331
+scVI,e_lung_cellref,AT1,20,0.6,0.6,5,0.0
+scVI,e_lung_cellref,AT2,20,0.7142857142857143,0.8571428571428571,5,-0.1428571428571428
+scVI,e_lung_cellref,basal,20,0.15,0.25,5,-0.1
+scVI,e_lung_cellref,ciliated,20,0.3,0.4,5,-0.10000000000000003
+scVI,e_lung_cellref,club,20,0.6363636363636364,0.6363636363636364,5,0.0
+scVI,e_lung_hlca,AT1,20,0.4,0.6,6,-0.19999999999999996
+scVI,e_lung_hlca,AT2,20,0.4285714285714285,0.8571428571428571,6,-0.4285714285714286
+scVI,e_lung_hlca,basal,20,0.2,0.2,6,0.0
+scVI,e_lung_hlca,ciliated,20,0.2,0.2,6,0.0
+scVI,e_lung_hlca,club,20,0.4545454545454545,0.1818181818181818,6,0.2727272727272727
+scVI,e_lung_hlca,ionocyte,20,0.65,0.4,6,0.25
+scVI,e_lung_madissoon,AT1,20,0.6,0.4,5,0.19999999999999996
+scVI,e_lung_madissoon,AT2,20,0.2857142857142857,0.4285714285714285,5,-0.1428571428571428
+scVI,e_lung_madissoon,basal,20,0.25,0.2,5,0.04999999999999999
+scVI,e_lung_madissoon,ciliated,20,0.1,0.15,5,-0.04999999999999999
+scVI,e_lung_madissoon,club,20,0.3636363636363636,0.4545454545454545,5,-0.09090909090909088
+scVI,e_lung_natri,AT1,20,0.4,0.4,4,0.0
+scVI,e_lung_natri,AT2,20,0.2857142857142857,0.7142857142857143,4,-0.4285714285714286
+scVI,e_lung_natri,basal,20,0.2,0.2,4,0.0
+scVI,e_lung_natri,ciliated,20,0.15,0.2,4,-0.05000000000000002
+scVI,e_mono_aida,Classical monocytes,20,0.3,0.3,2,0.0
+scVI,e_mono_aida,Non-classical monocytes,20,0.3333333333333333,0.4444444444444444,2,-0.1111111111111111
+scVI,e_neuron_pdatlas,excitatory,20,0.05,0.15,2,-0.09999999999999999
+scVI,e_neuron_pdatlas,inhibitory,20,0.2,0.25,2,-0.04999999999999999
+scVI,e_neuron_psychad,excitatory,20,0.05,0.05,2,0.0
+scVI,e_neuron_psychad,inhibitory,20,0.25,0.25,2,0.0
+scVI,e_neuron_seaad,excitatory,20,0.1,0.05,2,0.05
+scVI,e_neuron_seaad,inhibitory,20,0.2,0.25,2,-0.04999999999999999
+scVI,e_nk_hiha,NK,20,0.3333333333333333,0.5,3,-0.16666666666666669
+scVI,e_nk_hiha,NK_CD56bright,20,0.5,0.7,3,-0.19999999999999996
+scVI,fs37_glia_gittings,OPC,20,0.35,0.35,3,0.0
+scVI,fs37_glia_gittings,astrocyte,20,0.25,0.1,3,0.15
+scVI,fs37_glia_gittings,oligodendrocyte,20,0.1,0.15,3,-0.04999999999999999
+scVI,fs37_glia_maitra,OPC,20,0.3,0.25,3,0.04999999999999999
+scVI,fs37_glia_maitra,astrocyte,20,0.2,0.2,3,0.0
+scVI,fs37_glia_maitra,oligodendrocyte,20,0.2,0.15,3,0.05000000000000002
+scVI,fs37_glia_rexach,OPC,20,0.3,0.35,3,-0.04999999999999999
+scVI,fs37_glia_rexach,astrocyte,20,0.2,0.15,3,0.05000000000000002
+scVI,fs37_glia_rexach,oligodendrocyte,20,0.15,0.2,3,-0.05000000000000002
+scVI,fs37_gut_burclaff,enterocyte,20,0.05,0.05,6,0.0
+scVI,fs37_gut_burclaff,enteroendocrine,20,0.4166666666666667,0.4166666666666667,6,0.0
+scVI,fs37_gut_burclaff,goblet,20,0.45,0.45,6,0.0
+scVI,fs37_gut_burclaff,tuft,20,0.3333333333333333,0.4166666666666667,6,-0.08333333333333337
+scVI,fs37_gut_hickey,enterocyte,20,0.1,0.1,6,0.0
+scVI,fs37_gut_hickey,enteroendocrine,20,0.3333333333333333,0.1666666666666666,6,0.1666666666666667
+scVI,fs37_gut_hickey,goblet,20,0.3,0.2,6,0.09999999999999998
+scVI,fs37_gut_hickey,tuft,20,0.5833333333333334,0.5833333333333334,6,0.0
+scVI,fs37_gut_kong,Paneth,20,0.25,0.25,7,0.0
+scVI,fs37_gut_kong,enterocyte,20,0.2,0.3,7,-0.09999999999999998
+scVI,fs37_gut_kong,enteroendocrine,20,0.6666666666666666,0.6666666666666666,7,0.0
+scVI,fs37_gut_kong,goblet,20,0.45,0.4,7,0.04999999999999999
+scVI,fs37_gut_kong,tuft,20,0.4166666666666667,0.4166666666666667,7,0.0
+scVI,fs37_lung_rustam,AT1,20,0.6,0.6,6,0.0
+scVI,fs37_lung_rustam,AT2,20,0.7142857142857143,0.8571428571428571,6,-0.1428571428571428
+scVI,fs37_lung_rustam,basal,20,0.2,0.25,6,-0.04999999999999999
+scVI,fs37_lung_rustam,ciliated,20,0.15,0.15,6,0.0
+scVI,fs37_lung_rustam,club,20,0.5454545454545454,0.6363636363636364,6,-0.09090909090909094
+scVI,fs37_lung_rustam,ionocyte,20,0.5,0.25,6,0.25
+scVI,fs37_neuron_gittings,excitatory,20,0.1,0.05,2,0.05
+scVI,fs37_neuron_gittings,inhibitory,20,0.15,0.25,2,-0.1
+scVI,fs37_neuron_maitra,excitatory,20,0.1,0.15,2,-0.04999999999999999
+scVI,fs37_neuron_maitra,inhibitory,20,0.15,0.25,2,-0.1
+scVI,fs37_neuron_rexach,excitatory,20,0.15,0.15,2,0.0
+scVI,fs37_neuron_rexach,inhibitory,20,0.25,0.2,2,0.04999999999999999
+scVI,fs_asc_zhao,cycling ASC,20,0.2,0.2,3,0.0
+scVI,fs_asc_zhao,noncycling ASC,20,0.35,0.35,3,0.0
+scVI,fs_nk_zhao,CX3CR1+ NK,20,0.3846153846153846,0.3846153846153846,2,0.0
+scVI,tf_b_ren,Naive B cells,20,0.3,0.35,3,-0.04999999999999999
+scVI,tf_cd4_ren,Regulatory T cells,20,0.3,0.15,4,0.15
+scVI,tf_cd4_ren,Tcm/Naive helper T cells,20,0.3,0.35,4,-0.04999999999999999
+scVI,tf_cd4_ren,Tem/Effector helper T cells,20,0.0833333333333333,0.0,4,0.0833333333333333
+scVI,tf_cd4_ren,Tem/Temra helper T cells,20,0.2,0.1,4,0.1
+scVI,tf_cd8_ren,MAIT cells,20,0.5,0.5,5,0.0
+scVI,tf_cd8_ren,Tcm/Naive cytotoxic T cells,20,0.3,0.45,5,-0.15000000000000002
+scVI,tf_cd8_ren,Tem/Temra cytotoxic T cells,20,0.2,0.25,5,-0.04999999999999999
+scVI,tf_cd8_ren,Tem/Trm cytotoxic T cells,20,0.0,0.0,5,0.0
+scVI,tf_cd8_ren,gdT,20,0.375,0.375,5,0.0
+scVI,tf_mono_ren,Classical monocytes,20,0.4,0.3,2,0.10000000000000003
+scVI,tf_mono_ren,Non-classical monocytes,20,0.3333333333333333,0.4444444444444444,2,-0.1111111111111111
+scFoundation,e_asc_wells,cycling ASC,20,0.2,0.0,2,0.2
+scFoundation,e_asc_wells,noncycling ASC,20,0.0,0.15,2,-0.15
+scFoundation,e_b_hiha,Memory B cells,20,0.1,0.2,2,-0.1
+scFoundation,e_b_hiha,Naive B cells,20,0.35,0.3,2,0.04999999999999999
+scFoundation,e_cd4_aida,Regulatory T cells,20,0.35,0.35,4,0.0
+scFoundation,e_cd4_aida,Tcm/Naive helper T cells,20,0.4,0.45,4,-0.04999999999999999
+scFoundation,e_cd4_aida,Tem/Effector helper T cells,20,0.25,0.1666666666666666,4,0.0833333333333334
+scFoundation,e_cd4_aida,Tem/Temra helper T cells,20,0.15,0.1,4,0.04999999999999999
+scFoundation,e_cd8_hiha,MAIT cells,20,0.5,0.75,4,-0.25
+scFoundation,e_cd8_hiha,Tcm/Naive cytotoxic T cells,20,0.45,0.35,4,0.10000000000000003
+scFoundation,e_cd8_hiha,Tem/Temra cytotoxic T cells,20,0.1,0.15,4,-0.04999999999999999
+scFoundation,e_cd8_hiha,gdT,20,0.125,0.1875,4,-0.0625
+scFoundation,e_glia_seaad,OPC,20,0.45,0.4,3,0.04999999999999999
+scFoundation,e_glia_seaad,astrocyte,20,0.05,0.1,3,-0.05
+scFoundation,e_glia_seaad,oligodendrocyte,20,0.25,0.15,3,0.1
+scFoundation,e_gut_htan,enterocyte,20,0.1,0.15,6,-0.04999999999999999
+scFoundation,e_gut_htan,enteroendocrine,20,0.5833333333333334,0.5833333333333334,6,0.0
+scFoundation,e_gut_htan,goblet,20,0.5,0.35,6,0.15000000000000002
+scFoundation,e_gut_htan,tuft,20,0.25,0.3333333333333333,6,-0.08333333333333331
+scFoundation,e_gut_ibdverse,enterocyte,20,0.1,0.1,6,0.0
+scFoundation,e_gut_ibdverse,enteroendocrine,20,0.4166666666666667,0.4166666666666667,6,0.0
+scFoundation,e_gut_ibdverse,goblet,20,0.45,0.4,6,0.04999999999999999
+scFoundation,e_gut_ibdverse,tuft,20,0.25,0.5833333333333334,6,-0.33333333333333337
+scFoundation,e_gut_tabula,Paneth,20,0.0,0.0,7,0.0
+scFoundation,e_gut_tabula,enterocyte,20,0.2,0.2,7,0.0
+scFoundation,e_gut_tabula,enteroendocrine,20,0.4166666666666667,0.1666666666666666,7,0.2500000000000001
+scFoundation,e_gut_tabula,goblet,20,0.45,0.35,7,0.10000000000000003
+scFoundation,e_gut_tabula,tuft,20,0.25,0.5833333333333334,7,-0.33333333333333337
+scFoundation,e_lung_cellref,AT1,20,0.6,0.6,5,0.0
+scFoundation,e_lung_cellref,AT2,20,0.4285714285714285,0.8571428571428571,5,-0.4285714285714286
+scFoundation,e_lung_cellref,basal,20,0.2,0.2,5,0.0
+scFoundation,e_lung_cellref,ciliated,20,0.3,0.35,5,-0.04999999999999999
+scFoundation,e_lung_cellref,club,20,0.7272727272727273,0.6363636363636364,5,0.09090909090909094
+scFoundation,e_lung_hlca,AT1,20,0.4,0.6,6,-0.19999999999999996
+scFoundation,e_lung_hlca,AT2,20,0.5714285714285714,0.7142857142857143,6,-0.1428571428571429
+scFoundation,e_lung_hlca,basal,20,0.2,0.2,6,0.0
+scFoundation,e_lung_hlca,ciliated,20,0.2,0.2,6,0.0
+scFoundation,e_lung_hlca,club,20,0.2727272727272727,0.1818181818181818,6,0.09090909090909091
+scFoundation,e_lung_hlca,ionocyte,20,0.05,0.3,6,-0.25
+scFoundation,e_lung_madissoon,AT1,20,0.2,0.2,5,0.0
+scFoundation,e_lung_madissoon,AT2,20,0.5714285714285714,0.4285714285714285,5,0.1428571428571429
+scFoundation,e_lung_madissoon,basal,20,0.25,0.2,5,0.04999999999999999
+scFoundation,e_lung_madissoon,ciliated,20,0.15,0.15,5,0.0
+scFoundation,e_lung_madissoon,club,20,0.3636363636363636,0.3636363636363636,5,0.0
+scFoundation,e_lung_natri,AT1,20,0.4,0.4,4,0.0
+scFoundation,e_lung_natri,AT2,20,0.4285714285714285,0.8571428571428571,4,-0.4285714285714286
+scFoundation,e_lung_natri,basal,20,0.2,0.2,4,0.0
+scFoundation,e_lung_natri,ciliated,20,0.25,0.2,4,0.04999999999999999
+scFoundation,e_mono_aida,Classical monocytes,20,0.35,0.35,2,0.0
+scFoundation,e_mono_aida,Non-classical monocytes,20,0.3333333333333333,0.4444444444444444,2,-0.1111111111111111
+scFoundation,e_neuron_pdatlas,excitatory,20,0.1,0.1,2,0.0
+scFoundation,e_neuron_pdatlas,inhibitory,20,0.25,0.25,2,0.0
+scFoundation,e_neuron_psychad,excitatory,20,0.1,0.05,2,0.05
+scFoundation,e_neuron_psychad,inhibitory,20,0.25,0.15,2,0.1
+scFoundation,e_neuron_seaad,excitatory,20,0.1,0.05,2,0.05
+scFoundation,e_neuron_seaad,inhibitory,20,0.2,0.15,2,0.05000000000000002
+scFoundation,e_nk_hiha,NK,20,0.5,0.5833333333333334,3,-0.08333333333333337
+scFoundation,e_nk_hiha,NK_CD56bright,20,0.8,0.7,3,0.10000000000000009
+scFoundation,fs37_glia_gittings,OPC,20,0.45,0.35,3,0.10000000000000003
+scFoundation,fs37_glia_gittings,astrocyte,20,0.2,0.15,3,0.05000000000000002
+scFoundation,fs37_glia_gittings,oligodendrocyte,20,0.2,0.1,3,0.1
+scFoundation,fs37_glia_maitra,OPC,20,0.4,0.3,3,0.10000000000000003
+scFoundation,fs37_glia_maitra,astrocyte,20,0.25,0.2,3,0.04999999999999999
+scFoundation,fs37_glia_maitra,oligodendrocyte,20,0.2,0.15,3,0.05000000000000002
+scFoundation,fs37_glia_rexach,OPC,20,0.45,0.35,3,0.10000000000000003
+scFoundation,fs37_glia_rexach,astrocyte,20,0.15,0.15,3,0.0
+scFoundation,fs37_glia_rexach,oligodendrocyte,20,0.2,0.15,3,0.05000000000000002
+scFoundation,fs37_gut_burclaff,enterocyte,20,0.05,0.05,6,0.0
+scFoundation,fs37_gut_burclaff,enteroendocrine,20,0.5,0.4166666666666667,6,0.08333333333333331
+scFoundation,fs37_gut_burclaff,goblet,20,0.45,0.45,6,0.0
+scFoundation,fs37_gut_burclaff,tuft,20,0.0833333333333333,0.3333333333333333,6,-0.25
+scFoundation,fs37_gut_hickey,enterocyte,20,0.15,0.1,6,0.04999999999999999
+scFoundation,fs37_gut_hickey,enteroendocrine,20,0.4166666666666667,0.1666666666666666,6,0.2500000000000001
+scFoundation,fs37_gut_hickey,goblet,20,0.35,0.15,6,0.19999999999999998
+scFoundation,fs37_gut_hickey,tuft,20,0.3333333333333333,0.5,6,-0.16666666666666669
+scFoundation,fs37_gut_kong,Paneth,20,0.25,0.25,7,0.0
+scFoundation,fs37_gut_kong,enterocyte,20,0.15,0.2,7,-0.05000000000000002
+scFoundation,fs37_gut_kong,enteroendocrine,20,0.6666666666666666,0.6666666666666666,7,0.0
+scFoundation,fs37_gut_kong,goblet,20,0.55,0.4,7,0.15000000000000002
+scFoundation,fs37_gut_kong,tuft,20,0.25,0.4166666666666667,7,-0.16666666666666669
+scFoundation,fs37_lung_rustam,AT1,20,0.6,0.4,6,0.19999999999999996
+scFoundation,fs37_lung_rustam,AT2,20,0.5714285714285714,0.7142857142857143,6,-0.1428571428571429
+scFoundation,fs37_lung_rustam,basal,20,0.3,0.25,6,0.04999999999999999
+scFoundation,fs37_lung_rustam,ciliated,20,0.25,0.2,6,0.04999999999999999
+scFoundation,fs37_lung_rustam,club,20,0.7272727272727273,0.6363636363636364,6,0.09090909090909094
+scFoundation,fs37_lung_rustam,ionocyte,20,0.05,0.05,6,0.0
+scFoundation,fs37_neuron_gittings,excitatory,20,0.1,0.05,2,0.05
+scFoundation,fs37_neuron_gittings,inhibitory,20,0.25,0.2,2,0.04999999999999999
+scFoundation,fs37_neuron_maitra,excitatory,20,0.15,0.1,2,0.04999999999999999
+scFoundation,fs37_neuron_maitra,inhibitory,20,0.25,0.25,2,0.0
+scFoundation,fs37_neuron_rexach,excitatory,20,0.1,0.1,2,0.0
+scFoundation,fs37_neuron_rexach,inhibitory,20,0.2,0.2,2,0.0
+scFoundation,fs_asc_zhao,cycling ASC,20,0.4,0.2,3,0.2
+scFoundation,fs_asc_zhao,noncycling ASC,20,0.15,0.2,3,-0.05000000000000002
+scFoundation,fs_nk_zhao,CX3CR1+ NK,20,0.4615384615384615,0.4615384615384615,2,0.0
+scFoundation,tf_b_ren,Naive B cells,20,0.25,0.2,3,0.04999999999999999
+scFoundation,tf_cd4_ren,Regulatory T cells,20,0.25,0.1,4,0.15
+scFoundation,tf_cd4_ren,Tcm/Naive helper T cells,20,0.25,0.25,4,0.0
+scFoundation,tf_cd4_ren,Tem/Effector helper T cells,20,0.0,0.0,4,0.0
+scFoundation,tf_cd4_ren,Tem/Temra helper T cells,20,0.1,0.1,4,0.0
+scFoundation,tf_cd8_ren,MAIT cells,20,0.5,0.5,5,0.0
+scFoundation,tf_cd8_ren,Tcm/Naive cytotoxic T cells,20,0.35,0.3,5,0.04999999999999999
+scFoundation,tf_cd8_ren,Tem/Temra cytotoxic T cells,20,0.25,0.25,5,0.0
+scFoundation,tf_cd8_ren,Tem/Trm cytotoxic T cells,20,0.0,0.0,5,0.0
+scFoundation,tf_cd8_ren,gdT,20,0.125,0.1875,5,-0.0625
+scFoundation,tf_mono_ren,Classical monocytes,20,0.3,0.3,2,0.0
+scFoundation,tf_mono_ren,Non-classical monocytes,20,0.3333333333333333,0.3333333333333333,2,0.0

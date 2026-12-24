@@ -1,0 +1,993 @@
+dataset,cell_type,gene
+pbmc3k,B,CD19
+pbmc3k,B,MS4A1
+pbmc3k,B,CD79A
+pbmc3k,B,CD79B
+pbmc3k,B,IGHD
+pbmc3k,B,CD22
+pbmc3k,B,IGHM
+pbmc3k,B,JCHAIN
+pbmc3k,B,PAX5
+pbmc3k,B,BANK1
+pbmc3k,B,CD24
+pbmc3k,B,CD40
+pbmc3k,B,FCER2
+pbmc3k,B,TCL1A
+pbmc3k,B,TNFRSF13C
+pbmc3k,B,ADAM28
+pbmc3k,B,BLK
+pbmc3k,B,BLNK
+pbmc3k,B,EBF1
+pbmc3k,B,FCRL1
+pbmc3k,CD14+ Mono,CD14
+pbmc3k,CD14+ Mono,S100A12
+pbmc3k,CD14+ Mono,CXCL8
+pbmc3k,CD14+ Mono,CYP1B1
+pbmc3k,CD14+ Mono,ANPEP
+pbmc3k,CD14+ Mono,ASGR1
+pbmc3k,CD14+ Mono,ASGR2
+pbmc3k,CD14+ Mono,BST1
+pbmc3k,CD14+ Mono,CCR1
+pbmc3k,CD14+ Mono,CD93
+pbmc3k,CD14+ Mono,CLEC4D
+pbmc3k,CD14+ Mono,CLEC4E
+pbmc3k,CD14+ Mono,CXCL1
+pbmc3k,CD14+ Mono,CYP27A1
+pbmc3k,CD14+ Mono,HNMT
+pbmc3k,CD14+ Mono,MGST1
+pbmc3k,CD14+ Mono,PADI2
+pbmc3k,CD14+ Mono,RBP7
+pbmc3k,CD14+ Mono,SGMS2
+pbmc3k,CD14+ Mono,STAB1
+pbmc3k,CD8 T,CD8A
+pbmc3k,CD8 T,CD8B
+pbmc3k,CD8 T,GZMK
+pbmc3k,CD8 T,IFNG
+pbmc3k,CD8 T,CRTAM
+pbmc3k,CD8 T,LAG3
+pbmc3k,CD8 T,CXCR3
+pbmc3k,CD8 T,KIAA1671
+pbmc3k,CD8 T,DBN1
+pbmc3k,CD8 T,KLRC4
+pbmc3k,CD8 T,LINC02446
+pbmc3k,CD8 T,SLC4A10
+pbmc3k,CD8 T,TNIP3
+pbmc3k,CD8 T,TRGV3
+pbmc3k,CD8 T,ZNF683
+pbmc3k,CD8 T,CLEC2D
+pbmc3k,CD8 T,MT1F
+pbmc3k,CD8 T,A2M
+pbmc3k,CD8 T,CCR5
+pbmc3k,CD8 T,CD248
+pbmc3k,DC,CD1C
+pbmc3k,DC,FCER1A
+pbmc3k,DC,CLEC10A
+pbmc3k,DC,IL3RA
+pbmc3k,DC,CD1E
+pbmc3k,DC,CD86
+pbmc3k,DC,LGALS2
+pbmc3k,DC,CACNA2D3
+pbmc3k,DC,CYP2S1
+pbmc3k,DC,ENHO
+pbmc3k,DC,FLT3
+pbmc3k,DC,GPAT3
+pbmc3k,DC,NDRG2
+pbmc3k,DC,IL1R2
+pbmc3k,DC,P2RY6
+pbmc3k,DC,ALCAM
+pbmc3k,DC,ATP1B1
+pbmc3k,DC,CLEC9A
+pbmc3k,DC,CLIC2
+pbmc3k,DC,IDO1
+pbmc3k,FCGR3A+ Mono,CDKN1C
+pbmc3k,FCGR3A+ Mono,HES4
+pbmc3k,FCGR3A+ Mono,TCF7L2
+pbmc3k,FCGR3A+ Mono,CTSL
+pbmc3k,FCGR3A+ Mono,KCNMA1
+pbmc3k,FCGR3A+ Mono,NR4A1
+pbmc3k,FCGR3A+ Mono,WARS1
+pbmc3k,FCGR3A+ Mono,C3
+pbmc3k,FCGR3A+ Mono,HMOX1
+pbmc3k,FCGR3A+ Mono,PAPSS2
+pbmc3k,FCGR3A+ Mono,ZNF703
+pbmc3k,FCGR3A+ Mono,SCGB3A1
+pbmc3k,FCGR3A+ Mono,TNFRSF8
+pbmc3k,FCGR3A+ Mono,ADGRE2
+pbmc3k,FCGR3A+ Mono,CAMK1
+pbmc3k,FCGR3A+ Mono,CD300C
+pbmc3k,FCGR3A+ Mono,LILRA1
+pbmc3k,FCGR3A+ Mono,MS4A4A
+pbmc3k,FCGR3A+ Mono,MYOF
+pbmc3k,FCGR3A+ Mono,SECTM1
+pbmc3k,Memory CD4 T,AQP3
+pbmc3k,Memory CD4 T,TNFRSF4
+pbmc3k,Memory CD4 T,ITGB1
+pbmc3k,Memory CD4 T,TRADD
+pbmc3k,Memory CD4 T,ARHGAP15
+pbmc3k,Memory CD4 T,DPP4
+pbmc3k,Memory CD4 T,FBXL16
+pbmc3k,Memory CD4 T,GATA3
+pbmc3k,Memory CD4 T,ICOS
+pbmc3k,Memory CD4 T,MAF
+pbmc3k,Memory CD4 T,NPDC1
+pbmc3k,Memory CD4 T,ANK3
+pbmc3k,Memory CD4 T,CRIP1
+pbmc3k,Memory CD4 T,AP3M2
+pbmc3k,Memory CD4 T,CCR4
+pbmc3k,Memory CD4 T,CFAP36
+pbmc3k,Memory CD4 T,CHN1
+pbmc3k,Memory CD4 T,FBXL8
+pbmc3k,Memory CD4 T,FXYD5
+pbmc3k,Memory CD4 T,GALM
+pbmc3k,Naive CD4 T,SELL
+pbmc3k,Naive CD4 T,TMEM204
+pbmc3k,Naive CD4 T,PRKCA
+pbmc3k,Naive CD4 T,SATB1
+pbmc3k,Naive CD4 T,TRABD2A
+pbmc3k,Naive CD4 T,FHIT
+pbmc3k,Naive CD4 T,EIF3E
+pbmc3k,Naive CD4 T,FOXP1
+pbmc3k,Naive CD4 T,SNHG32
+pbmc3k,Naive CD4 T,FBLN5
+pbmc3k,Naive CD4 T,RGS10
+pbmc3k,Naive CD4 T,GSTM3
+pbmc3k,Naive CD4 T,MYC
+pbmc3k,Naive CD4 T,ADTRP
+pbmc3k,Naive CD4 T,AK5
+pbmc3k,Naive CD4 T,CACHD1
+pbmc3k,Naive CD4 T,CITED4
+pbmc3k,Naive CD4 T,EPHX2
+pbmc3k,Naive CD4 T,GPC2
+pbmc3k,Naive CD4 T,ITGA6
+pbmc3k,NK,NCAM1
+pbmc3k,NK,NKG7
+pbmc3k,NK,GNLY
+pbmc3k,NK,KLRF1
+pbmc3k,NK,KLRD1
+pbmc3k,NK,KLRC1
+pbmc3k,NK,NCR1
+pbmc3k,NK,KLRB1
+pbmc3k,NK,CD7
+pbmc3k,NK,SPON2
+pbmc3k,NK,CD247
+pbmc3k,NK,XCL1
+pbmc3k,NK,B3GAT1
+pbmc3k,NK,NCR3
+pbmc3k,NK,CD160
+pbmc3k,NK,IL2RB
+pbmc3k,NK,PRSS23
+pbmc3k,NK,CHST2
+pbmc3k,NK,IL18RAP
+pbmc3k,NK,KIR3DL1
+pbmc3k,Platelet,PPBP
+pbmc3k,Platelet,ITGA2B
+pbmc3k,Platelet,SELP
+pbmc3k,Platelet,PF4
+pbmc3k,Platelet,GP9
+ss3_pbmc,CD14 monocytes,CD14
+ss3_pbmc,CD14 monocytes,S100A12
+ss3_pbmc,CD14 monocytes,C5AR1
+ss3_pbmc,CD14 monocytes,CXCL8
+ss3_pbmc,CD14 monocytes,CYP1B1
+ss3_pbmc,CD14 monocytes,ANPEP
+ss3_pbmc,CD14 monocytes,ASGR1
+ss3_pbmc,CD14 monocytes,ASGR2
+ss3_pbmc,CD14 monocytes,BST1
+ss3_pbmc,CD14 monocytes,CCR1
+ss3_pbmc,CD14 monocytes,CD300E
+ss3_pbmc,CD14 monocytes,CD68
+ss3_pbmc,CD14 monocytes,CD93
+ss3_pbmc,CD14 monocytes,CLEC4D
+ss3_pbmc,CD14 monocytes,CLEC4E
+ss3_pbmc,CD14 monocytes,CXCL1
+ss3_pbmc,CD14 monocytes,CYP27A1
+ss3_pbmc,CD14 monocytes,DMXL2
+ss3_pbmc,CD14 monocytes,DUSP6
+ss3_pbmc,CD14 monocytes,HNMT
+ss3_pbmc,Cytotoxic T,ADRB1
+ss3_pbmc,Cytotoxic T,TNFSF14
+ss3_pbmc,Cytotoxic T,VCAM1
+ss3_pbmc,Dendritic cells,CD1C
+ss3_pbmc,Dendritic cells,FCER1A
+ss3_pbmc,Dendritic cells,CLEC10A
+ss3_pbmc,Dendritic cells,CD83
+ss3_pbmc,Dendritic cells,CD1E
+ss3_pbmc,Dendritic cells,CD86
+ss3_pbmc,Dendritic cells,CD74
+ss3_pbmc,Dendritic cells,HLA-DPA1
+ss3_pbmc,Dendritic cells,HLA-DQA1
+ss3_pbmc,Dendritic cells,LGALS2
+ss3_pbmc,Dendritic cells,CACNA2D3
+ss3_pbmc,Dendritic cells,CYP2S1
+ss3_pbmc,Dendritic cells,ENHO
+ss3_pbmc,Dendritic cells,FLT3
+ss3_pbmc,Dendritic cells,GPAT3
+ss3_pbmc,Dendritic cells,NDRG2
+ss3_pbmc,Dendritic cells,HLA-DRB1
+ss3_pbmc,Dendritic cells,IL1R2
+ss3_pbmc,Dendritic cells,P2RY6
+ss3_pbmc,Dendritic cells,ALCAM
+ss3_pbmc,Naive B,IGHD
+ss3_pbmc,Naive B,CD19
+ss3_pbmc,Naive B,TCL1A
+ss3_pbmc,Naive B,MS4A1
+ss3_pbmc,Naive B,IL4R
+ss3_pbmc,Naive B,FCER2
+ss3_pbmc,Naive B,IGHM
+ss3_pbmc,Naive B,IGKV14-126
+ss3_pbmc,Naive B,CD24
+ss3_pbmc,Naive B,PAX5
+ss3_pbmc,Naive B,PCDH9
+ss3_pbmc,Naive B,TCL1B
+ss3_pbmc,Naive/Memory CD8 T,CCR7
+ss3_pbmc,Naive/Memory CD8 T,TCF7
+ss3_pbmc,Naive/Memory CD8 T,LEF1
+ss3_pbmc,Naive/Memory CD8 T,RCAN3
+ss3_pbmc,Naive/Memory CD8 T,ABLIM1
+ss3_pbmc,Naive/Memory CD8 T,APBA2
+ss3_pbmc,Naive/Memory CD8 T,CAMK4
+ss3_pbmc,Naive/Memory CD8 T,OXNAD1
+ss3_pbmc,Naive/Memory CD8 T,LDLRAP1
+ss3_pbmc,Naive/Memory CD8 T,ACTN1
+ss3_pbmc,Naive/Memory CD8 T,CA6
+ss3_pbmc,Naive/Memory CD8 T,LRRN3
+ss3_pbmc,Naive/Memory CD8 T,MAL
+ss3_pbmc,Naive/Memory CD8 T,NELL2
+ss3_pbmc,Naive/Memory CD8 T,NOG
+ss3_pbmc,Naive/Memory CD8 T,NOSIP
+ss3_pbmc,Naive/Memory CD8 T,NT5E
+ss3_pbmc,Naive/Memory CD8 T,PASK
+ss3_pbmc,Naive/Memory CD8 T,PDE3B
+ss3_pbmc,Naive/Memory CD8 T,SH3YL1
+ss3_pbmc,NK cells,NCAM1
+ss3_pbmc,NK cells,NKG7
+ss3_pbmc,NK cells,GNLY
+ss3_pbmc,NK cells,FCGR3B
+ss3_pbmc,NK cells,KLRF1
+ss3_pbmc,NK cells,KLRD1
+ss3_pbmc,NK cells,FCGR3A
+ss3_pbmc,NK cells,KLRC1
+ss3_pbmc,NK cells,NCR1
+ss3_pbmc,NK cells,KLRB1
+ss3_pbmc,NK cells,KLRC2
+ss3_pbmc,NK cells,CD7
+ss3_pbmc,NK cells,SPON2
+ss3_pbmc,NK cells,CD247
+ss3_pbmc,NK cells,FGFBP2
+ss3_pbmc,NK cells,XCL1
+ss3_pbmc,NK cells,B3GAT1
+ss3_pbmc,NK cells,KLRK1
+ss3_pbmc,NK cells,NCR3
+ss3_pbmc,NK cells,CD160
+ss3_pbmc,Plasma cells,SDC1
+ss3_pbmc,Plasma cells,IGKC
+ss3_pbmc,Plasma cells,IGHA1
+ss3_pbmc,Plasma cells,TENT5C
+ss3_pbmc,Plasma cells,TNFRSF17
+ss3_pbmc,Plasma cells,CAV1
+ss3_pbmc,Plasma cells,ELL2
+ss3_pbmc,Plasma cells,IGHA2
+ss3_pbmc,Plasma cells,IGHG1
+ss3_pbmc,Plasma cells,ISL2
+ss3_pbmc,Plasma cells,MIXL1
+ss3_pbmc,Plasma cells,PIK3CD-AS2
+ss3_pbmc,Plasma cells,TNFRSF13B
+ss3_pbmc,Plasma cells,ABCB9
+ss3_pbmc,Plasma cells,ALDH1L2
+ss3_pbmc,Plasma cells,B4GALT2
+ss3_pbmc,Plasma cells,BHLHA15
+ss3_pbmc,Plasma cells,BIK
+ss3_pbmc,Plasma cells,BMP8B
+ss3_pbmc,Plasma cells,CHODL
+ss3_pbmc,plasmacytoid DC,IL3RA
+ss3_pbmc,plasmacytoid DC,CLEC4C
+ss3_pbmc,plasmacytoid DC,LILRA4
+ss3_pbmc,plasmacytoid DC,NRP1
+ss3_pbmc,plasmacytoid DC,TCF4
+ss3_pbmc,plasmacytoid DC,ITM2C
+ss3_pbmc,plasmacytoid DC,SERPINF1
+ss3_pbmc,plasmacytoid DC,EPHB1
+ss3_pbmc,plasmacytoid DC,IRF7
+ss3_pbmc,plasmacytoid DC,MAP1A
+ss3_pbmc,plasmacytoid DC,MYBL2
+ss3_pbmc,plasmacytoid DC,PHEX
+ss3_pbmc,plasmacytoid DC,PTCRA
+ss3_pbmc,plasmacytoid DC,SCAMP5
+ss3_pbmc,plasmacytoid DC,SMPD3
+ss3_pbmc,plasmacytoid DC,TNFRSF21
+ss3_pbmc,plasmacytoid DC,TPM2
+ss3_pbmc,plasmacytoid DC,ZFAT
+ss3_pbmc,plasmacytoid DC,CIB2
+ss3_pbmc,plasmacytoid DC,CUX2
+lawlor,Acinar,PRSS1
+lawlor,Acinar,CPA1
+lawlor,Acinar,REG1A
+lawlor,Acinar,CTRB1
+lawlor,Acinar,CEL
+lawlor,Acinar,CELA3A
+lawlor,Acinar,CTRB2
+lawlor,Acinar,CTRC
+lawlor,Acinar,SPINK1
+lawlor,Acinar,AQP8
+lawlor,Acinar,CELA2A
+lawlor,Acinar,CELA3B
+lawlor,Acinar,CLPS
+lawlor,Acinar,CPA2
+lawlor,Acinar,DPEP1
+lawlor,Acinar,ERP27
+lawlor,Acinar,GP2
+lawlor,Acinar,PLA2G1B
+lawlor,Acinar,PTF1A
+lawlor,Acinar,REG3A
+lawlor,Alpha,GCG
+lawlor,Alpha,ARX
+lawlor,Alpha,IRX2
+lawlor,Alpha,TTR
+lawlor,Alpha,LOXL4
+lawlor,Alpha,PLCE1
+lawlor,Alpha,FXYD5
+lawlor,Alpha,HMGB3
+lawlor,Alpha,CAMK2G
+lawlor,Alpha,DPP4
+lawlor,Alpha,ELL2
+lawlor,Alpha,FAP
+lawlor,Alpha,FSTL5
+lawlor,Alpha,GADD45G
+lawlor,Alpha,GLS
+lawlor,Alpha,GRIA3
+lawlor,Alpha,HIGD1A
+lawlor,Alpha,KLHL41
+lawlor,Alpha,LRATD1
+lawlor,Alpha,MRC1
+lawlor,Beta,INS
+lawlor,Beta,PDX1
+lawlor,Beta,MAFA
+lawlor,Beta,NKX6-1
+lawlor,Beta,IAPP
+lawlor,Beta,SLC30A8
+lawlor,Beta,ADCYAP1
+lawlor,Beta,NPTX2
+lawlor,Beta,SYT13
+lawlor,Beta,PFKFB2
+lawlor,Beta,BMP5
+lawlor,Beta,CDKN1C
+lawlor,Beta,ROBO2
+lawlor,Beta,SIX3
+lawlor,Beta,TFCP2L1
+lawlor,Beta,TGFBR3
+lawlor,Beta,CAPN13
+lawlor,Beta,CIROZ
+lawlor,Beta,CYP2U1
+lawlor,Beta,CYYR1
+lawlor,Delta,SST
+lawlor,Delta,LEPR
+lawlor,Delta,HHEX
+lawlor,Delta,PRG4
+lawlor,Delta,BCHE
+lawlor,Delta,ERBB4
+lawlor,Delta,FRZB
+lawlor,Delta,LCORL
+lawlor,Delta,PDLIM4
+lawlor,Delta,POU3F1
+lawlor,Delta,PSIP1
+lawlor,Delta,RGS2
+lawlor,Ductal,KRT19
+lawlor,Ductal,CFTR
+lawlor,Ductal,SOX9
+lawlor,Ductal,KRT7
+lawlor,Ductal,ANXA4
+lawlor,Ductal,HNF1B
+lawlor,Ductal,PROM1
+lawlor,Ductal,SLC4A4
+lawlor,Ductal,ANXA2
+lawlor,Ductal,SPP1
+lawlor,Ductal,ADORA1
+lawlor,Ductal,ANXA9
+lawlor,Ductal,BICC1
+lawlor,Ductal,C6
+lawlor,Ductal,CDX2
+lawlor,Ductal,CEACAM7
+lawlor,Ductal,CITED4
+lawlor,Ductal,CLCNKB
+lawlor,Ductal,ELF3
+lawlor,Ductal,FUT3
+lawlor,Gamma/PP,PPY
+lawlor,Gamma/PP,AQP3
+lawlor,Gamma/PP,PTGFR
+lawlor,Gamma/PP,SERTM1
+lawlor,Gamma/PP,CARTPT
+lawlor,Gamma/PP,CHN2
+lawlor,Gamma/PP,ENTPD2
+lawlor,Gamma/PP,KCNH6
+lawlor,Gamma/PP,SLC6A4
+lawlor,Gamma/PP,SLITRK6
+lawlor,Gamma/PP,THSD7A
+lawlor,Stellate,COL1A1
+lawlor,Stellate,COL1A2
+lawlor,Stellate,COL6A2
+lawlor,Stellate,PDGFRB
+lawlor,Stellate,RGS5
+dominguez_conde,CD16+ NK cells,NCAM1
+dominguez_conde,CD16+ NK cells,NKG7
+dominguez_conde,CD16+ NK cells,GNLY
+dominguez_conde,CD16+ NK cells,KLRF1
+dominguez_conde,CD16+ NK cells,KLRD1
+dominguez_conde,CD16+ NK cells,KLRC1
+dominguez_conde,CD16+ NK cells,GZMB
+dominguez_conde,CD16+ NK cells,NCR1
+dominguez_conde,CD16+ NK cells,PRF1
+dominguez_conde,CD16+ NK cells,KLRB1
+dominguez_conde,CD16+ NK cells,KLRC2
+dominguez_conde,CD16+ NK cells,CD7
+dominguez_conde,CD16+ NK cells,SPON2
+dominguez_conde,CD16+ NK cells,CD247
+dominguez_conde,CD16+ NK cells,FGFBP2
+dominguez_conde,CD16+ NK cells,B3GAT1
+dominguez_conde,CD16+ NK cells,GZMA
+dominguez_conde,CD16+ NK cells,NCR3
+dominguez_conde,CD16+ NK cells,XCL1
+dominguez_conde,CD16+ NK cells,CD160
+dominguez_conde,Classical monocytes,CD14
+dominguez_conde,Classical monocytes,S100A12
+dominguez_conde,Classical monocytes,S100A9
+dominguez_conde,Classical monocytes,VCAN
+dominguez_conde,Classical monocytes,CXCL8
+dominguez_conde,Classical monocytes,CYP1B1
+dominguez_conde,Classical monocytes,ANPEP
+dominguez_conde,Classical monocytes,APLP2
+dominguez_conde,Classical monocytes,ASGR1
+dominguez_conde,Classical monocytes,ASGR2
+dominguez_conde,Classical monocytes,BLVRB
+dominguez_conde,Classical monocytes,BST1
+dominguez_conde,Classical monocytes,CCR1
+dominguez_conde,Classical monocytes,CD163
+dominguez_conde,Classical monocytes,CD93
+dominguez_conde,Classical monocytes,CLEC4D
+dominguez_conde,Classical monocytes,CLEC4E
+dominguez_conde,Classical monocytes,CST3
+dominguez_conde,Classical monocytes,CTSS
+dominguez_conde,Classical monocytes,CXCL1
+dominguez_conde,Non-classical monocytes,CDKN1C
+dominguez_conde,Non-classical monocytes,HES4
+dominguez_conde,Non-classical monocytes,TCF7L2
+dominguez_conde,Non-classical monocytes,C3
+dominguez_conde,Non-classical monocytes,CTSL
+dominguez_conde,Non-classical monocytes,HMOX1
+dominguez_conde,Non-classical monocytes,KCNMA1
+dominguez_conde,Non-classical monocytes,NR4A1
+dominguez_conde,Non-classical monocytes,PAPSS2
+dominguez_conde,Non-classical monocytes,ZNF703
+dominguez_conde,Non-classical monocytes,ABCC3
+dominguez_conde,Non-classical monocytes,ADGRE1
+dominguez_conde,Non-classical monocytes,ADGRE2
+dominguez_conde,Non-classical monocytes,ARHGAP29
+dominguez_conde,Non-classical monocytes,BATF3
+dominguez_conde,Non-classical monocytes,C1QA
+dominguez_conde,Non-classical monocytes,C1QB
+dominguez_conde,Non-classical monocytes,CAMK1
+dominguez_conde,Non-classical monocytes,CASP5
+dominguez_conde,Non-classical monocytes,CD300C
+dominguez_conde,Regulatory T cells,IL2RA
+dominguez_conde,Regulatory T cells,FOXP3
+dominguez_conde,Regulatory T cells,CTLA4
+dominguez_conde,Regulatory T cells,IKZF2
+dominguez_conde,Regulatory T cells,ENTPD1
+dominguez_conde,Regulatory T cells,RTKN2
+dominguez_conde,Regulatory T cells,CCR4
+dominguez_conde,Regulatory T cells,ICOS
+dominguez_conde,Regulatory T cells,IL10RA
+dominguez_conde,Regulatory T cells,ARID5B
+dominguez_conde,Regulatory T cells,CCR10
+dominguez_conde,Regulatory T cells,FANK1
+dominguez_conde,Regulatory T cells,STAM
+dominguez_conde,Regulatory T cells,TNFRSF4
+dominguez_conde,Regulatory T cells,ACTB
+dominguez_conde,Regulatory T cells,CD70
+dominguez_conde,Regulatory T cells,CD80
+dominguez_conde,Regulatory T cells,CLDND1
+dominguez_conde,Regulatory T cells,CMTM7
+dominguez_conde,Regulatory T cells,ETV7
+dominguez_conde,Tcm/Naive cytotoxic T cells,APBA2
+dominguez_conde,Tcm/Naive cytotoxic T cells,NT5E
+dominguez_conde,Tcm/Naive cytotoxic T cells,CRTAM
+dominguez_conde,Tcm/Naive cytotoxic T cells,S100B
+dominguez_conde,Tcm/Naive cytotoxic T cells,ARMH1
+dominguez_conde,Tcm/Naive cytotoxic T cells,ATP8A2
+dominguez_conde,Tcm/Naive cytotoxic T cells,CD248
+dominguez_conde,Tcm/Naive cytotoxic T cells,CLEC11A
+dominguez_conde,Tcm/Naive cytotoxic T cells,CPA5
+dominguez_conde,Tcm/Naive cytotoxic T cells,GPR155
+dominguez_conde,Tcm/Naive cytotoxic T cells,IGF1R
+dominguez_conde,Tcm/Naive cytotoxic T cells,MEST
+dominguez_conde,Tcm/Naive cytotoxic T cells,MTUS1
+dominguez_conde,Tcm/Naive cytotoxic T cells,NAA16
+dominguez_conde,Tcm/Naive cytotoxic T cells,PHGDH
+dominguez_conde,Tcm/Naive cytotoxic T cells,REG4
+dominguez_conde,Tcm/Naive cytotoxic T cells,RUNX2
+dominguez_conde,Tcm/Naive cytotoxic T cells,SERINC5
+dominguez_conde,Tcm/Naive cytotoxic T cells,A1BG
+dominguez_conde,Tcm/Naive cytotoxic T cells,AKTIP
+dominguez_conde,Tcm/Naive helper T cells,AQP3
+dominguez_conde,Tcm/Naive helper T cells,RPLP0
+dominguez_conde,Tcm/Naive helper T cells,CACHD1
+dominguez_conde,Tcm/Naive helper T cells,CMTM8
+dominguez_conde,Tcm/Naive helper T cells,GPC2
+dominguez_conde,Tcm/Naive helper T cells,GSTM3
+dominguez_conde,Tcm/Naive helper T cells,RPL23
+dominguez_conde,Tcm/Naive helper T cells,TCEA3
+dominguez_conde,Tcm/Naive helper T cells,FBLN5
+dominguez_conde,Tcm/Naive helper T cells,SUSD3
+dominguez_conde,Tcm/Naive helper T cells,ACVR1C
+dominguez_conde,Tcm/Naive helper T cells,AGMAT
+dominguez_conde,Tcm/Naive helper T cells,ANKRD55
+dominguez_conde,Tcm/Naive helper T cells,APBB1
+dominguez_conde,Tcm/Naive helper T cells,C14ORF132
+dominguez_conde,Tcm/Naive helper T cells,CELA1
+dominguez_conde,Tcm/Naive helper T cells,CSGALNACT1
+dominguez_conde,Tcm/Naive helper T cells,DACT1
+dominguez_conde,Tcm/Naive helper T cells,EPHB6
+dominguez_conde,Tcm/Naive helper T cells,EPPK1
+dominguez_conde,Tem/Trm cytotoxic T cells,ITGAE
+dominguez_conde,Tem/Trm cytotoxic T cells,ITGA1
+ren,CD16+ NK cells,NCAM1
+ren,CD16+ NK cells,NKG7
+ren,CD16+ NK cells,GNLY
+ren,CD16+ NK cells,KLRF1
+ren,CD16+ NK cells,KLRD1
+ren,CD16+ NK cells,KLRC1
+ren,CD16+ NK cells,GZMB
+ren,CD16+ NK cells,NCR1
+ren,CD16+ NK cells,PRF1
+ren,CD16+ NK cells,KLRB1
+ren,CD16+ NK cells,KLRC2
+ren,CD16+ NK cells,CD7
+ren,CD16+ NK cells,SPON2
+ren,CD16+ NK cells,CD247
+ren,CD16+ NK cells,FGFBP2
+ren,CD16+ NK cells,B3GAT1
+ren,CD16+ NK cells,GZMA
+ren,CD16+ NK cells,NCR3
+ren,CD16+ NK cells,XCL1
+ren,CD16+ NK cells,CD160
+ren,Classical monocytes,CD14
+ren,Classical monocytes,S100A12
+ren,Classical monocytes,S100A9
+ren,Classical monocytes,VCAN
+ren,Classical monocytes,CXCL8
+ren,Classical monocytes,CYP1B1
+ren,Classical monocytes,ANPEP
+ren,Classical monocytes,APLP2
+ren,Classical monocytes,ASGR1
+ren,Classical monocytes,ASGR2
+ren,Classical monocytes,BLVRB
+ren,Classical monocytes,BST1
+ren,Classical monocytes,CCR1
+ren,Classical monocytes,CD163
+ren,Classical monocytes,CD93
+ren,Classical monocytes,CLEC4D
+ren,Classical monocytes,CLEC4E
+ren,Classical monocytes,CST3
+ren,Classical monocytes,CTSS
+ren,Classical monocytes,CXCL1
+ren,DC2,CD1C
+ren,Naive B cells,IGHD
+ren,Naive B cells,CD19
+ren,Naive B cells,TCL1A
+ren,Naive B cells,MS4A1
+ren,Naive B cells,IL4R
+ren,Naive B cells,FCER2
+ren,Naive B cells,CD79A
+ren,Naive B cells,IGHM
+ren,Naive B cells,IGKV14-126
+ren,Naive B cells,BANK1
+ren,Naive B cells,BCL7A
+ren,Naive B cells,CD24
+ren,Naive B cells,PAX5
+ren,Naive B cells,PCDH9
+ren,Naive B cells,PLPP5
+ren,Naive B cells,RALGPS2
+ren,Naive B cells,TCL1B
+ren,Non-classical monocytes,CDKN1C
+ren,Non-classical monocytes,HES4
+ren,Non-classical monocytes,TCF7L2
+ren,Non-classical monocytes,C3
+ren,Non-classical monocytes,CTSL
+ren,Non-classical monocytes,HMOX1
+ren,Non-classical monocytes,KCNMA1
+ren,Non-classical monocytes,NR4A1
+ren,Non-classical monocytes,PAPSS2
+ren,Non-classical monocytes,ZNF703
+ren,Non-classical monocytes,ABCC3
+ren,Non-classical monocytes,ADGRE1
+ren,Non-classical monocytes,ADGRE2
+ren,Non-classical monocytes,ARHGAP29
+ren,Non-classical monocytes,BATF3
+ren,Non-classical monocytes,C1QA
+ren,Non-classical monocytes,C1QB
+ren,Non-classical monocytes,CAMK1
+ren,Non-classical monocytes,CASP5
+ren,Non-classical monocytes,CD300C
+ren,Regulatory T cells,IL2RA
+ren,Regulatory T cells,FOXP3
+ren,Regulatory T cells,CTLA4
+ren,Regulatory T cells,IKZF2
+ren,Regulatory T cells,ENTPD1
+ren,Regulatory T cells,RTKN2
+ren,Regulatory T cells,CCR4
+ren,Regulatory T cells,ICOS
+ren,Regulatory T cells,IL10RA
+ren,Regulatory T cells,ARID5B
+ren,Regulatory T cells,CCR10
+ren,Regulatory T cells,FANK1
+ren,Regulatory T cells,STAM
+ren,Regulatory T cells,TNFRSF4
+ren,Regulatory T cells,ACTB
+ren,Regulatory T cells,CD70
+ren,Regulatory T cells,CD80
+ren,Regulatory T cells,CLDND1
+ren,Regulatory T cells,CMTM7
+ren,Regulatory T cells,ETV7
+ren,Tcm/Naive cytotoxic T cells,APBA2
+ren,Tcm/Naive cytotoxic T cells,NT5E
+ren,Tcm/Naive cytotoxic T cells,CRTAM
+ren,Tcm/Naive cytotoxic T cells,S100B
+ren,Tcm/Naive cytotoxic T cells,ARMH1
+ren,Tcm/Naive cytotoxic T cells,ATP8A2
+ren,Tcm/Naive cytotoxic T cells,CD248
+ren,Tcm/Naive cytotoxic T cells,CLEC11A
+ren,Tcm/Naive cytotoxic T cells,CPA5
+ren,Tcm/Naive cytotoxic T cells,GPR155
+ren,Tcm/Naive cytotoxic T cells,IGF1R
+ren,Tcm/Naive cytotoxic T cells,MEST
+ren,Tcm/Naive cytotoxic T cells,MTUS1
+ren,Tcm/Naive cytotoxic T cells,NAA16
+ren,Tcm/Naive cytotoxic T cells,PHGDH
+ren,Tcm/Naive cytotoxic T cells,REG4
+ren,Tcm/Naive cytotoxic T cells,RUNX2
+ren,Tcm/Naive cytotoxic T cells,SERINC5
+ren,Tcm/Naive cytotoxic T cells,A1BG
+ren,Tcm/Naive cytotoxic T cells,AKTIP
+ren,Tcm/Naive helper T cells,AQP3
+ren,Tcm/Naive helper T cells,RPLP0
+ren,Tcm/Naive helper T cells,CACHD1
+ren,Tcm/Naive helper T cells,CMTM8
+ren,Tcm/Naive helper T cells,GPC2
+ren,Tcm/Naive helper T cells,GSTM3
+ren,Tcm/Naive helper T cells,RPL23
+ren,Tcm/Naive helper T cells,TCEA3
+ren,Tcm/Naive helper T cells,FBLN5
+ren,Tcm/Naive helper T cells,SUSD3
+ren,Tcm/Naive helper T cells,ACVR1C
+ren,Tcm/Naive helper T cells,AGMAT
+ren,Tcm/Naive helper T cells,ANKRD55
+ren,Tcm/Naive helper T cells,APBB1
+ren,Tcm/Naive helper T cells,C14ORF132
+ren,Tcm/Naive helper T cells,CELA1
+ren,Tcm/Naive helper T cells,CSGALNACT1
+ren,Tcm/Naive helper T cells,DACT1
+ren,Tcm/Naive helper T cells,EPHB6
+ren,Tcm/Naive helper T cells,EPPK1
+ren,Tem/Trm cytotoxic T cells,ITGAE
+ren,Tem/Trm cytotoxic T cells,ITGA1
+stephenson,CD16+ NK cells,NCAM1
+stephenson,CD16+ NK cells,NKG7
+stephenson,CD16+ NK cells,GNLY
+stephenson,CD16+ NK cells,KLRF1
+stephenson,CD16+ NK cells,KLRD1
+stephenson,CD16+ NK cells,KLRC1
+stephenson,CD16+ NK cells,GZMB
+stephenson,CD16+ NK cells,NCR1
+stephenson,CD16+ NK cells,PRF1
+stephenson,CD16+ NK cells,KLRB1
+stephenson,CD16+ NK cells,KLRC2
+stephenson,CD16+ NK cells,CD7
+stephenson,CD16+ NK cells,SPON2
+stephenson,CD16+ NK cells,CD247
+stephenson,CD16+ NK cells,FGFBP2
+stephenson,CD16+ NK cells,B3GAT1
+stephenson,CD16+ NK cells,GZMA
+stephenson,CD16+ NK cells,NCR3
+stephenson,CD16+ NK cells,XCL1
+stephenson,CD16+ NK cells,CD160
+stephenson,Classical monocytes,CD14
+stephenson,Classical monocytes,S100A12
+stephenson,Classical monocytes,S100A9
+stephenson,Classical monocytes,VCAN
+stephenson,Classical monocytes,CXCL8
+stephenson,Classical monocytes,CYP1B1
+stephenson,Classical monocytes,ANPEP
+stephenson,Classical monocytes,APLP2
+stephenson,Classical monocytes,ASGR1
+stephenson,Classical monocytes,ASGR2
+stephenson,Classical monocytes,BLVRB
+stephenson,Classical monocytes,BST1
+stephenson,Classical monocytes,CCR1
+stephenson,Classical monocytes,CD163
+stephenson,Classical monocytes,CD93
+stephenson,Classical monocytes,CLEC4D
+stephenson,Classical monocytes,CLEC4E
+stephenson,Classical monocytes,CST3
+stephenson,Classical monocytes,CTSS
+stephenson,Classical monocytes,CXCL1
+stephenson,DC2,CD1C
+stephenson,Megakaryocytes/platelets,PPBP
+stephenson,Megakaryocytes/platelets,ITGA2B
+stephenson,Megakaryocytes/platelets,PF4
+stephenson,Megakaryocytes/platelets,GP9
+stephenson,Megakaryocytes/platelets,ITGB3
+stephenson,Megakaryocytes/platelets,SELP
+stephenson,Megakaryocytes/platelets,TUBB1
+stephenson,Megakaryocytes/platelets,MYL9
+stephenson,Megakaryocytes/platelets,CAVIN2
+stephenson,Megakaryocytes/platelets,GNG11
+stephenson,Megakaryocytes/platelets,SPARC
+stephenson,Memory B cells,CD27
+stephenson,Memory B cells,AIM2
+stephenson,Memory B cells,CR2
+stephenson,Memory B cells,CD22
+stephenson,Memory B cells,CD70
+stephenson,Memory B cells,FCGR2B
+stephenson,Memory B cells,IGHA1
+stephenson,Memory B cells,IGHG1
+stephenson,Memory B cells,JCHAIN
+stephenson,Memory B cells,KLK1
+stephenson,Memory B cells,TEX9
+stephenson,Memory B cells,TNFRSF13B
+stephenson,Memory B cells,ZBTB32
+stephenson,Memory B cells,ALPL
+stephenson,Memory B cells,ARL14
+stephenson,Memory B cells,BACE2
+stephenson,Memory B cells,BHLHE41
+stephenson,Memory B cells,BTNL9
+stephenson,Memory B cells,CD80
+stephenson,Memory B cells,CDK14
+stephenson,Naive B cells,IGHD
+stephenson,Naive B cells,TCL1A
+stephenson,Naive B cells,IL4R
+stephenson,Naive B cells,IGHM
+stephenson,Naive B cells,IGKV14-126
+stephenson,Naive B cells,PLPP5
+stephenson,Naive B cells,TCL1B
+stephenson,Non-classical monocytes,CDKN1C
+stephenson,Non-classical monocytes,HES4
+stephenson,Non-classical monocytes,TCF7L2
+stephenson,Non-classical monocytes,C3
+stephenson,Non-classical monocytes,CTSL
+stephenson,Non-classical monocytes,HMOX1
+stephenson,Non-classical monocytes,KCNMA1
+stephenson,Non-classical monocytes,NR4A1
+stephenson,Non-classical monocytes,PAPSS2
+stephenson,Non-classical monocytes,ZNF703
+stephenson,Non-classical monocytes,ABCC3
+stephenson,Non-classical monocytes,ADGRE1
+stephenson,Non-classical monocytes,ADGRE2
+stephenson,Non-classical monocytes,ARHGAP29
+stephenson,Non-classical monocytes,BATF3
+stephenson,Non-classical monocytes,C1QA
+stephenson,Non-classical monocytes,C1QB
+stephenson,Non-classical monocytes,CAMK1
+stephenson,Non-classical monocytes,CASP5
+stephenson,Non-classical monocytes,CD300C
+stephenson,Tcm/Naive cytotoxic T cells,APBA2
+stephenson,Tcm/Naive cytotoxic T cells,NT5E
+stephenson,Tcm/Naive cytotoxic T cells,CRTAM
+stephenson,Tcm/Naive cytotoxic T cells,S100B
+stephenson,Tcm/Naive cytotoxic T cells,ARMH1
+stephenson,Tcm/Naive cytotoxic T cells,ATP8A2
+stephenson,Tcm/Naive cytotoxic T cells,CD248
+stephenson,Tcm/Naive cytotoxic T cells,CLEC11A
+stephenson,Tcm/Naive cytotoxic T cells,CPA5
+stephenson,Tcm/Naive cytotoxic T cells,GPR155
+stephenson,Tcm/Naive cytotoxic T cells,IGF1R
+stephenson,Tcm/Naive cytotoxic T cells,MEST
+stephenson,Tcm/Naive cytotoxic T cells,MTUS1
+stephenson,Tcm/Naive cytotoxic T cells,NAA16
+stephenson,Tcm/Naive cytotoxic T cells,PHGDH
+stephenson,Tcm/Naive cytotoxic T cells,REG4
+stephenson,Tcm/Naive cytotoxic T cells,RUNX2
+stephenson,Tcm/Naive cytotoxic T cells,SERINC5
+stephenson,Tcm/Naive cytotoxic T cells,A1BG
+stephenson,Tcm/Naive cytotoxic T cells,AKTIP
+stephenson,Tcm/Naive helper T cells,AQP3
+stephenson,Tcm/Naive helper T cells,SUSD3
+stephenson,Tcm/Naive helper T cells,RPLP0
+stephenson,Tcm/Naive helper T cells,CACHD1
+stephenson,Tcm/Naive helper T cells,CMTM8
+stephenson,Tcm/Naive helper T cells,GPC2
+stephenson,Tcm/Naive helper T cells,GSTM3
+stephenson,Tcm/Naive helper T cells,RPL23
+stephenson,Tcm/Naive helper T cells,TCEA3
+stephenson,Tcm/Naive helper T cells,FBLN5
+stephenson,Tcm/Naive helper T cells,ACVR1C
+stephenson,Tcm/Naive helper T cells,AGMAT
+stephenson,Tcm/Naive helper T cells,ANKRD55
+stephenson,Tcm/Naive helper T cells,APBB1
+stephenson,Tcm/Naive helper T cells,C14ORF132
+stephenson,Tcm/Naive helper T cells,CELA1
+stephenson,Tcm/Naive helper T cells,CSGALNACT1
+stephenson,Tcm/Naive helper T cells,DACT1
+stephenson,Tcm/Naive helper T cells,EPHB6
+stephenson,Tcm/Naive helper T cells,EPPK1
+stephenson,Tem/Trm cytotoxic T cells,ITGAE
+stephenson,Tem/Trm cytotoxic T cells,ITGA1
+yoshida,CD16+ NK cells,NCAM1
+yoshida,CD16+ NK cells,NKG7
+yoshida,CD16+ NK cells,GNLY
+yoshida,CD16+ NK cells,KLRF1
+yoshida,CD16+ NK cells,KLRD1
+yoshida,CD16+ NK cells,KLRC1
+yoshida,CD16+ NK cells,GZMB
+yoshida,CD16+ NK cells,NCR1
+yoshida,CD16+ NK cells,PRF1
+yoshida,CD16+ NK cells,KLRB1
+yoshida,CD16+ NK cells,KLRC2
+yoshida,CD16+ NK cells,CD7
+yoshida,CD16+ NK cells,SPON2
+yoshida,CD16+ NK cells,CD247
+yoshida,CD16+ NK cells,FGFBP2
+yoshida,CD16+ NK cells,B3GAT1
+yoshida,CD16+ NK cells,GZMA
+yoshida,CD16+ NK cells,NCR3
+yoshida,CD16+ NK cells,XCL1
+yoshida,CD16+ NK cells,CD160
+yoshida,Classical monocytes,CD14
+yoshida,Classical monocytes,S100A12
+yoshida,Classical monocytes,S100A9
+yoshida,Classical monocytes,VCAN
+yoshida,Classical monocytes,CXCL8
+yoshida,Classical monocytes,CYP1B1
+yoshida,Classical monocytes,ANPEP
+yoshida,Classical monocytes,APLP2
+yoshida,Classical monocytes,ASGR1
+yoshida,Classical monocytes,ASGR2
+yoshida,Classical monocytes,BLVRB
+yoshida,Classical monocytes,BST1
+yoshida,Classical monocytes,CCR1
+yoshida,Classical monocytes,CD163
+yoshida,Classical monocytes,CD93
+yoshida,Classical monocytes,CLEC4D
+yoshida,Classical monocytes,CLEC4E
+yoshida,Classical monocytes,CST3
+yoshida,Classical monocytes,CTSS
+yoshida,Classical monocytes,CXCL1
+yoshida,DC2,CD1C
+yoshida,Megakaryocytes/platelets,PPBP
+yoshida,Megakaryocytes/platelets,ITGA2B
+yoshida,Megakaryocytes/platelets,PF4
+yoshida,Megakaryocytes/platelets,GP9
+yoshida,Megakaryocytes/platelets,ITGB3
+yoshida,Megakaryocytes/platelets,SELP
+yoshida,Megakaryocytes/platelets,TUBB1
+yoshida,Megakaryocytes/platelets,MYL9
+yoshida,Megakaryocytes/platelets,CAVIN2
+yoshida,Megakaryocytes/platelets,GNG11
+yoshida,Megakaryocytes/platelets,SPARC
+yoshida,Memory B cells,CD27
+yoshida,Memory B cells,AIM2
+yoshida,Memory B cells,CR2
+yoshida,Memory B cells,CD22
+yoshida,Memory B cells,FCGR2B
+yoshida,Memory B cells,IGHA1
+yoshida,Memory B cells,IGHG1
+yoshida,Memory B cells,KLK1
+yoshida,Memory B cells,TEX9
+yoshida,Memory B cells,TNFRSF13B
+yoshida,Memory B cells,ZBTB32
+yoshida,Memory B cells,ALPL
+yoshida,Memory B cells,ARL14
+yoshida,Memory B cells,BACE2
+yoshida,Memory B cells,BHLHE41
+yoshida,Memory B cells,BTNL9
+yoshida,Memory B cells,CDK14
+yoshida,Memory B cells,CNR1
+yoshida,Memory B cells,COCH
+yoshida,Memory B cells,COL4A3
+yoshida,Naive B cells,IGHD
+yoshida,Naive B cells,TCL1A
+yoshida,Naive B cells,IL4R
+yoshida,Naive B cells,IGHM
+yoshida,Naive B cells,IGKV14-126
+yoshida,Naive B cells,PLPP5
+yoshida,Naive B cells,TCL1B
+yoshida,Non-classical monocytes,CDKN1C
+yoshida,Non-classical monocytes,HES4
+yoshida,Non-classical monocytes,TCF7L2
+yoshida,Non-classical monocytes,C3
+yoshida,Non-classical monocytes,CTSL
+yoshida,Non-classical monocytes,HMOX1
+yoshida,Non-classical monocytes,KCNMA1
+yoshida,Non-classical monocytes,NR4A1
+yoshida,Non-classical monocytes,PAPSS2
+yoshida,Non-classical monocytes,ZNF703
+yoshida,Non-classical monocytes,ABCC3
+yoshida,Non-classical monocytes,ADGRE1
+yoshida,Non-classical monocytes,ADGRE2
+yoshida,Non-classical monocytes,ARHGAP29
+yoshida,Non-classical monocytes,BATF3
+yoshida,Non-classical monocytes,C1QA
+yoshida,Non-classical monocytes,C1QB
+yoshida,Non-classical monocytes,CAMK1
+yoshida,Non-classical monocytes,CASP5
+yoshida,Non-classical monocytes,CD300C
+yoshida,pDC,IL3RA
+yoshida,pDC,CLEC4C
+yoshida,pDC,LILRA4
+yoshida,pDC,TCF4
+yoshida,pDC,NRP1
+yoshida,pDC,ITM2C
+yoshida,pDC,SERPINF1
+yoshida,pDC,IRF8
+yoshida,pDC,PTCRA
+yoshida,pDC,EPHB1
+yoshida,pDC,IRF7
+yoshida,pDC,LAMP5
+yoshida,pDC,MAP1A
+yoshida,pDC,MYBL2
+yoshida,pDC,PHEX
+yoshida,pDC,SCAMP5
+yoshida,pDC,SCN9A
+yoshida,pDC,SMPD3
+yoshida,pDC,TNFRSF21
+yoshida,pDC,TPM2
+yoshida,Regulatory T cells,IL2RA
+yoshida,Regulatory T cells,FOXP3
+yoshida,Regulatory T cells,CTLA4
+yoshida,Regulatory T cells,IKZF2
+yoshida,Regulatory T cells,ENTPD1
+yoshida,Regulatory T cells,RTKN2
+yoshida,Regulatory T cells,CCR4
+yoshida,Regulatory T cells,ICOS
+yoshida,Regulatory T cells,IL10RA
+yoshida,Regulatory T cells,ARID5B
+yoshida,Regulatory T cells,CCR10
+yoshida,Regulatory T cells,FANK1
+yoshida,Regulatory T cells,STAM
+yoshida,Regulatory T cells,TNFRSF4
+yoshida,Regulatory T cells,ACTB
+yoshida,Regulatory T cells,CLDND1
+yoshida,Regulatory T cells,CMTM7
+yoshida,Regulatory T cells,ETV7
+yoshida,Regulatory T cells,FCMR
+yoshida,Regulatory T cells,GBP2
+yoshida,Tcm/Naive cytotoxic T cells,APBA2
+yoshida,Tcm/Naive cytotoxic T cells,NT5E
+yoshida,Tcm/Naive cytotoxic T cells,CRTAM
+yoshida,Tcm/Naive cytotoxic T cells,S100B
+yoshida,Tcm/Naive cytotoxic T cells,ARMH1
+yoshida,Tcm/Naive cytotoxic T cells,ATP8A2
+yoshida,Tcm/Naive cytotoxic T cells,CD248
+yoshida,Tcm/Naive cytotoxic T cells,CLEC11A
+yoshida,Tcm/Naive cytotoxic T cells,CPA5
+yoshida,Tcm/Naive cytotoxic T cells,GPR155
+yoshida,Tcm/Naive cytotoxic T cells,IGF1R
+yoshida,Tcm/Naive cytotoxic T cells,MEST
+yoshida,Tcm/Naive cytotoxic T cells,MTUS1
+yoshida,Tcm/Naive cytotoxic T cells,NAA16
+yoshida,Tcm/Naive cytotoxic T cells,PHGDH
+yoshida,Tcm/Naive cytotoxic T cells,REG4
+yoshida,Tcm/Naive cytotoxic T cells,SERINC5
+yoshida,Tcm/Naive cytotoxic T cells,AKTIP
+yoshida,Tcm/Naive cytotoxic T cells,ASIC1
+yoshida,Tcm/Naive cytotoxic T cells,CARS1
+yoshida,Tcm/Naive helper T cells,AQP3
+yoshida,Tcm/Naive helper T cells,SUSD3
+yoshida,Tcm/Naive helper T cells,CACHD1
+yoshida,Tcm/Naive helper T cells,CMTM8
+yoshida,Tcm/Naive helper T cells,GPC2
+yoshida,Tcm/Naive helper T cells,GSTM3
+yoshida,Tcm/Naive helper T cells,TCEA3
+yoshida,Tcm/Naive helper T cells,FBLN5
+yoshida,Tcm/Naive helper T cells,ACVR1C
+yoshida,Tcm/Naive helper T cells,AGMAT
+yoshida,Tcm/Naive helper T cells,ANKRD55
+yoshida,Tcm/Naive helper T cells,APBB1
+yoshida,Tcm/Naive helper T cells,C14ORF132
+yoshida,Tcm/Naive helper T cells,CELA1
+yoshida,Tcm/Naive helper T cells,CSGALNACT1
+yoshida,Tcm/Naive helper T cells,DACT1
+yoshida,Tcm/Naive helper T cells,EPHB6
+yoshida,Tcm/Naive helper T cells,EPPK1
+yoshida,Tcm/Naive helper T cells,FBLN7
+yoshida,Tcm/Naive helper T cells,FBXL16
+yoshida,Tem/Trm cytotoxic T cells,ITGAE
+yoshida,Tem/Trm cytotoxic T cells,ITGA1

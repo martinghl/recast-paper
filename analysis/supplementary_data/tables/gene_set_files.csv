@@ -1,0 +1,6 @@
+File,Resource,Version or source,Bytes,SHA-256
+collectri_human.csv,CollecTRI,Zenodo record 8192729; dataset version 2.0,2414371,f4706bde7185746f9263ff83ca2cc3a31078d2bb7580305cf53182fe08757f79
+hallmark_human.csv,MSigDB Hallmark,OmniPath static table msigdb-hallmark.tsv.gz; upstream MSigDB release unspecified,174843,b5c397d070ff8de8ed7877ef1dbef925ac9d0612e2dc98316a2dc846c3a30c2c
+reactome_human.csv,MSigDB Reactome,OmniPath MSigDB annotation resource; collection reactome_pathways; upstream MSigDB release unspecified,13652130,f755a07e1c724d44e61fc6daa9659bc974fa195c73993d2b08658b4d5d5ba3bb
+gobp_human.csv,MSigDB GO Biological Process,OmniPath MSigDB annotation resource; collection go_biological_process; upstream MSigDB release unspecified,52415612,d420ced0db6dddedeca58789a98371225241f79c87d091e58b5a53d248510e6f
+go_genes.txt,Encoder gene background,"28,231 genes; background list used by the ORA analyses",222628,0a9aeacf7fc19399426273d8cfab8683253ec56b51be556d42edd115f125b8ca

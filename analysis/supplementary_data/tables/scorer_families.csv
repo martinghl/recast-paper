@@ -1,0 +1,20 @@
+Method,Family
+RECAST,Attribution weighted
+Reference-free attribution,Attribution weighted
+UCell,Rank based
+AUCell,Rank based
+singscore,Rank based
+JASMINE (LH),Rank based
+JASMINE (OR),Rank based
+ssGSEA,Rank based
+GSVA,Rank based
+ANS,Control-gene based
+Seurat,Control-gene based
+Seurat (AG),Control-gene based
+Seurat (LVG),Control-gene based
+Scanpy,Control-gene based
+Mean expr.,Other label-free
+SCSE,Other label-free
+z-score,Other label-free
+VAM,Other label-free
+decoupleR ULM,Other label-free

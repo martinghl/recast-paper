@@ -1,0 +1,536 @@
+mode,lineage,target,recall20,jac_vs_default
+mean_lognorm,tf_b_ren,Naive B cells,0.3,1.0
+ref_cpm,tf_b_ren,Naive B cells,0.3,0.7391304347826086
+median_lognorm,tf_b_ren,Naive B cells,0.35,0.42857142857142855
+global_cpm,tf_b_ren,Naive B cells,0.4,0.6
+zero,tf_b_ren,Naive B cells,0.4,0.3793103448275862
+mean_lognorm,tf_cd4_ren,Regulatory T cells,0.45,1.0
+ref_cpm,tf_cd4_ren,Regulatory T cells,0.45,0.6666666666666666
+median_lognorm,tf_cd4_ren,Regulatory T cells,0.05,0.17647058823529413
+global_cpm,tf_cd4_ren,Regulatory T cells,0.65,0.42857142857142855
+zero,tf_cd4_ren,Regulatory T cells,0.3,0.3333333333333333
+mean_lognorm,tf_cd4_ren,Tcm/Naive helper T cells,0.35,1.0
+ref_cpm,tf_cd4_ren,Tcm/Naive helper T cells,0.3,0.7391304347826086
+median_lognorm,tf_cd4_ren,Tcm/Naive helper T cells,0.25,0.25
+global_cpm,tf_cd4_ren,Tcm/Naive helper T cells,0.4,0.25
+zero,tf_cd4_ren,Tcm/Naive helper T cells,0.15,0.14285714285714285
+mean_lognorm,tf_cd4_ren,Tem/Effector helper T cells,0.0,1.0
+ref_cpm,tf_cd4_ren,Tem/Effector helper T cells,0.08333333333333333,0.6666666666666666
+median_lognorm,tf_cd4_ren,Tem/Effector helper T cells,0.0,0.3333333333333333
+global_cpm,tf_cd4_ren,Tem/Effector helper T cells,0.08333333333333333,0.14285714285714285
+zero,tf_cd4_ren,Tem/Effector helper T cells,0.0,0.25
+mean_lognorm,tf_cd4_ren,Tem/Temra helper T cells,0.1,1.0
+ref_cpm,tf_cd4_ren,Tem/Temra helper T cells,0.1,0.8181818181818182
+median_lognorm,tf_cd4_ren,Tem/Temra helper T cells,0.15,0.8181818181818182
+global_cpm,tf_cd4_ren,Tem/Temra helper T cells,0.15,0.48148148148148145
+zero,tf_cd4_ren,Tem/Temra helper T cells,0.1,0.7391304347826086
+mean_lognorm,tf_cd8_ren,MAIT cells,0.75,1.0
+ref_cpm,tf_cd8_ren,MAIT cells,0.75,0.8181818181818182
+median_lognorm,tf_cd8_ren,MAIT cells,0.5,0.2903225806451613
+global_cpm,tf_cd8_ren,MAIT cells,0.75,0.48148148148148145
+zero,tf_cd8_ren,MAIT cells,0.5,0.3793103448275862
+mean_lognorm,tf_cd8_ren,Tcm/Naive cytotoxic T cells,0.35,1.0
+ref_cpm,tf_cd8_ren,Tcm/Naive cytotoxic T cells,0.4,0.7391304347826086
+median_lognorm,tf_cd8_ren,Tcm/Naive cytotoxic T cells,0.45,0.5384615384615384
+global_cpm,tf_cd8_ren,Tcm/Naive cytotoxic T cells,0.55,0.3793103448275862
+zero,tf_cd8_ren,Tcm/Naive cytotoxic T cells,0.4,0.3333333333333333
+mean_lognorm,tf_cd8_ren,Tem/Temra cytotoxic T cells,0.2,1.0
+ref_cpm,tf_cd8_ren,Tem/Temra cytotoxic T cells,0.2,0.6
+median_lognorm,tf_cd8_ren,Tem/Temra cytotoxic T cells,0.2,0.48148148148148145
+global_cpm,tf_cd8_ren,Tem/Temra cytotoxic T cells,0.25,0.5384615384615384
+zero,tf_cd8_ren,Tem/Temra cytotoxic T cells,0.25,0.42857142857142855
+mean_lognorm,tf_cd8_ren,Tem/Trm cytotoxic T cells,0.0,1.0
+ref_cpm,tf_cd8_ren,Tem/Trm cytotoxic T cells,0.0,0.8181818181818182
+median_lognorm,tf_cd8_ren,Tem/Trm cytotoxic T cells,0.0,0.1111111111111111
+global_cpm,tf_cd8_ren,Tem/Trm cytotoxic T cells,0.09090909090909091,0.08108108108108109
+zero,tf_cd8_ren,Tem/Trm cytotoxic T cells,0.0,0.1111111111111111
+mean_lognorm,tf_cd8_ren,gdT,0.4375,1.0
+ref_cpm,tf_cd8_ren,gdT,0.4375,0.5384615384615384
+median_lognorm,tf_cd8_ren,gdT,0.375,0.48148148148148145
+global_cpm,tf_cd8_ren,gdT,0.4375,0.6
+zero,tf_cd8_ren,gdT,0.375,0.5384615384615384
+mean_lognorm,tf_mono_ren,Classical monocytes,0.35,1.0
+ref_cpm,tf_mono_ren,Classical monocytes,0.3,0.6666666666666666
+median_lognorm,tf_mono_ren,Classical monocytes,0.35,0.6666666666666666
+global_cpm,tf_mono_ren,Classical monocytes,0.4,0.48148148148148145
+zero,tf_mono_ren,Classical monocytes,0.3,0.3333333333333333
+mean_lognorm,tf_mono_ren,Non-classical monocytes,0.5555555555555556,1.0
+ref_cpm,tf_mono_ren,Non-classical monocytes,0.5555555555555556,0.6666666666666666
+median_lognorm,tf_mono_ren,Non-classical monocytes,0.5555555555555556,0.6
+global_cpm,tf_mono_ren,Non-classical monocytes,0.5555555555555556,0.5384615384615384
+zero,tf_mono_ren,Non-classical monocytes,0.3333333333333333,0.3793103448275862
+mean_lognorm,fs_asc_zhao,cycling ASC,0.2,1.0
+ref_cpm,fs_asc_zhao,cycling ASC,0.0,0.3793103448275862
+median_lognorm,fs_asc_zhao,cycling ASC,0.2,0.42857142857142855
+global_cpm,fs_asc_zhao,cycling ASC,0.2,0.42857142857142855
+zero,fs_asc_zhao,cycling ASC,0.2,0.25
+mean_lognorm,fs_asc_zhao,noncycling ASC,0.35,1.0
+ref_cpm,fs_asc_zhao,noncycling ASC,0.35,0.48148148148148145
+median_lognorm,fs_asc_zhao,noncycling ASC,0.4,0.6666666666666666
+global_cpm,fs_asc_zhao,noncycling ASC,0.25,0.48148148148148145
+zero,fs_asc_zhao,noncycling ASC,0.3,0.7391304347826086
+mean_lognorm,fs_nk_zhao,CX3CR1+ NK,0.3076923076923077,1.0
+ref_cpm,fs_nk_zhao,CX3CR1+ NK,0.3076923076923077,0.6666666666666666
+median_lognorm,fs_nk_zhao,CX3CR1+ NK,0.38461538461538464,0.5384615384615384
+global_cpm,fs_nk_zhao,CX3CR1+ NK,0.15384615384615385,0.2903225806451613
+zero,fs_nk_zhao,CX3CR1+ NK,0.15384615384615385,0.3793103448275862
+mean_lognorm,e_cd4_aida,Regulatory T cells,0.45,1.0
+ref_cpm,e_cd4_aida,Regulatory T cells,0.45,0.7391304347826086
+median_lognorm,e_cd4_aida,Regulatory T cells,0.15,0.17647058823529413
+global_cpm,e_cd4_aida,Regulatory T cells,0.55,0.7391304347826086
+zero,e_cd4_aida,Regulatory T cells,0.4,0.3333333333333333
+mean_lognorm,e_cd4_aida,Tcm/Naive helper T cells,0.45,1.0
+ref_cpm,e_cd4_aida,Tcm/Naive helper T cells,0.5,0.7391304347826086
+median_lognorm,e_cd4_aida,Tcm/Naive helper T cells,0.3,0.2903225806451613
+global_cpm,e_cd4_aida,Tcm/Naive helper T cells,0.35,0.48148148148148145
+zero,e_cd4_aida,Tcm/Naive helper T cells,0.25,0.21212121212121213
+mean_lognorm,e_cd4_aida,Tem/Effector helper T cells,0.16666666666666666,1.0
+ref_cpm,e_cd4_aida,Tem/Effector helper T cells,0.16666666666666666,0.6666666666666666
+median_lognorm,e_cd4_aida,Tem/Effector helper T cells,0.08333333333333333,0.2903225806451613
+global_cpm,e_cd4_aida,Tem/Effector helper T cells,0.16666666666666666,0.3333333333333333
+zero,e_cd4_aida,Tem/Effector helper T cells,0.08333333333333333,0.25
+mean_lognorm,e_cd4_aida,Tem/Temra helper T cells,0.15,1.0
+ref_cpm,e_cd4_aida,Tem/Temra helper T cells,0.1,0.8181818181818182
+median_lognorm,e_cd4_aida,Tem/Temra helper T cells,0.15,0.8181818181818182
+global_cpm,e_cd4_aida,Tem/Temra helper T cells,0.2,0.6
+zero,e_cd4_aida,Tem/Temra helper T cells,0.1,0.7391304347826086
+mean_lognorm,e_mono_aida,Classical monocytes,0.4,1.0
+ref_cpm,e_mono_aida,Classical monocytes,0.35,0.7391304347826086
+median_lognorm,e_mono_aida,Classical monocytes,0.4,0.8181818181818182
+global_cpm,e_mono_aida,Classical monocytes,0.35,0.48148148148148145
+zero,e_mono_aida,Classical monocytes,0.35,0.48148148148148145
+mean_lognorm,e_mono_aida,Non-classical monocytes,0.5555555555555556,1.0
+ref_cpm,e_mono_aida,Non-classical monocytes,0.5555555555555556,0.9047619047619048
+median_lognorm,e_mono_aida,Non-classical monocytes,0.5555555555555556,0.7391304347826086
+global_cpm,e_mono_aida,Non-classical monocytes,0.5555555555555556,0.48148148148148145
+zero,e_mono_aida,Non-classical monocytes,0.4444444444444444,0.3333333333333333
+mean_lognorm,e_b_hiha,Memory B cells,0.3,1.0
+ref_cpm,e_b_hiha,Memory B cells,0.35,0.8181818181818182
+median_lognorm,e_b_hiha,Memory B cells,0.1,0.21212121212121213
+global_cpm,e_b_hiha,Memory B cells,0.1,0.2903225806451613
+zero,e_b_hiha,Memory B cells,0.25,0.2903225806451613
+mean_lognorm,e_b_hiha,Naive B cells,0.45,1.0
+ref_cpm,e_b_hiha,Naive B cells,0.45,0.8181818181818182
+median_lognorm,e_b_hiha,Naive B cells,0.4,0.3793103448275862
+global_cpm,e_b_hiha,Naive B cells,0.4,0.5384615384615384
+zero,e_b_hiha,Naive B cells,0.35,0.3793103448275862
+mean_lognorm,e_cd8_hiha,MAIT cells,0.75,1.0
+ref_cpm,e_cd8_hiha,MAIT cells,0.75,0.6666666666666666
+median_lognorm,e_cd8_hiha,MAIT cells,0.75,0.48148148148148145
+global_cpm,e_cd8_hiha,MAIT cells,0.75,0.42857142857142855
+zero,e_cd8_hiha,MAIT cells,0.5,0.42857142857142855
+mean_lognorm,e_cd8_hiha,Tcm/Naive cytotoxic T cells,0.45,1.0
+ref_cpm,e_cd8_hiha,Tcm/Naive cytotoxic T cells,0.4,0.7391304347826086
+median_lognorm,e_cd8_hiha,Tcm/Naive cytotoxic T cells,0.4,0.48148148148148145
+global_cpm,e_cd8_hiha,Tcm/Naive cytotoxic T cells,0.55,0.48148148148148145
+zero,e_cd8_hiha,Tcm/Naive cytotoxic T cells,0.4,0.25
+mean_lognorm,e_cd8_hiha,Tem/Temra cytotoxic T cells,0.1,1.0
+ref_cpm,e_cd8_hiha,Tem/Temra cytotoxic T cells,0.1,0.6666666666666666
+median_lognorm,e_cd8_hiha,Tem/Temra cytotoxic T cells,0.0,0.3793103448275862
+global_cpm,e_cd8_hiha,Tem/Temra cytotoxic T cells,0.15,0.3793103448275862
+zero,e_cd8_hiha,Tem/Temra cytotoxic T cells,0.3,0.48148148148148145
+mean_lognorm,e_cd8_hiha,gdT,0.4375,1.0
+ref_cpm,e_cd8_hiha,gdT,0.3125,0.7391304347826086
+median_lognorm,e_cd8_hiha,gdT,0.3125,0.42857142857142855
+global_cpm,e_cd8_hiha,gdT,0.3125,0.5384615384615384
+zero,e_cd8_hiha,gdT,0.3125,0.48148148148148145
+mean_lognorm,e_nk_hiha,NK,0.4166666666666667,1.0
+ref_cpm,e_nk_hiha,NK,0.4166666666666667,0.7391304347826086
+median_lognorm,e_nk_hiha,NK,0.3333333333333333,0.48148148148148145
+global_cpm,e_nk_hiha,NK,0.6666666666666666,0.48148148148148145
+zero,e_nk_hiha,NK,0.5833333333333334,0.48148148148148145
+mean_lognorm,e_nk_hiha,NK_CD56bright,0.7,1.0
+ref_cpm,e_nk_hiha,NK_CD56bright,0.7,0.8181818181818182
+median_lognorm,e_nk_hiha,NK_CD56bright,0.7,0.6
+global_cpm,e_nk_hiha,NK_CD56bright,0.5,0.3793103448275862
+zero,e_nk_hiha,NK_CD56bright,0.6,0.2903225806451613
+mean_lognorm,e_asc_wells,cycling ASC,0.2,1.0
+ref_cpm,e_asc_wells,cycling ASC,0.2,0.3793103448275862
+median_lognorm,e_asc_wells,cycling ASC,0.2,0.42857142857142855
+global_cpm,e_asc_wells,cycling ASC,0.0,0.25
+zero,e_asc_wells,cycling ASC,0.0,0.2903225806451613
+mean_lognorm,e_asc_wells,noncycling ASC,0.25,1.0
+ref_cpm,e_asc_wells,noncycling ASC,0.25,0.42857142857142855
+median_lognorm,e_asc_wells,noncycling ASC,0.2,0.3793103448275862
+global_cpm,e_asc_wells,noncycling ASC,0.3,0.1111111111111111
+zero,e_asc_wells,noncycling ASC,0.15,0.1111111111111111
+mean_lognorm,fs37_lung_rustam,AT1,0.6,1.0
+ref_cpm,fs37_lung_rustam,AT1,0.2,0.8181818181818182
+median_lognorm,fs37_lung_rustam,AT1,0.6,0.6666666666666666
+global_cpm,fs37_lung_rustam,AT1,0.4,0.7391304347826086
+zero,fs37_lung_rustam,AT1,0.6,0.6
+mean_lognorm,fs37_lung_rustam,AT2,0.8571428571428571,1.0
+ref_cpm,fs37_lung_rustam,AT2,0.8571428571428571,0.6666666666666666
+median_lognorm,fs37_lung_rustam,AT2,0.8571428571428571,0.6
+global_cpm,fs37_lung_rustam,AT2,0.8571428571428571,0.6666666666666666
+zero,fs37_lung_rustam,AT2,0.8571428571428571,0.6666666666666666
+mean_lognorm,fs37_lung_rustam,basal,0.35,1.0
+ref_cpm,fs37_lung_rustam,basal,0.35,0.48148148148148145
+median_lognorm,fs37_lung_rustam,basal,0.25,0.42857142857142855
+global_cpm,fs37_lung_rustam,basal,0.4,0.6666666666666666
+zero,fs37_lung_rustam,basal,0.25,0.3793103448275862
+mean_lognorm,fs37_lung_rustam,ciliated,0.25,1.0
+ref_cpm,fs37_lung_rustam,ciliated,0.25,0.7391304347826086
+median_lognorm,fs37_lung_rustam,ciliated,0.25,0.5384615384615384
+global_cpm,fs37_lung_rustam,ciliated,0.2,0.7391304347826086
+zero,fs37_lung_rustam,ciliated,0.25,0.6
+mean_lognorm,fs37_lung_rustam,club,0.45454545454545453,1.0
+ref_cpm,fs37_lung_rustam,club,0.36363636363636365,0.6666666666666666
+median_lognorm,fs37_lung_rustam,club,0.45454545454545453,0.6
+global_cpm,fs37_lung_rustam,club,0.18181818181818182,0.3793103448275862
+zero,fs37_lung_rustam,club,0.45454545454545453,0.6
+mean_lognorm,fs37_lung_rustam,ionocyte,0.55,1.0
+ref_cpm,fs37_lung_rustam,ionocyte,0.6,0.6666666666666666
+median_lognorm,fs37_lung_rustam,ionocyte,0.4,0.6
+global_cpm,fs37_lung_rustam,ionocyte,0.6,0.6666666666666666
+zero,fs37_lung_rustam,ionocyte,0.45,0.5384615384615384
+mean_lognorm,e_lung_cellref,AT1,0.4,1.0
+ref_cpm,e_lung_cellref,AT1,0.4,0.8181818181818182
+median_lognorm,e_lung_cellref,AT1,0.8,0.5384615384615384
+global_cpm,e_lung_cellref,AT1,0.6,0.8181818181818182
+zero,e_lung_cellref,AT1,0.4,0.5384615384615384
+mean_lognorm,e_lung_cellref,AT2,0.7142857142857143,1.0
+ref_cpm,e_lung_cellref,AT2,0.7142857142857143,0.8181818181818182
+median_lognorm,e_lung_cellref,AT2,0.8571428571428571,0.6666666666666666
+global_cpm,e_lung_cellref,AT2,0.5714285714285714,0.48148148148148145
+zero,e_lung_cellref,AT2,0.7142857142857143,0.6
+mean_lognorm,e_lung_cellref,basal,0.35,1.0
+ref_cpm,e_lung_cellref,basal,0.35,0.7391304347826086
+median_lognorm,e_lung_cellref,basal,0.35,0.48148148148148145
+global_cpm,e_lung_cellref,basal,0.45,0.6
+zero,e_lung_cellref,basal,0.25,0.5384615384615384
+mean_lognorm,e_lung_cellref,ciliated,0.35,1.0
+ref_cpm,e_lung_cellref,ciliated,0.35,0.9047619047619048
+median_lognorm,e_lung_cellref,ciliated,0.35,0.8181818181818182
+global_cpm,e_lung_cellref,ciliated,0.4,0.7391304347826086
+zero,e_lung_cellref,ciliated,0.4,0.7391304347826086
+mean_lognorm,e_lung_cellref,club,0.7272727272727273,1.0
+ref_cpm,e_lung_cellref,club,0.7272727272727273,0.5384615384615384
+median_lognorm,e_lung_cellref,club,0.6363636363636364,0.8181818181818182
+global_cpm,e_lung_cellref,club,0.45454545454545453,0.48148148148148145
+zero,e_lung_cellref,club,0.5454545454545454,0.5384615384615384
+mean_lognorm,e_lung_hlca,AT1,0.6,1.0
+ref_cpm,e_lung_hlca,AT1,0.4,0.7391304347826086
+median_lognorm,e_lung_hlca,AT1,0.6,0.7391304347826086
+global_cpm,e_lung_hlca,AT1,0.4,0.7391304347826086
+zero,e_lung_hlca,AT1,0.6,0.7391304347826086
+mean_lognorm,e_lung_hlca,AT2,0.7142857142857143,1.0
+ref_cpm,e_lung_hlca,AT2,0.7142857142857143,0.6666666666666666
+median_lognorm,e_lung_hlca,AT2,0.7142857142857143,0.9047619047619048
+global_cpm,e_lung_hlca,AT2,0.7142857142857143,0.6666666666666666
+zero,e_lung_hlca,AT2,0.7142857142857143,0.6
+mean_lognorm,e_lung_hlca,basal,0.25,1.0
+ref_cpm,e_lung_hlca,basal,0.35,0.48148148148148145
+median_lognorm,e_lung_hlca,basal,0.25,0.3793103448275862
+global_cpm,e_lung_hlca,basal,0.1,0.25
+zero,e_lung_hlca,basal,0.2,0.5384615384615384
+mean_lognorm,e_lung_hlca,ciliated,0.35,1.0
+ref_cpm,e_lung_hlca,ciliated,0.25,0.6666666666666666
+median_lognorm,e_lung_hlca,ciliated,0.25,0.7391304347826086
+global_cpm,e_lung_hlca,ciliated,0.3,0.6
+zero,e_lung_hlca,ciliated,0.25,0.6
+mean_lognorm,e_lung_hlca,club,0.18181818181818182,1.0
+ref_cpm,e_lung_hlca,club,0.36363636363636365,0.3333333333333333
+median_lognorm,e_lung_hlca,club,0.0,0.5384615384615384
+global_cpm,e_lung_hlca,club,0.09090909090909091,0.3333333333333333
+zero,e_lung_hlca,club,0.18181818181818182,0.6
+mean_lognorm,e_lung_hlca,ionocyte,0.55,1.0
+ref_cpm,e_lung_hlca,ionocyte,0.65,0.8181818181818182
+median_lognorm,e_lung_hlca,ionocyte,0.5,0.6666666666666666
+global_cpm,e_lung_hlca,ionocyte,0.55,0.9047619047619048
+zero,e_lung_hlca,ionocyte,0.5,0.8181818181818182
+mean_lognorm,e_lung_madissoon,AT1,0.4,1.0
+ref_cpm,e_lung_madissoon,AT1,0.4,0.7391304347826086
+median_lognorm,e_lung_madissoon,AT1,0.2,0.6
+global_cpm,e_lung_madissoon,AT1,0.2,0.6
+zero,e_lung_madissoon,AT1,0.2,0.6
+mean_lognorm,e_lung_madissoon,AT2,0.5714285714285714,1.0
+ref_cpm,e_lung_madissoon,AT2,0.5714285714285714,0.9047619047619048
+median_lognorm,e_lung_madissoon,AT2,0.5714285714285714,0.6
+global_cpm,e_lung_madissoon,AT2,0.7142857142857143,0.6
+zero,e_lung_madissoon,AT2,0.7142857142857143,0.48148148148148145
+mean_lognorm,e_lung_madissoon,basal,0.3,1.0
+ref_cpm,e_lung_madissoon,basal,0.3,0.6
+median_lognorm,e_lung_madissoon,basal,0.35,0.48148148148148145
+global_cpm,e_lung_madissoon,basal,0.35,0.42857142857142855
+zero,e_lung_madissoon,basal,0.35,0.8181818181818182
+mean_lognorm,e_lung_madissoon,ciliated,0.25,1.0
+ref_cpm,e_lung_madissoon,ciliated,0.25,0.7391304347826086
+median_lognorm,e_lung_madissoon,ciliated,0.25,0.8181818181818182
+global_cpm,e_lung_madissoon,ciliated,0.25,0.8181818181818182
+zero,e_lung_madissoon,ciliated,0.25,0.7391304347826086
+mean_lognorm,e_lung_madissoon,club,0.2727272727272727,1.0
+ref_cpm,e_lung_madissoon,club,0.2727272727272727,0.6
+median_lognorm,e_lung_madissoon,club,0.36363636363636365,0.25
+global_cpm,e_lung_madissoon,club,0.18181818181818182,0.3793103448275862
+zero,e_lung_madissoon,club,0.36363636363636365,0.48148148148148145
+mean_lognorm,e_lung_natri,AT1,0.2,1.0
+ref_cpm,e_lung_natri,AT1,0.4,0.8181818181818182
+median_lognorm,e_lung_natri,AT1,0.4,0.48148148148148145
+global_cpm,e_lung_natri,AT1,0.2,0.8181818181818182
+zero,e_lung_natri,AT1,0.2,0.5384615384615384
+mean_lognorm,e_lung_natri,AT2,0.7142857142857143,1.0
+ref_cpm,e_lung_natri,AT2,0.5714285714285714,0.6666666666666666
+median_lognorm,e_lung_natri,AT2,0.8571428571428571,0.6666666666666666
+global_cpm,e_lung_natri,AT2,0.7142857142857143,0.48148148148148145
+zero,e_lung_natri,AT2,0.7142857142857143,0.42857142857142855
+mean_lognorm,e_lung_natri,basal,0.3,1.0
+ref_cpm,e_lung_natri,basal,0.3,0.7391304347826086
+median_lognorm,e_lung_natri,basal,0.3,0.5384615384615384
+global_cpm,e_lung_natri,basal,0.3,0.7391304347826086
+zero,e_lung_natri,basal,0.3,0.5384615384615384
+mean_lognorm,e_lung_natri,ciliated,0.3,1.0
+ref_cpm,e_lung_natri,ciliated,0.25,0.6666666666666666
+median_lognorm,e_lung_natri,ciliated,0.3,0.8181818181818182
+global_cpm,e_lung_natri,ciliated,0.3,0.7391304347826086
+zero,e_lung_natri,ciliated,0.2,0.6
+mean_lognorm,fs37_gut_burclaff,enterocyte,0.05,1.0
+ref_cpm,fs37_gut_burclaff,enterocyte,0.1,0.6
+median_lognorm,fs37_gut_burclaff,enterocyte,0.1,0.6666666666666666
+global_cpm,fs37_gut_burclaff,enterocyte,0.0,0.3793103448275862
+zero,fs37_gut_burclaff,enterocyte,0.05,0.3793103448275862
+mean_lognorm,fs37_gut_burclaff,enteroendocrine,0.5,1.0
+ref_cpm,fs37_gut_burclaff,enteroendocrine,0.5833333333333334,0.6
+median_lognorm,fs37_gut_burclaff,enteroendocrine,0.5,0.7391304347826086
+global_cpm,fs37_gut_burclaff,enteroendocrine,0.5,0.7391304347826086
+zero,fs37_gut_burclaff,enteroendocrine,0.5,0.6666666666666666
+mean_lognorm,fs37_gut_burclaff,goblet,0.4,1.0
+ref_cpm,fs37_gut_burclaff,goblet,0.4,0.8181818181818182
+median_lognorm,fs37_gut_burclaff,goblet,0.4,0.7391304347826086
+global_cpm,fs37_gut_burclaff,goblet,0.45,0.5384615384615384
+zero,fs37_gut_burclaff,goblet,0.45,0.5384615384615384
+mean_lognorm,fs37_gut_burclaff,tuft,0.4166666666666667,1.0
+ref_cpm,fs37_gut_burclaff,tuft,0.4166666666666667,0.9047619047619048
+median_lognorm,fs37_gut_burclaff,tuft,0.3333333333333333,0.9047619047619048
+global_cpm,fs37_gut_burclaff,tuft,0.4166666666666667,0.8181818181818182
+zero,fs37_gut_burclaff,tuft,0.3333333333333333,0.9047619047619048
+mean_lognorm,fs37_gut_hickey,enterocyte,0.2,1.0
+ref_cpm,fs37_gut_hickey,enterocyte,0.15,0.7391304347826086
+median_lognorm,fs37_gut_hickey,enterocyte,0.15,0.6666666666666666
+global_cpm,fs37_gut_hickey,enterocyte,0.15,0.3333333333333333
+zero,fs37_gut_hickey,enterocyte,0.15,0.5384615384615384
+mean_lognorm,fs37_gut_hickey,enteroendocrine,0.4166666666666667,1.0
+ref_cpm,fs37_gut_hickey,enteroendocrine,0.5833333333333334,0.5384615384615384
+median_lognorm,fs37_gut_hickey,enteroendocrine,0.08333333333333333,0.5384615384615384
+global_cpm,fs37_gut_hickey,enteroendocrine,0.5,0.9047619047619048
+zero,fs37_gut_hickey,enteroendocrine,0.25,0.3793103448275862
+mean_lognorm,fs37_gut_hickey,goblet,0.35,1.0
+ref_cpm,fs37_gut_hickey,goblet,0.4,0.7391304347826086
+median_lognorm,fs37_gut_hickey,goblet,0.35,0.42857142857142855
+global_cpm,fs37_gut_hickey,goblet,0.4,0.6666666666666666
+zero,fs37_gut_hickey,goblet,0.4,0.3793103448275862
+mean_lognorm,fs37_gut_hickey,tuft,0.5,1.0
+ref_cpm,fs37_gut_hickey,tuft,0.5,0.8181818181818182
+median_lognorm,fs37_gut_hickey,tuft,0.4166666666666667,0.7391304347826086
+global_cpm,fs37_gut_hickey,tuft,0.5,0.9047619047619048
+zero,fs37_gut_hickey,tuft,0.5833333333333334,0.7391304347826086
+mean_lognorm,fs37_gut_kong,Paneth,0.25,1.0
+ref_cpm,fs37_gut_kong,Paneth,0.25,0.6666666666666666
+median_lognorm,fs37_gut_kong,Paneth,0.25,0.42857142857142855
+global_cpm,fs37_gut_kong,Paneth,0.25,0.5384615384615384
+zero,fs37_gut_kong,Paneth,0.25,0.42857142857142855
+mean_lognorm,fs37_gut_kong,enterocyte,0.35,1.0
+ref_cpm,fs37_gut_kong,enterocyte,0.35,0.3793103448275862
+median_lognorm,fs37_gut_kong,enterocyte,0.15,0.5384615384615384
+global_cpm,fs37_gut_kong,enterocyte,0.3,0.25
+zero,fs37_gut_kong,enterocyte,0.35,0.5384615384615384
+mean_lognorm,fs37_gut_kong,enteroendocrine,0.6666666666666666,1.0
+ref_cpm,fs37_gut_kong,enteroendocrine,0.75,0.7391304347826086
+median_lognorm,fs37_gut_kong,enteroendocrine,0.25,0.21212121212121213
+global_cpm,fs37_gut_kong,enteroendocrine,0.6666666666666666,0.9047619047619048
+zero,fs37_gut_kong,enteroendocrine,0.6666666666666666,0.6
+mean_lognorm,fs37_gut_kong,goblet,0.4,1.0
+ref_cpm,fs37_gut_kong,goblet,0.4,0.8181818181818182
+median_lognorm,fs37_gut_kong,goblet,0.25,0.25
+global_cpm,fs37_gut_kong,goblet,0.4,0.7391304347826086
+zero,fs37_gut_kong,goblet,0.35,0.6
+mean_lognorm,fs37_gut_kong,tuft,0.5,1.0
+ref_cpm,fs37_gut_kong,tuft,0.5,0.7391304347826086
+median_lognorm,fs37_gut_kong,tuft,0.25,0.25
+global_cpm,fs37_gut_kong,tuft,0.5,0.7391304347826086
+zero,fs37_gut_kong,tuft,0.5,0.6666666666666666
+mean_lognorm,e_gut_htan,enterocyte,0.15,1.0
+ref_cpm,e_gut_htan,enterocyte,0.25,0.5384615384615384
+median_lognorm,e_gut_htan,enterocyte,0.15,0.6
+global_cpm,e_gut_htan,enterocyte,0.0,0.0
+zero,e_gut_htan,enterocyte,0.1,0.6
+mean_lognorm,e_gut_htan,enteroendocrine,0.5833333333333334,1.0
+ref_cpm,e_gut_htan,enteroendocrine,0.5833333333333334,0.7391304347826086
+median_lognorm,e_gut_htan,enteroendocrine,0.3333333333333333,0.3333333333333333
+global_cpm,e_gut_htan,enteroendocrine,0.5833333333333334,0.9047619047619048
+zero,e_gut_htan,enteroendocrine,0.5,0.6666666666666666
+mean_lognorm,e_gut_htan,goblet,0.4,1.0
+ref_cpm,e_gut_htan,goblet,0.4,0.8181818181818182
+median_lognorm,e_gut_htan,goblet,0.4,0.7391304347826086
+global_cpm,e_gut_htan,goblet,0.4,0.9047619047619048
+zero,e_gut_htan,goblet,0.35,0.7391304347826086
+mean_lognorm,e_gut_htan,tuft,0.25,1.0
+ref_cpm,e_gut_htan,tuft,0.25,0.8181818181818182
+median_lognorm,e_gut_htan,tuft,0.3333333333333333,0.7391304347826086
+global_cpm,e_gut_htan,tuft,0.25,1.0
+zero,e_gut_htan,tuft,0.3333333333333333,0.6
+mean_lognorm,e_gut_ibdverse,enterocyte,0.25,1.0
+ref_cpm,e_gut_ibdverse,enterocyte,0.25,0.7391304347826086
+median_lognorm,e_gut_ibdverse,enterocyte,0.25,0.6
+global_cpm,e_gut_ibdverse,enterocyte,0.25,0.25
+zero,e_gut_ibdverse,enterocyte,0.15,0.3333333333333333
+mean_lognorm,e_gut_ibdverse,enteroendocrine,0.4166666666666667,1.0
+ref_cpm,e_gut_ibdverse,enteroendocrine,0.6666666666666666,0.6666666666666666
+median_lognorm,e_gut_ibdverse,enteroendocrine,0.3333333333333333,0.6
+global_cpm,e_gut_ibdverse,enteroendocrine,0.5,0.8181818181818182
+zero,e_gut_ibdverse,enteroendocrine,0.4166666666666667,0.6666666666666666
+mean_lognorm,e_gut_ibdverse,goblet,0.4,1.0
+ref_cpm,e_gut_ibdverse,goblet,0.45,0.8181818181818182
+median_lognorm,e_gut_ibdverse,goblet,0.35,0.8181818181818182
+global_cpm,e_gut_ibdverse,goblet,0.3,0.7391304347826086
+zero,e_gut_ibdverse,goblet,0.45,0.8181818181818182
+mean_lognorm,e_gut_ibdverse,tuft,0.5833333333333334,1.0
+ref_cpm,e_gut_ibdverse,tuft,0.5,0.8181818181818182
+median_lognorm,e_gut_ibdverse,tuft,0.5833333333333334,0.7391304347826086
+global_cpm,e_gut_ibdverse,tuft,0.5,0.6666666666666666
+zero,e_gut_ibdverse,tuft,0.5833333333333334,0.6666666666666666
+mean_lognorm,e_gut_tabula,Paneth,0.0,1.0
+ref_cpm,e_gut_tabula,Paneth,0.0,0.6
+median_lognorm,e_gut_tabula,Paneth,0.0,0.42857142857142855
+global_cpm,e_gut_tabula,Paneth,0.0,0.25
+zero,e_gut_tabula,Paneth,0.0,0.3333333333333333
+mean_lognorm,e_gut_tabula,enterocyte,0.3,1.0
+ref_cpm,e_gut_tabula,enterocyte,0.15,0.3793103448275862
+median_lognorm,e_gut_tabula,enterocyte,0.25,0.6
+global_cpm,e_gut_tabula,enterocyte,0.1,0.05263157894736842
+zero,e_gut_tabula,enterocyte,0.25,0.5384615384615384
+mean_lognorm,e_gut_tabula,enteroendocrine,0.5833333333333334,1.0
+ref_cpm,e_gut_tabula,enteroendocrine,0.75,0.5384615384615384
+median_lognorm,e_gut_tabula,enteroendocrine,0.3333333333333333,0.48148148148148145
+global_cpm,e_gut_tabula,enteroendocrine,0.5,0.8181818181818182
+zero,e_gut_tabula,enteroendocrine,0.5833333333333334,0.7391304347826086
+mean_lognorm,e_gut_tabula,goblet,0.4,1.0
+ref_cpm,e_gut_tabula,goblet,0.45,0.7391304347826086
+median_lognorm,e_gut_tabula,goblet,0.4,0.7391304347826086
+global_cpm,e_gut_tabula,goblet,0.4,0.7391304347826086
+zero,e_gut_tabula,goblet,0.4,0.8181818181818182
+mean_lognorm,e_gut_tabula,tuft,0.6666666666666666,1.0
+ref_cpm,e_gut_tabula,tuft,0.5833333333333334,0.8181818181818182
+median_lognorm,e_gut_tabula,tuft,0.6666666666666666,0.8181818181818182
+global_cpm,e_gut_tabula,tuft,0.5833333333333334,0.9047619047619048
+zero,e_gut_tabula,tuft,0.5833333333333334,0.7391304347826086
+mean_lognorm,fs37_glia_gittings,OPC,0.45,1.0
+ref_cpm,fs37_glia_gittings,OPC,0.45,0.8181818181818182
+median_lognorm,fs37_glia_gittings,OPC,0.35,0.8181818181818182
+global_cpm,fs37_glia_gittings,OPC,0.6,0.48148148148148145
+zero,fs37_glia_gittings,OPC,0.4,0.7391304347826086
+mean_lognorm,fs37_glia_gittings,astrocyte,0.35,1.0
+ref_cpm,fs37_glia_gittings,astrocyte,0.2,0.6
+median_lognorm,fs37_glia_gittings,astrocyte,0.25,0.7391304347826086
+global_cpm,fs37_glia_gittings,astrocyte,0.3,0.42857142857142855
+zero,fs37_glia_gittings,astrocyte,0.3,0.6666666666666666
+mean_lognorm,fs37_glia_gittings,oligodendrocyte,0.05,1.0
+ref_cpm,fs37_glia_gittings,oligodendrocyte,0.1,0.6
+median_lognorm,fs37_glia_gittings,oligodendrocyte,0.1,0.6666666666666666
+global_cpm,fs37_glia_gittings,oligodendrocyte,0.3,0.3333333333333333
+zero,fs37_glia_gittings,oligodendrocyte,0.15,0.42857142857142855
+mean_lognorm,fs37_neuron_gittings,excitatory,0.15,1.0
+ref_cpm,fs37_neuron_gittings,excitatory,0.15,0.6666666666666666
+median_lognorm,fs37_neuron_gittings,excitatory,0.15,0.6666666666666666
+global_cpm,fs37_neuron_gittings,excitatory,0.1,0.2903225806451613
+zero,fs37_neuron_gittings,excitatory,0.05,0.25
+mean_lognorm,fs37_neuron_gittings,inhibitory,0.3,1.0
+ref_cpm,fs37_neuron_gittings,inhibitory,0.35,0.8181818181818182
+median_lognorm,fs37_neuron_gittings,inhibitory,0.25,0.7391304347826086
+global_cpm,fs37_neuron_gittings,inhibitory,0.35,0.6666666666666666
+zero,fs37_neuron_gittings,inhibitory,0.2,0.21212121212121213
+mean_lognorm,fs37_glia_maitra,OPC,0.4,1.0
+ref_cpm,fs37_glia_maitra,OPC,0.5,0.6
+median_lognorm,fs37_glia_maitra,OPC,0.45,0.8181818181818182
+global_cpm,fs37_glia_maitra,OPC,0.55,0.3333333333333333
+zero,fs37_glia_maitra,OPC,0.4,0.6666666666666666
+mean_lognorm,fs37_glia_maitra,astrocyte,0.3,1.0
+ref_cpm,fs37_glia_maitra,astrocyte,0.25,0.5384615384615384
+median_lognorm,fs37_glia_maitra,astrocyte,0.25,0.6
+global_cpm,fs37_glia_maitra,astrocyte,0.3,0.3333333333333333
+zero,fs37_glia_maitra,astrocyte,0.25,0.5384615384615384
+mean_lognorm,fs37_glia_maitra,oligodendrocyte,0.1,1.0
+ref_cpm,fs37_glia_maitra,oligodendrocyte,0.15,0.6
+median_lognorm,fs37_glia_maitra,oligodendrocyte,0.1,0.6666666666666666
+global_cpm,fs37_glia_maitra,oligodendrocyte,0.25,0.3793103448275862
+zero,fs37_glia_maitra,oligodendrocyte,0.15,0.48148148148148145
+mean_lognorm,fs37_neuron_maitra,excitatory,0.15,1.0
+ref_cpm,fs37_neuron_maitra,excitatory,0.15,0.6
+median_lognorm,fs37_neuron_maitra,excitatory,0.15,0.7391304347826086
+global_cpm,fs37_neuron_maitra,excitatory,0.0,0.0
+zero,fs37_neuron_maitra,excitatory,0.1,0.2903225806451613
+mean_lognorm,fs37_neuron_maitra,inhibitory,0.3,1.0
+ref_cpm,fs37_neuron_maitra,inhibitory,0.35,0.7391304347826086
+median_lognorm,fs37_neuron_maitra,inhibitory,0.25,0.6666666666666666
+global_cpm,fs37_neuron_maitra,inhibitory,0.3,0.6666666666666666
+zero,fs37_neuron_maitra,inhibitory,0.2,0.21212121212121213
+mean_lognorm,fs37_glia_rexach,OPC,0.4,1.0
+ref_cpm,fs37_glia_rexach,OPC,0.4,0.8181818181818182
+median_lognorm,fs37_glia_rexach,OPC,0.4,0.8181818181818182
+global_cpm,fs37_glia_rexach,OPC,0.5,0.42857142857142855
+zero,fs37_glia_rexach,OPC,0.4,0.7391304347826086
+mean_lognorm,fs37_glia_rexach,astrocyte,0.35,1.0
+ref_cpm,fs37_glia_rexach,astrocyte,0.25,0.5384615384615384
+median_lognorm,fs37_glia_rexach,astrocyte,0.35,0.6666666666666666
+global_cpm,fs37_glia_rexach,astrocyte,0.35,0.48148148148148145
+zero,fs37_glia_rexach,astrocyte,0.3,0.5384615384615384
+mean_lognorm,fs37_glia_rexach,oligodendrocyte,0.1,1.0
+ref_cpm,fs37_glia_rexach,oligodendrocyte,0.15,0.6
+median_lognorm,fs37_glia_rexach,oligodendrocyte,0.1,0.6666666666666666
+global_cpm,fs37_glia_rexach,oligodendrocyte,0.25,0.3793103448275862
+zero,fs37_glia_rexach,oligodendrocyte,0.15,0.42857142857142855
+mean_lognorm,fs37_neuron_rexach,excitatory,0.15,1.0
+ref_cpm,fs37_neuron_rexach,excitatory,0.15,0.5384615384615384
+median_lognorm,fs37_neuron_rexach,excitatory,0.15,0.7391304347826086
+global_cpm,fs37_neuron_rexach,excitatory,0.25,0.42857142857142855
+zero,fs37_neuron_rexach,excitatory,0.1,0.2903225806451613
+mean_lognorm,fs37_neuron_rexach,inhibitory,0.35,1.0
+ref_cpm,fs37_neuron_rexach,inhibitory,0.4,0.7391304347826086
+median_lognorm,fs37_neuron_rexach,inhibitory,0.3,0.6
+global_cpm,fs37_neuron_rexach,inhibitory,0.25,0.48148148148148145
+zero,fs37_neuron_rexach,inhibitory,0.2,0.25
+mean_lognorm,e_neuron_pdatlas,excitatory,0.15,1.0
+ref_cpm,e_neuron_pdatlas,excitatory,0.15,0.8181818181818182
+median_lognorm,e_neuron_pdatlas,excitatory,0.15,0.7391304347826086
+global_cpm,e_neuron_pdatlas,excitatory,0.15,0.42857142857142855
+zero,e_neuron_pdatlas,excitatory,0.1,0.25
+mean_lognorm,e_neuron_pdatlas,inhibitory,0.3,1.0
+ref_cpm,e_neuron_pdatlas,inhibitory,0.35,0.6666666666666666
+median_lognorm,e_neuron_pdatlas,inhibitory,0.3,0.7391304347826086
+global_cpm,e_neuron_pdatlas,inhibitory,0.25,0.5384615384615384
+zero,e_neuron_pdatlas,inhibitory,0.25,0.3333333333333333
+mean_lognorm,e_neuron_psychad,excitatory,0.1,1.0
+ref_cpm,e_neuron_psychad,excitatory,0.15,0.7391304347826086
+median_lognorm,e_neuron_psychad,excitatory,0.1,0.7391304347826086
+global_cpm,e_neuron_psychad,excitatory,0.15,0.3333333333333333
+zero,e_neuron_psychad,excitatory,0.1,0.25
+mean_lognorm,e_neuron_psychad,inhibitory,0.4,1.0
+ref_cpm,e_neuron_psychad,inhibitory,0.4,0.9047619047619048
+median_lognorm,e_neuron_psychad,inhibitory,0.35,0.6666666666666666
+global_cpm,e_neuron_psychad,inhibitory,0.3,0.42857142857142855
+zero,e_neuron_psychad,inhibitory,0.25,0.2903225806451613
+mean_lognorm,e_glia_seaad,OPC,0.45,1.0
+ref_cpm,e_glia_seaad,OPC,0.45,0.8181818181818182
+median_lognorm,e_glia_seaad,OPC,0.35,0.7391304347826086
+global_cpm,e_glia_seaad,OPC,0.55,0.42857142857142855
+zero,e_glia_seaad,OPC,0.45,0.8181818181818182
+mean_lognorm,e_glia_seaad,astrocyte,0.25,1.0
+ref_cpm,e_glia_seaad,astrocyte,0.1,0.5384615384615384
+median_lognorm,e_glia_seaad,astrocyte,0.25,0.7391304347826086
+global_cpm,e_glia_seaad,astrocyte,0.25,0.3333333333333333
+zero,e_glia_seaad,astrocyte,0.25,0.42857142857142855
+mean_lognorm,e_glia_seaad,oligodendrocyte,0.1,1.0
+ref_cpm,e_glia_seaad,oligodendrocyte,0.15,0.6666666666666666
+median_lognorm,e_glia_seaad,oligodendrocyte,0.1,0.5384615384615384
+global_cpm,e_glia_seaad,oligodendrocyte,0.3,0.42857142857142855
+zero,e_glia_seaad,oligodendrocyte,0.15,0.3333333333333333
+mean_lognorm,e_neuron_seaad,excitatory,0.15,1.0
+ref_cpm,e_neuron_seaad,excitatory,0.15,0.7391304347826086
+median_lognorm,e_neuron_seaad,excitatory,0.1,0.6
+global_cpm,e_neuron_seaad,excitatory,0.15,0.3333333333333333
+zero,e_neuron_seaad,excitatory,0.05,0.25
+mean_lognorm,e_neuron_seaad,inhibitory,0.35,1.0
+ref_cpm,e_neuron_seaad,inhibitory,0.4,0.7391304347826086
+median_lognorm,e_neuron_seaad,inhibitory,0.3,0.6
+global_cpm,e_neuron_seaad,inhibitory,0.3,0.9047619047619048
+zero,e_neuron_seaad,inhibitory,0.2,0.21212121212121213

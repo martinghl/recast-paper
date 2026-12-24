@@ -1,0 +1,109 @@
+method,cell_type,src,tgt,transfer_auc,retention
+M0,CD16+ NK cells,ren,stephenson,0.9735087102287668,0.9978844419075276
+M0,CD16+ NK cells,ren,dominguez_conde,0.9752074539524176,0.9962487161695988
+M0,CD16+ NK cells,stephenson,ren,0.9771111554238836,1.0015537966062336
+M0,CD16+ NK cells,stephenson,dominguez_conde,0.976725729086723,0.9977997498980776
+M0,CD16+ NK cells,dominguez_conde,ren,0.9764292388331814,1.0008548217285085
+M0,CD16+ NK cells,dominguez_conde,stephenson,0.9757489153300026,1.00018073961264
+M0,Classical monocytes,ren,stephenson,0.9951254686914136,0.999055221688818
+M0,Classical monocytes,ren,dominguez_conde,0.9970222553191488,0.9980406177426614
+M0,Classical monocytes,stephenson,ren,0.997439597576134,1.000801714429476
+M0,Classical monocytes,stephenson,dominguez_conde,0.9975121702127658,0.9985310330372632
+M0,Classical monocytes,dominguez_conde,ren,0.9977731121814792,1.0011363532282842
+M0,Classical monocytes,dominguez_conde,stephenson,0.996283558305212,1.0002178846014358
+M0,Non-classical monocytes,ren,stephenson,0.9989200669914738,1.000172719365027
+M0,Non-classical monocytes,ren,dominguez_conde,0.9957142018779342,0.999214384189688
+M0,Non-classical monocytes,stephenson,ren,0.9977239336492892,0.999465498332798
+M0,Non-classical monocytes,stephenson,dominguez_conde,0.9947458920187794,0.998242670481281
+M0,Non-classical monocytes,dominguez_conde,ren,0.9985278436018956,1.0002708115404884
+M0,Non-classical monocytes,dominguez_conde,stephenson,0.998952192448234,1.0002048851073222
+M0,Tcm/Naive cytotoxic T cells,ren,stephenson,0.9624344358327324,0.9941073167080824
+M0,Tcm/Naive cytotoxic T cells,ren,dominguez_conde,0.9585819618599792,0.98733778804906
+M0,Tcm/Naive cytotoxic T cells,stephenson,ren,0.9691951600312256,1.0033751218064388
+M0,Tcm/Naive cytotoxic T cells,stephenson,dominguez_conde,0.9668288923719958,0.9958321124301798
+M0,Tcm/Naive cytotoxic T cells,dominguez_conde,ren,0.9642895199063232,0.9982964777305604
+M0,Tcm/Naive cytotoxic T cells,dominguez_conde,stephenson,0.9576697007930788,0.9891857783790876
+M0,Tcm/Naive helper T cells,ren,stephenson,0.8862289525836757,0.9898592066999968
+M0,Tcm/Naive helper T cells,ren,dominguez_conde,0.8227579259877977,0.9208934146357302
+M0,Tcm/Naive helper T cells,stephenson,ren,0.8755389063986679,0.9861082099323276
+M0,Tcm/Naive helper T cells,stephenson,dominguez_conde,0.7974810339192329,0.8926015894060274
+M0,Tcm/Naive helper T cells,dominguez_conde,ren,0.887306523549001,0.9993619257849043
+M0,Tcm/Naive helper T cells,dominguez_conde,stephenson,0.8941316059894304,0.9986859486025716
+M0,Tem/Effector helper T cells,ren,stephenson,0.9194110209923664,0.9749917942674764
+M0,Tem/Effector helper T cells,ren,dominguez_conde,0.8506376103940217,0.9807407493710236
+M0,Tem/Effector helper T cells,stephenson,ren,0.9340668224299066,1.013429190439474
+M0,Tem/Effector helper T cells,stephenson,dominguez_conde,0.8660063405797103,0.99846009280825
+M0,Tem/Effector helper T cells,dominguez_conde,ren,0.9089070677570096,0.9861317538990352
+M0,Tem/Effector helper T cells,dominguez_conde,stephenson,0.9128134144402036,0.9679953453417054
+M0,Tem/Temra cytotoxic T cells,ren,stephenson,0.951518761510129,0.999059106380076
+M0,Tem/Temra cytotoxic T cells,ren,dominguez_conde,0.963890633882888,0.9879178461609728
+M0,Tem/Temra cytotoxic T cells,stephenson,ren,0.9441007468811558,1.0065872045534132
+M0,Tem/Temra cytotoxic T cells,stephenson,dominguez_conde,0.9680107305287096,0.9921406457828742
+M0,Tem/Temra cytotoxic T cells,dominguez_conde,ren,0.944786523309258,1.0073183699295585
+M0,Tem/Temra cytotoxic T cells,dominguez_conde,stephenson,0.9545690607734808,1.0022618065048738
+M0,Tem/Trm cytotoxic T cells,ren,stephenson,0.9399189833200952,1.0355776403684835
+M0,Tem/Trm cytotoxic T cells,ren,dominguez_conde,0.955247775080906,1.0094076831549763
+M0,Tem/Trm cytotoxic T cells,stephenson,ren,0.7822931322013341,0.895275323978497
+M0,Tem/Trm cytotoxic T cells,stephenson,dominguez_conde,0.9470681634304208,1.000764310136364
+M0,Tem/Trm cytotoxic T cells,dominguez_conde,ren,0.7768877728926622,0.8890892990639307
+M0,Tem/Trm cytotoxic T cells,dominguez_conde,stephenson,0.9049816818903892,0.9970846544649355
+M0,gdT,ren,stephenson,0.9575183161953726,0.9838614272146357
+M0,gdT,ren,dominguez_conde,0.9581664663461535,0.9884707581066288
+M0,gdT,stephenson,ren,0.9410413654060068,1.0126624524077923
+M0,gdT,stephenson,dominguez_conde,0.9557896634615384,0.9860187831818698
+M0,gdT,dominguez_conde,ren,0.895203350945495,0.963335783205468
+M0,gdT,dominguez_conde,stephenson,0.9251319890745502,0.9505840919570288
+native_direct,CD16+ NK cells,ren,stephenson,0.9654192578227716,0.9912534924473232
+native_direct,CD16+ NK cells,ren,dominguez_conde,0.9699833717063188,0.993998241441569
+native_direct,CD16+ NK cells,stephenson,ren,0.974024593588575,1.0058348464846034
+native_direct,CD16+ NK cells,stephenson,dominguez_conde,0.9726758442056792,0.996757374234522
+native_direct,CD16+ NK cells,dominguez_conde,ren,0.9742425934366457,1.0060599658965372
+native_direct,CD16+ NK cells,dominguez_conde,stephenson,0.9710379470155142,0.997022535523844
+native_direct,Classical monocytes,ren,stephenson,0.9931713067116612,0.9993906822418152
+native_direct,Classical monocytes,ren,dominguez_conde,0.9946515531914892,0.9977084469616224
+native_direct,Classical monocytes,stephenson,ren,0.9966616687383468,0.9994692985056453
+native_direct,Classical monocytes,stephenson,dominguez_conde,0.995698425531915,0.9987585366875992
+native_direct,Classical monocytes,dominguez_conde,ren,0.9953882069608452,0.9981922493430698
+native_direct,Classical monocytes,dominguez_conde,stephenson,0.9922417041619797,0.9984552583929164
+native_direct,Non-classical monocytes,ren,stephenson,0.9988401339829476,1.00032432407706
+native_direct,Non-classical monocytes,ren,dominguez_conde,0.9948978873239436,1.0020255585653584
+native_direct,Non-classical monocytes,stephenson,ren,0.997494075829384,0.9996815701973454
+native_direct,Non-classical monocytes,stephenson,dominguez_conde,0.9933755868544604,1.0004923519944395
+native_direct,Non-classical monocytes,dominguez_conde,ren,0.9975163902053712,0.9997039335085324
+native_direct,Non-classical monocytes,dominguez_conde,stephenson,0.998736449451888,1.0002204854797505
+native_direct,Tcm/Naive cytotoxic T cells,ren,stephenson,0.8537393655371304,1.0810292786855686
+native_direct,Tcm/Naive cytotoxic T cells,ren,dominguez_conde,0.83538407784744,0.9521378699458108
+native_direct,Tcm/Naive cytotoxic T cells,stephenson,ren,0.7624848263075723,0.9139475539623546
+native_direct,Tcm/Naive cytotoxic T cells,stephenson,dominguez_conde,0.8017189132706373,0.913767641279104
+native_direct,Tcm/Naive cytotoxic T cells,dominguez_conde,ren,0.83609274980484,1.0021772200638528
+native_direct,Tcm/Naive cytotoxic T cells,dominguez_conde,stephenson,0.8493807678442682,1.075510297237371
+native_direct,Tcm/Naive helper T cells,ren,stephenson,0.688775203684674,1.0173521927107232
+native_direct,Tcm/Naive helper T cells,ren,dominguez_conde,0.5763921230389308,0.8192443902698809
+native_direct,Tcm/Naive helper T cells,stephenson,ren,0.553277577901998,0.830700996696206
+native_direct,Tcm/Naive helper T cells,stephenson,dominguez_conde,0.4459726267431725,0.6338750272071124
+native_direct,Tcm/Naive helper T cells,dominguez_conde,ren,0.7024852521408183,1.0547241067143485
+native_direct,Tcm/Naive helper T cells,dominguez_conde,stephenson,0.7551201189078096,1.1153466393986795
+native_direct,Tem/Effector helper T cells,ren,stephenson,0.9105507315521628,0.9902458361301164
+native_direct,Tem/Effector helper T cells,ren,dominguez_conde,0.7650620471014493,0.8913544418918495
+native_direct,Tem/Effector helper T cells,stephenson,ren,0.864039515186916,1.0005435149845572
+native_direct,Tem/Effector helper T cells,stephenson,dominguez_conde,0.7869644899230073,0.9168724240885132
+native_direct,Tem/Effector helper T cells,dominguez_conde,ren,0.8643707359813083,1.000927063204323
+native_direct,Tem/Effector helper T cells,dominguez_conde,stephenson,0.9160370149491094,0.996212301370768
+native_direct,Tem/Temra cytotoxic T cells,ren,stephenson,0.9652352382596684,1.0013274272750126
+native_direct,Tem/Temra cytotoxic T cells,ren,dominguez_conde,0.9708795480386584,0.9975027052687704
+native_direct,Tem/Temra cytotoxic T cells,stephenson,ren,0.9383566562705188,0.9980565812481794
+native_direct,Tem/Temra cytotoxic T cells,stephenson,dominguez_conde,0.9705520892552588,0.9971662670123822
+native_direct,Tem/Temra cytotoxic T cells,dominguez_conde,ren,0.9414939059422192,1.0013934283424433
+native_direct,Tem/Temra cytotoxic T cells,dominguez_conde,stephenson,0.9644681744935544,1.0005316813707663
+native_direct,Tem/Trm cytotoxic T cells,ren,stephenson,0.8751894360603653,0.9633677107466728
+native_direct,Tem/Trm cytotoxic T cells,ren,dominguez_conde,0.8892690129449837,0.9536190075438468
+native_direct,Tem/Trm cytotoxic T cells,stephenson,ren,0.7953192844147968,0.9991454481364348
+native_direct,Tem/Trm cytotoxic T cells,stephenson,dominguez_conde,0.938716221682848,1.0066443546952746
+native_direct,Tem/Trm cytotoxic T cells,dominguez_conde,ren,0.810143192844148,1.0177684602034385
+native_direct,Tem/Trm cytotoxic T cells,dominguez_conde,stephenson,0.9099815329626688,1.0016652282484
+native_direct,gdT,ren,stephenson,0.9326108611825192,0.9709059566524028
+native_direct,gdT,ren,dominguez_conde,0.9483876201923076,0.9938912966328288
+native_direct,gdT,stephenson,ren,0.9159033648498331,1.0306677615098572
+native_direct,gdT,stephenson,dominguez_conde,0.9509528245192308,0.9965795795672864
+native_direct,gdT,dominguez_conde,ren,0.8538740266963292,0.9608660318119956
+native_direct,gdT,dominguez_conde,stephenson,0.8964013496143959,0.933209601256768

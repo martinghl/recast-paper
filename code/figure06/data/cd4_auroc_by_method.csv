@@ -1,0 +1,13 @@
+method,state,auroc
+RECAST,Regulatory T cells,0.9784932916666668
+RECAST,Tcm/Naive helper T cells,0.87934325
+RECAST,Tem/Effector helper T cells,0.87131775
+RECAST,Tem/Temra helper T cells,0.9691845833333332
+ANS,Regulatory T cells,0.9373024166666666
+ANS,Tcm/Naive helper T cells,0.9169141666666667
+ANS,Tem/Effector helper T cells,0.7660625833333333
+ANS,Tem/Temra helper T cells,0.9782068333333334
+SIGnature,Regulatory T cells,0.88028475
+SIGnature,Tcm/Naive helper T cells,0.8982455
+SIGnature,Tem/Effector helper T cells,0.7985844166666668
+SIGnature,Tem/Temra helper T cells,0.9655298333333332

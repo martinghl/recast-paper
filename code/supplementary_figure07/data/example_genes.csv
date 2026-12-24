@@ -1,0 +1,21 @@
+gene,program,lineage,state,label,target,mean_lognorm
+CCL4,TBX21 targets,e_cd4_aida,Tem/Temra helper T cells,Tem/Temra,True,0.9629254082413266
+CCL4,TBX21 targets,e_cd4_aida,Tem/Effector helper T cells,Tem/effector,False,0.04842153182168977
+CCL4,TBX21 targets,e_cd4_aida,Tcm/Naive helper T cells,Tcm/naive,False,0.015916981650082058
+CCL4,TBX21 targets,e_cd4_aida,Regulatory T cells,Treg,False,0.010179152879454888
+TCF7,TCF/LEF targets,tf_cd8_ren,Tcm/Naive cytotoxic T cells,Tcm/naive,True,1.3794017551391042
+TCF7,TCF/LEF targets,tf_cd8_ren,Tem/Trm cytotoxic T cells,Tem/Trm,False,0.6115409299377844
+TCF7,TCF/LEF targets,tf_cd8_ren,MAIT cells,MAIT,False,0.46512065856274204
+TCF7,TCF/LEF targets,tf_cd8_ren,gdT,γδ T,False,0.2757811394761471
+TCF7,TCF/LEF targets,tf_cd8_ren,Tem/Temra cytotoxic T cells,Tem/Temra,False,0.1387201600714935
+SFTPA1,NKX2-1 targets,e_lung_madissoon,AT2,AT2,True,3.065681425004498
+SFTPA1,NKX2-1 targets,e_lung_madissoon,club,Club,False,1.0110225593273559
+SFTPA1,NKX2-1 targets,e_lung_madissoon,AT1,AT1,False,0.9816580524226008
+SFTPA1,NKX2-1 targets,e_lung_madissoon,ciliated,Ciliated,False,0.4784484464450871
+SFTPA1,NKX2-1 targets,e_lung_madissoon,basal,Basal,False,0.21696545564236971
+GCG,NEUROD1 targets,fs37_gut_burclaff,enteroendocrine,Enteroendocrine,True,3.3434982663306627
+GCG,NEUROD1 targets,fs37_gut_burclaff,enterocyte,Enterocyte,False,0.05237228605977044
+GCG,NEUROD1 targets,fs37_gut_burclaff,stem,Stem,False,0.046784411235215956
+GCG,NEUROD1 targets,fs37_gut_burclaff,tuft,Tuft,False,0.040894120218855426
+GCG,NEUROD1 targets,fs37_gut_burclaff,BEST4,BEST4,False,0.03270247159599644
+GCG,NEUROD1 targets,fs37_gut_burclaff,goblet,Goblet,False,0.02385378093161822

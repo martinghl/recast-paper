@@ -1,0 +1,17 @@
+subtype,by_name,best,best_score,second,second_score,cluster,name match is the best by expression
+zhao_Mono|CD14+ Mo,CD14+ Mo,CD14+ Mo,1.474698,tissue-CD14+Mo,-0.173573,CD14+ Mo,True
+zhao_Mono|CD16+ Mo,CD16+ Mo,CD16+ Mo,0.418403,DC2,0.201925,CD16+ Mo,True
+zhao_Mono|MerTK+ Mo,,tissue-CD14+Mo,1.193282,DC1,0.461348,tissue-CD14+Mo,
+zhao_CD8|CCR7+ CD8,Naive/CM CD8+ T,Naive/CM CD4+ T,1.613947,Naive/CM CD8+ T,1.32878,Naive/CM CD8+ T,False
+zhao_CD8|CRCR3+ CD8,circulating CD8+ Tem,circulating CD8+ Tem,0.959763,Follicular CD8+ T,0.84896,circulating CD8+ Tem,True
+zhao_CD8|CX3CR1+ CD8,GZMB+ CD8 Tc,GZMB+ CD8 Tc,1.774758,GZMB+ NK,0.870559,GZMB+ CD8 Tc,True
+zhao_CD8|CXCR6+ CD8,Tissue resident CD8+ T,γδ T,1.554462,Tissue resident CD8+ T,1.296572,Tissue resident CD8+ T,False
+zhao_CD4|CCR7+ CD4,Naive/CM CD4+ T,Naive/CM CD4+ T,1.713038,Naive/CM CD8+ T,1.573269,Naive/CM CD4+ T,True
+zhao_CD4|CXCR3+ CD4,circulating CD4+ Tem,circulating CD4+ Tem,1.344871,Follicular CD4+ T,1.013182,circulating CD4+ Tem,True
+zhao_CD4|Treg,Treg,Treg,2.252555,Follicular CD4+ T,0.824315,Treg,True
+zhao_B|Naive B,,cMBC,0.002114,Naive B,-0.117856,,
+zhao_B|TCL1A+ naive B,,Naive B,1.760094,GCB,-0.401219,Naive B,
+zhao_B|Classical mem B,cMBC,cMBC,1.162437,ZBTB32+ B,-0.289336,cMBC,True
+zhao_B|CD11c+ mem B,ABC,ABC,1.963414,GCB,0.282418,ABC,True
+zhao_B|ZBTB32+ mem B,ZBTB32+ B,ZBTB32+ B,1.960774,ISG+ B,1.320774,ZBTB32+ B,True
+zhao_B|MZB,MZB,MZB,1.683185,ISG+ B,0.260004,MZB,True

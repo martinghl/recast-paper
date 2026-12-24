@@ -1,0 +1,6 @@
+track,method,value,rank,n_field,recast_value,recast_rank,n_pairs,source
+fine_subtype_auroc,SIGnature_native,0.8569275944266498,48,49,0.9526510798474145,16,100.0,transfer_pairs.csv
+fine_subtype_sum_max,SIGnature_native,0.8106730803173245,48,49,0.8756923077975091,13,100.0,transfer_pairs.csv
+fine_subtype_ontarget,SIGnature_native,0.6777219678461551,48,49,0.8523631346225738,21,100.0,transfer_pairs.csv
+fine_subtype_knn,SIGnature_native,0.9395927528781999,41,49,0.9570643579890633,6,100.0,transfer_pairs.csv
+broad_cross_atlas_auroc,native_direct (SIGnature native),0.8891044347160608,48,49,0.9411274723828821,9,,transfer_summary.csv

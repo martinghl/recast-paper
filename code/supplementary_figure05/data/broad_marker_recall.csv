@@ -1,0 +1,29 @@
+atlas,atlas_label,method,mean_recall,n_clusters
+dominguez_conde,Domínguez Conde,RECAST,0.17142857142857143,7
+dominguez_conde,Domínguez Conde,COSG,0.21428571428571427,7
+dominguez_conde,Domínguez Conde,limma,0.18571428571428572,7
+dominguez_conde,Domínguez Conde,Wilcoxon,0.1142857142857143,7
+lawlor,Lawlor,RECAST,0.3896969696969697,5
+lawlor,Lawlor,COSG,0.416060606060606,5
+lawlor,Lawlor,limma,0.3927272727272727,5
+lawlor,Lawlor,Wilcoxon,0.41939393939393943,5
+pbmc3k,pbmc3k,RECAST,0.23888888888888887,9
+pbmc3k,pbmc3k,COSG,0.29444444444444445,9
+pbmc3k,pbmc3k,limma,0.21666666666666667,9
+pbmc3k,pbmc3k,Wilcoxon,0.11666666666666667,9
+ren,Ren,RECAST,0.3013071895424837,9
+ren,Ren,COSG,0.32908496732026143,9
+ren,Ren,limma,0.3133986928104575,9
+ren,Ren,Wilcoxon,0.1392156862745098,9
+ss3_pbmc,Smart-seq3 PBMC,RECAST,0.25416666666666665,8
+ss3_pbmc,Smart-seq3 PBMC,COSG,0.275,8
+ss3_pbmc,Smart-seq3 PBMC,limma,0.23541666666666666,8
+ss3_pbmc,Smart-seq3 PBMC,Wilcoxon,0.17916666666666667,8
+stephenson,Stephenson,RECAST,0.2829220779220779,10
+stephenson,Stephenson,COSG,0.3564935064935065,10
+stephenson,Stephenson,limma,0.3164935064935065,10
+stephenson,Stephenson,Wilcoxon,0.1629220779220779,10
+yoshida,Yoshida,RECAST,0.2691017316017316,12
+yoshida,Yoshida,COSG,0.3805735930735931,12
+yoshida,Yoshida,limma,0.33041125541125543,12
+yoshida,Yoshida,Wilcoxon,0.15735930735930737,12
